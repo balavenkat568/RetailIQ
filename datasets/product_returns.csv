@@ -1,0 +1,849 @@
+return_id,order_item_id,return_date,return_reason,quantity_returned,refund_amount,return_status
+1,7,2023-01-15 09:01:00,Wrong Item Delivered,1,2907.18,Approved
+2,12,2023-01-19 11:37:00,Defective Product,1,1154.48,Refunded
+3,20,2023-01-16 14:30:00,Quality Not as Expected,1,1420.86,Refunded
+4,301,2023-03-29 14:02:00,Quality Not as Expected,1,0.00,Rejected
+5,304,2023-04-04 20:24:00,Size/Fit Issue,2,3722.27,Refunded
+6,331,2023-04-03 16:57:00,Damaged in Transit,2,7460.10,Refunded
+7,353,2023-04-04 15:36:00,Defective Product,4,4453.54,Requested
+8,391,2023-04-21 19:41:00,Quality Not as Expected,2,1182.36,Refunded
+9,413,2023-04-27 12:33:00,Quality Not as Expected,2,1374.88,Refunded
+10,424,2023-05-01 13:00:00,Defective Product,1,2664.97,Refunded
+11,427,2023-05-06 14:02:00,Defective Product,2,23088.45,Refunded
+12,484,2023-05-05 10:23:00,Quality Not as Expected,1,4095.74,Refunded
+13,499,2023-05-18 14:40:00,Quality Not as Expected,1,498.50,Refunded
+14,561,2023-05-26 09:04:00,Quality Not as Expected,2,9723.40,Refunded
+15,580,2023-05-21 09:03:00,Changed Mind,1,10058.99,Refunded
+16,583,2023-05-28 11:09:00,Wrong Item Delivered,1,9769.70,Refunded
+17,591,2023-06-03 09:00:00,Wrong Item Delivered,1,373.73,Refunded
+18,597,2023-05-30 16:33:00,Defective Product,1,1162.60,Refunded
+19,658,2023-06-06 18:42:00,Damaged in Transit,1,1317.13,Refunded
+20,696,2023-06-21 17:57:00,Late Delivery,1,1449.24,Refunded
+21,719,2023-06-26 10:07:00,Size/Fit Issue,1,119.24,Refunded
+22,721,2023-07-02 15:39:00,Quality Not as Expected,1,442.70,Refunded
+23,750,2023-07-05 17:48:00,Size/Fit Issue,2,900.13,Refunded
+24,751,2023-07-09 18:11:00,Size/Fit Issue,1,32727.50,Refunded
+25,765,2023-07-09 09:27:00,Changed Mind,3,7994.91,Refunded
+26,771,2023-07-14 15:01:00,Defective Product,2,0.00,Rejected
+27,775,2023-07-16 17:27:00,Quality Not as Expected,1,2870.87,Approved
+28,795,2023-07-16 12:51:00,Size/Fit Issue,2,792.46,Refunded
+29,844,2023-07-22 18:49:00,Quality Not as Expected,1,633.86,Refunded
+30,853,2023-07-27 17:33:00,Defective Product,1,467.07,Refunded
+31,893,2023-07-30 20:39:00,Size/Fit Issue,1,32599.89,Refunded
+32,930,2023-07-30 18:06:00,Damaged in Transit,1,2340.55,Refunded
+33,973,2023-08-15 20:30:00,Size/Fit Issue,1,247.61,Refunded
+34,1002,2023-08-19 19:16:00,Quality Not as Expected,1,538.18,Refunded
+35,1048,2023-08-17 10:25:00,Size/Fit Issue,1,403.98,Refunded
+36,1117,2023-08-27 19:10:00,Size/Fit Issue,1,8212.41,Refunded
+37,1120,2023-08-27 19:48:00,Quality Not as Expected,3,3112.89,Refunded
+38,1122,2023-08-23 16:45:00,Defective Product,1,491.75,Approved
+39,1132,2023-08-27 15:47:00,Quality Not as Expected,1,3496.15,Refunded
+40,1185,2023-09-03 17:49:00,Quality Not as Expected,1,2664.97,Refunded
+41,1196,2023-09-08 12:48:00,Damaged in Transit,1,509.16,Approved
+42,1210,2023-09-04 18:39:00,Defective Product,1,244.12,Approved
+43,1209,2023-09-11 12:53:00,Damaged in Transit,1,1992.11,Approved
+44,1231,2023-09-14 13:29:00,Quality Not as Expected,1,693.30,Refunded
+45,1251,2023-09-11 19:26:00,Size/Fit Issue,1,411.28,Refunded
+46,1248,2023-09-21 16:01:00,Quality Not as Expected,1,2256.17,Refunded
+47,1261,2023-09-18 13:19:00,Late Delivery,1,2350.58,Refunded
+48,1334,2023-09-26 15:15:00,Wrong Item Delivered,2,3350.80,Refunded
+49,1369,2023-09-30 15:17:00,Size/Fit Issue,2,6888.36,Refunded
+50,1393,2023-09-25 18:56:00,Quality Not as Expected,1,4228.07,Refunded
+51,1403,2023-09-26 10:53:00,Wrong Item Delivered,1,510.33,Refunded
+52,1481,2023-10-16 10:02:00,Size/Fit Issue,4,8500.44,Refunded
+53,1575,2023-10-22 19:09:00,Damaged in Transit,1,470.26,Refunded
+54,1588,2023-10-16 19:02:00,Size/Fit Issue,1,2092.95,Refunded
+55,1655,2023-10-20 13:40:00,Defective Product,1,5409.53,Approved
+56,1690,2023-11-01 09:10:00,Damaged in Transit,1,567.77,Refunded
+57,1725,2023-10-30 12:18:00,Wrong Item Delivered,3,0.00,Rejected
+58,1743,2023-11-02 13:43:00,Quality Not as Expected,1,4865.88,Refunded
+59,1745,2023-10-28 19:01:00,Changed Mind,2,0.00,Rejected
+60,1746,2023-10-28 16:00:00,Defective Product,1,4693.15,Refunded
+61,1760,2023-11-02 13:57:00,Defective Product,1,131.52,Requested
+62,1797,2023-11-02 19:10:00,Size/Fit Issue,1,0.00,Rejected
+63,1884,2023-11-18 11:41:00,Late Delivery,1,2468.44,Refunded
+64,1895,2023-11-13 12:55:00,Size/Fit Issue,2,5814.36,Refunded
+65,1901,2023-11-17 18:56:00,Size/Fit Issue,1,6454.31,Refunded
+66,1918,2023-11-10 17:22:00,Size/Fit Issue,1,355.11,Approved
+67,1946,2023-11-11 18:01:00,Defective Product,1,1067.21,Refunded
+68,1975,2023-11-15 18:43:00,Changed Mind,1,2732.49,Refunded
+69,2022,2023-11-29 14:56:00,Quality Not as Expected,1,2907.18,Refunded
+70,2035,2023-11-27 12:42:00,Defective Product,1,839.91,Requested
+71,2049,2023-12-02 19:22:00,Damaged in Transit,1,0.00,Rejected
+72,2053,2023-11-28 16:08:00,Quality Not as Expected,2,7720.36,Refunded
+73,2093,2023-11-28 15:03:00,Quality Not as Expected,1,403.98,Refunded
+74,2096,2023-11-27 14:03:00,Defective Product,1,19318.14,Refunded
+75,2123,2023-12-06 12:48:00,Quality Not as Expected,1,1900.99,Refunded
+76,2142,2023-11-27 10:15:00,Defective Product,1,3203.72,Refunded
+77,2140,2023-11-29 18:34:00,Quality Not as Expected,1,0.00,Rejected
+78,2173,2023-12-12 16:34:00,Size/Fit Issue,1,36578.39,Refunded
+79,2176,2023-11-29 15:53:00,Late Delivery,1,42974.98,Approved
+80,2175,2023-12-03 19:37:00,Damaged in Transit,1,1092.73,Approved
+81,2231,2023-12-02 18:16:00,Defective Product,1,1989.04,Refunded
+82,2257,2023-12-11 09:00:00,Quality Not as Expected,1,0.00,Rejected
+83,2314,2023-12-21 13:17:00,Defective Product,1,2181.56,Requested
+84,2318,2023-12-25 14:08:00,Wrong Item Delivered,1,1356.78,Refunded
+85,2349,2023-12-22 16:00:00,Wrong Item Delivered,1,33421.48,Refunded
+86,2376,2023-12-23 09:17:00,Late Delivery,1,7862.92,Approved
+87,2405,2023-12-22 20:06:00,Quality Not as Expected,1,2841.40,Refunded
+88,2447,2023-12-24 09:51:00,Defective Product,2,822.55,Refunded
+89,2468,2023-12-25 12:08:00,Wrong Item Delivered,1,5981.47,Refunded
+90,2498,2023-12-31 19:06:00,Damaged in Transit,1,1282.41,Refunded
+91,2530,2024-01-09 12:09:00,Size/Fit Issue,1,1333.82,Refunded
+92,2531,2024-01-04 16:58:00,Quality Not as Expected,1,632.74,Refunded
+93,2607,2024-01-06 15:12:00,Size/Fit Issue,1,536.13,Approved
+94,2624,2024-01-05 18:13:00,Late Delivery,1,481.20,Approved
+95,2631,2024-01-07 09:04:00,Late Delivery,2,8168.20,Refunded
+96,2630,2024-01-10 17:57:00,Defective Product,1,3502.56,Refunded
+97,2742,2024-01-22 10:27:00,Quality Not as Expected,2,2308.96,Refunded
+98,2826,2024-02-01 10:07:00,Quality Not as Expected,1,651.74,Refunded
+99,2835,2024-01-24 16:38:00,Size/Fit Issue,2,4363.12,Approved
+100,2908,2024-01-28 17:22:00,Size/Fit Issue,1,508.39,Refunded
+101,2921,2024-01-28 15:17:00,Defective Product,1,2591.93,Refunded
+102,2945,2024-01-31 18:41:00,Changed Mind,1,373.36,Refunded
+103,2997,2024-02-04 19:50:00,Defective Product,1,938.11,Refunded
+104,2998,2024-02-02 18:20:00,Damaged in Transit,1,4904.15,Refunded
+105,3029,2024-02-07 16:07:00,Quality Not as Expected,2,795.46,Requested
+106,3035,2024-02-14 09:24:00,Quality Not as Expected,1,157.67,Refunded
+107,3066,2024-02-15 10:22:00,Quality Not as Expected,1,0.00,Rejected
+108,3125,2024-02-22 11:58:00,Quality Not as Expected,1,961.59,Refunded
+109,3163,2024-02-09 18:47:00,Defective Product,1,2499.18,Refunded
+110,3164,2024-02-16 13:52:00,Wrong Item Delivered,4,7411.14,Refunded
+111,3193,2024-02-23 17:38:00,Size/Fit Issue,3,1446.90,Refunded
+112,3194,2024-02-18 12:14:00,Defective Product,1,501.72,Refunded
+113,3224,2024-02-23 17:42:00,Defective Product,1,2660.70,Refunded
+114,3245,2024-02-26 15:27:00,Wrong Item Delivered,1,327.58,Requested
+115,3281,2024-03-01 16:12:00,Defective Product,1,4228.07,Refunded
+116,3335,2024-03-08 16:47:00,Size/Fit Issue,1,2546.46,Approved
+117,3353,2024-03-05 13:05:00,Size/Fit Issue,1,196.15,Refunded
+118,3391,2024-03-08 18:30:00,Size/Fit Issue,1,2390.36,Refunded
+119,3394,2024-03-13 13:04:00,Late Delivery,1,2219.93,Refunded
+120,3417,2024-03-18 11:26:00,Defective Product,1,1918.94,Refunded
+121,3451,2024-03-16 11:24:00,Damaged in Transit,1,2639.92,Refunded
+122,3508,2024-03-13 16:17:00,Defective Product,1,176.20,Refunded
+123,3516,2024-03-16 10:33:00,Defective Product,2,4414.87,Refunded
+124,3553,2024-03-16 15:35:00,Wrong Item Delivered,4,1401.54,Refunded
+125,3582,2024-03-27 17:54:00,Damaged in Transit,2,5329.94,Refunded
+126,3620,2024-03-29 14:51:00,Changed Mind,1,1822.73,Refunded
+127,3696,2024-04-05 11:27:00,Defective Product,1,1338.17,Refunded
+128,3721,2024-03-29 14:20:00,Size/Fit Issue,1,5815.79,Refunded
+129,3720,2024-04-01 11:45:00,Defective Product,1,1441.79,Refunded
+130,3763,2024-04-10 18:38:00,Damaged in Transit,1,2096.63,Refunded
+131,3914,2024-04-11 10:58:00,Damaged in Transit,1,7438.90,Refunded
+132,3990,2024-04-30 10:52:00,Defective Product,1,8643.43,Refunded
+133,3998,2024-05-01 20:17:00,Changed Mind,2,1306.48,Refunded
+134,4012,2024-04-21 18:32:00,Late Delivery,1,0.00,Rejected
+135,4010,2024-04-26 20:56:00,Late Delivery,1,2407.31,Refunded
+136,4045,2024-05-06 19:08:00,Defective Product,1,191.10,Refunded
+137,4044,2024-05-03 18:38:00,Late Delivery,1,8923.43,Refunded
+138,4047,2024-05-01 19:22:00,Defective Product,2,5814.36,Refunded
+139,4048,2024-04-29 12:04:00,Quality Not as Expected,1,273.01,Refunded
+140,4060,2024-04-29 19:21:00,Size/Fit Issue,1,430.37,Refunded
+141,4234,2024-05-16 19:22:00,Changed Mind,1,1567.30,Approved
+142,4244,2024-05-15 13:14:00,Defective Product,1,7136.45,Approved
+143,4245,2024-05-16 14:17:00,Size/Fit Issue,1,2564.21,Approved
+144,4254,2024-05-13 17:07:00,Size/Fit Issue,4,6492.28,Refunded
+145,4311,2024-05-19 15:25:00,Wrong Item Delivered,1,1894.60,Refunded
+146,4434,2024-05-22 18:13:00,Defective Product,1,15075.65,Refunded
+147,4458,2024-05-25 13:32:00,Damaged in Transit,1,36892.12,Refunded
+148,4569,2024-06-12 17:03:00,Damaged in Transit,1,1323.71,Refunded
+149,4605,2024-06-12 09:45:00,Size/Fit Issue,1,0.00,Rejected
+150,4608,2024-06-08 17:50:00,Defective Product,3,120489.51,Requested
+151,4611,2024-06-06 14:19:00,Quality Not as Expected,1,971.97,Refunded
+152,4624,2024-06-07 14:12:00,Damaged in Transit,3,11752.53,Refunded
+153,4697,2024-06-12 14:12:00,Size/Fit Issue,1,8642.90,Requested
+154,4721,2024-06-13 18:47:00,Quality Not as Expected,1,3502.56,Refunded
+155,4730,2024-06-22 16:04:00,Defective Product,1,6811.29,Refunded
+156,4799,2024-07-01 14:36:00,Quality Not as Expected,3,10531.70,Refunded
+157,4897,2024-07-08 18:46:00,Quality Not as Expected,1,1055.84,Refunded
+158,4898,2024-07-03 12:14:00,Size/Fit Issue,1,0.00,Rejected
+159,4939,2024-07-17 10:44:00,Changed Mind,1,930.80,Refunded
+160,4959,2024-07-15 20:27:00,Late Delivery,1,1900.99,Refunded
+161,4993,2024-07-15 20:55:00,Defective Product,3,6287.91,Refunded
+162,4994,2024-07-10 10:49:00,Size/Fit Issue,1,789.61,Refunded
+163,4996,2024-07-13 10:00:00,Changed Mind,1,155.40,Refunded
+164,5014,2024-07-15 14:01:00,Wrong Item Delivered,1,2615.40,Approved
+165,5052,2024-07-17 15:21:00,Defective Product,2,1832.26,Refunded
+166,5076,2024-07-27 12:40:00,Late Delivery,1,1102.64,Refunded
+167,5147,2024-07-20 19:31:00,Changed Mind,1,1102.64,Refunded
+168,5148,2024-07-23 10:54:00,Size/Fit Issue,1,1761.86,Refunded
+169,5160,2024-07-19 20:36:00,Changed Mind,1,1825.02,Requested
+170,5186,2024-07-21 17:01:00,Wrong Item Delivered,2,2138.88,Refunded
+171,5231,2024-08-04 10:42:00,Size/Fit Issue,1,179.59,Refunded
+172,5372,2024-08-05 14:22:00,Size/Fit Issue,1,1622.80,Refunded
+173,5374,2024-08-13 14:14:00,Defective Product,1,1882.89,Refunded
+174,5429,2024-08-09 09:37:00,Defective Product,1,620.63,Refunded
+175,5528,2024-08-15 09:06:00,Defective Product,1,543.29,Refunded
+176,5566,2024-08-23 12:58:00,Defective Product,1,946.14,Refunded
+177,5582,2024-08-23 17:51:00,Changed Mind,1,8923.43,Refunded
+178,5581,2024-08-14 10:43:00,Wrong Item Delivered,1,736.79,Refunded
+179,5614,2024-08-29 10:28:00,Size/Fit Issue,1,424.75,Refunded
+180,5616,2024-08-18 20:26:00,Defective Product,1,1678.53,Refunded
+181,5615,2024-08-26 11:18:00,Changed Mind,1,2826.25,Refunded
+182,5750,2024-08-27 11:20:00,Damaged in Transit,1,632.74,Refunded
+183,5828,2024-08-30 13:25:00,Changed Mind,1,18504.85,Approved
+184,5865,2024-09-04 09:12:00,Wrong Item Delivered,1,15741.78,Approved
+185,5867,2024-08-28 14:16:00,Size/Fit Issue,1,2841.40,Requested
+186,5914,2024-09-05 10:26:00,Damaged in Transit,1,1266.12,Refunded
+187,5931,2024-08-30 14:24:00,Damaged in Transit,1,1667.25,Refunded
+188,5967,2024-09-12 18:30:00,Changed Mind,1,2893.63,Refunded
+189,6008,2024-09-15 09:28:00,Changed Mind,1,1542.60,Refunded
+190,6033,2024-09-14 17:17:00,Damaged in Transit,1,623.65,Refunded
+191,6069,2024-09-05 10:11:00,Damaged in Transit,1,310.13,Refunded
+192,6098,2024-09-18 17:12:00,Late Delivery,1,2092.95,Refunded
+193,6099,2024-09-09 18:09:00,Defective Product,1,3622.33,Requested
+194,6158,2024-09-17 13:51:00,Damaged in Transit,2,4564.84,Refunded
+195,6160,2024-09-17 11:37:00,Damaged in Transit,1,2649.55,Refunded
+196,6174,2024-09-14 17:09:00,Wrong Item Delivered,2,626.16,Requested
+197,6212,2024-09-18 16:07:00,Quality Not as Expected,1,0.00,Rejected
+198,6209,2024-09-11 16:34:00,Wrong Item Delivered,1,491.75,Refunded
+199,6231,2024-09-24 15:34:00,Quality Not as Expected,3,51260.04,Requested
+200,6282,2024-09-21 13:05:00,Damaged in Transit,1,4948.12,Requested
+201,6408,2024-09-24 15:17:00,Changed Mind,1,357.64,Refunded
+202,6479,2024-10-02 17:35:00,Defective Product,1,374.65,Refunded
+203,6554,2024-10-01 13:36:00,Quality Not as Expected,1,3458.54,Refunded
+204,6569,2024-10-10 09:22:00,Size/Fit Issue,2,2516.84,Refunded
+205,6571,2024-10-14 13:24:00,Quality Not as Expected,1,2219.93,Refunded
+206,6575,2024-10-13 15:31:00,Size/Fit Issue,1,1822.73,Refunded
+207,6576,2024-10-11 09:02:00,Size/Fit Issue,1,2013.56,Refunded
+208,6581,2024-10-12 09:52:00,Defective Product,1,525.00,Refunded
+209,6628,2024-10-06 20:16:00,Size/Fit Issue,1,1877.83,Refunded
+210,6670,2024-10-21 17:59:00,Defective Product,2,5214.78,Refunded
+211,6703,2024-10-10 18:05:00,Damaged in Transit,3,6015.12,Refunded
+212,6704,2024-10-18 10:03:00,Quality Not as Expected,2,2306.92,Refunded
+213,6727,2024-10-19 16:03:00,Quality Not as Expected,1,8659.39,Refunded
+214,6732,2024-10-16 17:41:00,Defective Product,1,1822.73,Refunded
+215,6737,2024-10-13 18:23:00,Changed Mind,2,888.76,Refunded
+216,6741,2024-10-14 15:21:00,Changed Mind,1,2620.75,Refunded
+217,6747,2024-10-17 17:00:00,Quality Not as Expected,2,23480.08,Requested
+218,6759,2024-10-19 11:31:00,Damaged in Transit,1,2042.89,Refunded
+219,6806,2024-10-20 16:14:00,Size/Fit Issue,4,6353.74,Refunded
+220,6805,2024-10-17 20:35:00,Changed Mind,4,5708.65,Refunded
+221,6844,2024-10-18 11:29:00,Size/Fit Issue,1,2593.37,Refunded
+222,6891,2024-10-19 19:55:00,Size/Fit Issue,1,1179.25,Refunded
+223,6922,2024-10-24 16:02:00,Defective Product,1,2009.74,Refunded
+224,6939,2024-10-24 11:41:00,Damaged in Transit,1,2325.58,Approved
+225,6941,2024-10-27 14:11:00,Quality Not as Expected,1,0.00,Rejected
+226,6943,2024-10-26 20:06:00,Defective Product,1,3866.67,Refunded
+227,6958,2024-10-22 14:43:00,Damaged in Transit,1,1154.48,Refunded
+228,6984,2024-10-28 11:08:00,Damaged in Transit,1,990.13,Refunded
+229,6985,2024-10-22 16:23:00,Defective Product,1,27007.38,Refunded
+230,7075,2024-10-29 12:16:00,Size/Fit Issue,1,299.37,Approved
+231,7105,2024-11-02 09:38:00,Defective Product,1,1154.48,Refunded
+232,7117,2024-10-30 17:21:00,Late Delivery,1,0.00,Rejected
+233,7119,2024-10-30 10:48:00,Wrong Item Delivered,2,4571.77,Refunded
+234,7142,2024-10-21 20:11:00,Size/Fit Issue,1,8560.28,Refunded
+235,7210,2024-10-28 15:47:00,Size/Fit Issue,1,386.79,Refunded
+236,7241,2024-10-24 17:53:00,Changed Mind,2,4088.75,Refunded
+237,7262,2024-10-26 11:21:00,Wrong Item Delivered,2,0.00,Rejected
+238,7272,2024-11-09 09:52:00,Size/Fit Issue,1,496.79,Approved
+239,7277,2024-11-10 14:55:00,Quality Not as Expected,1,367.94,Approved
+240,7305,2024-11-03 09:35:00,Size/Fit Issue,1,446.61,Requested
+241,7392,2024-11-02 10:08:00,Quality Not as Expected,1,8086.87,Refunded
+242,7413,2024-11-14 16:55:00,Defective Product,1,3198.16,Refunded
+243,7433,2024-11-16 15:48:00,Defective Product,3,8170.59,Refunded
+244,7472,2024-11-12 11:14:00,Defective Product,2,7460.10,Refunded
+245,7494,2024-11-12 19:10:00,Size/Fit Issue,2,2053.23,Refunded
+246,7540,2024-11-17 09:47:00,Wrong Item Delivered,3,4376.49,Refunded
+247,7544,2024-11-18 15:35:00,Defective Product,2,3156.27,Refunded
+248,7612,2024-11-10 19:32:00,Wrong Item Delivered,2,24423.60,Refunded
+249,7611,2024-11-12 10:28:00,Defective Product,3,3463.44,Requested
+250,7694,2024-11-22 19:06:00,Defective Product,2,4193.26,Refunded
+251,7702,2024-11-19 16:11:00,Quality Not as Expected,1,119.24,Refunded
+252,7701,2024-11-19 13:48:00,Late Delivery,1,81.22,Requested
+253,7712,2024-11-15 12:01:00,Changed Mind,2,5819.12,Requested
+254,7713,2024-11-15 12:22:00,Size/Fit Issue,1,2202.65,Refunded
+255,7765,2024-11-16 11:42:00,Defective Product,1,2247.44,Refunded
+256,7890,2024-11-23 20:19:00,Wrong Item Delivered,1,1049.95,Refunded
+257,7924,2024-11-15 10:57:00,Defective Product,1,2621.30,Refunded
+258,7923,2024-11-16 12:15:00,Defective Product,1,3209.64,Refunded
+259,7976,2024-11-20 14:03:00,Changed Mind,1,0.00,Rejected
+260,8017,2024-11-22 19:38:00,Damaged in Transit,4,1486.16,Refunded
+261,8019,2024-11-20 13:53:00,Size/Fit Issue,2,3801.98,Refunded
+262,8035,2024-11-26 18:43:00,Damaged in Transit,1,1933.21,Refunded
+263,8044,2024-12-02 11:38:00,Defective Product,3,8721.54,Refunded
+264,8058,2024-12-03 15:27:00,Damaged in Transit,1,585.10,Refunded
+265,8080,2024-11-29 12:13:00,Changed Mind,1,751.48,Refunded
+266,8102,2024-11-29 18:48:00,Changed Mind,1,0.00,Rejected
+267,8163,2024-12-04 16:07:00,Defective Product,1,425.13,Refunded
+268,8161,2024-11-23 09:01:00,Defective Product,1,483.91,Approved
+269,8190,2024-11-27 14:55:00,Changed Mind,1,5108.07,Refunded
+270,8345,2024-12-03 19:13:00,Defective Product,1,587.90,Refunded
+271,8400,2024-12-11 09:25:00,Quality Not as Expected,1,1669.64,Refunded
+272,8401,2024-12-13 20:21:00,Quality Not as Expected,2,5553.24,Refunded
+273,8480,2024-12-06 10:02:00,Defective Product,1,523.88,Refunded
+274,8511,2024-12-19 20:59:00,Quality Not as Expected,1,243.43,Requested
+275,8544,2024-12-16 14:32:00,Quality Not as Expected,2,1338.52,Refunded
+276,8552,2024-12-15 15:13:00,Size/Fit Issue,1,21561.70,Refunded
+277,8612,2024-12-25 10:12:00,Damaged in Transit,1,491.75,Refunded
+278,8623,2024-12-15 18:49:00,Quality Not as Expected,1,2426.68,Refunded
+279,8621,2024-12-18 10:44:00,Late Delivery,1,358.47,Approved
+280,8633,2024-12-24 16:13:00,Defective Product,1,1474.99,Refunded
+281,8658,2024-12-23 12:09:00,Quality Not as Expected,1,2070.42,Refunded
+282,8672,2024-12-15 12:13:00,Size/Fit Issue,1,585.39,Refunded
+283,8748,2024-12-18 17:46:00,Defective Product,1,1669.64,Refunded
+284,8749,2024-12-23 11:11:00,Damaged in Transit,1,247.88,Refunded
+285,8763,2024-12-22 16:54:00,Changed Mind,1,2826.40,Refunded
+286,8839,2024-12-17 14:18:00,Defective Product,1,1439.81,Refunded
+287,8906,2024-12-30 09:51:00,Quality Not as Expected,1,183.53,Requested
+288,8992,2024-12-30 12:40:00,Late Delivery,1,1679.30,Approved
+289,9026,2025-01-04 13:27:00,Quality Not as Expected,1,683.56,Refunded
+290,9045,2025-01-01 18:29:00,Defective Product,2,358.54,Refunded
+291,9074,2024-12-30 14:25:00,Defective Product,1,2769.46,Refunded
+292,9117,2025-01-10 15:39:00,Quality Not as Expected,1,3415.02,Refunded
+293,9131,2025-01-08 14:41:00,Size/Fit Issue,1,9669.63,Refunded
+294,9176,2025-01-14 10:12:00,Damaged in Transit,1,1654.01,Requested
+295,9179,2025-01-12 10:23:00,Wrong Item Delivered,1,2546.46,Refunded
+296,9181,2025-01-08 09:17:00,Damaged in Transit,1,24289.73,Refunded
+297,9202,2025-01-07 10:51:00,Defective Product,3,1927.15,Approved
+298,9266,2025-01-16 16:18:00,Defective Product,1,119.24,Approved
+299,9267,2025-01-04 20:03:00,Damaged in Transit,1,313.08,Refunded
+300,9299,2025-01-10 16:04:00,Late Delivery,1,43673.01,Refunded
+301,9339,2025-01-11 16:14:00,Damaged in Transit,1,653.24,Refunded
+302,9340,2025-01-11 17:44:00,Late Delivery,1,2644.12,Refunded
+303,9351,2025-01-14 12:53:00,Damaged in Transit,2,6153.17,Approved
+304,9353,2025-01-10 14:08:00,Wrong Item Delivered,2,1086.58,Requested
+305,9388,2025-01-09 18:36:00,Size/Fit Issue,1,7892.95,Refunded
+306,9402,2025-01-11 16:43:00,Size/Fit Issue,1,2331.55,Refunded
+307,9442,2025-01-11 18:24:00,Wrong Item Delivered,1,1780.83,Refunded
+308,9488,2025-01-14 20:23:00,Size/Fit Issue,4,7073.87,Refunded
+309,9491,2025-01-20 11:12:00,Size/Fit Issue,2,11631.58,Refunded
+310,9496,2025-01-14 19:51:00,Defective Product,1,961.59,Refunded
+311,9507,2025-01-15 17:33:00,Defective Product,2,1657.73,Refunded
+312,9535,2025-01-17 13:30:00,Changed Mind,1,1675.40,Approved
+313,9582,2025-01-20 09:06:00,Size/Fit Issue,1,273.01,Refunded
+314,9592,2025-01-23 19:06:00,Quality Not as Expected,1,2749.25,Refunded
+315,9693,2025-01-22 18:31:00,Quality Not as Expected,3,9672.03,Refunded
+316,9703,2025-01-30 10:28:00,Size/Fit Issue,1,969.23,Refunded
+317,9773,2025-02-01 16:43:00,Late Delivery,2,1514.74,Refunded
+318,9829,2025-01-26 16:03:00,Defective Product,1,2769.82,Refunded
+319,9858,2025-01-27 19:45:00,Size/Fit Issue,1,476.34,Approved
+320,9859,2025-02-05 17:17:00,Damaged in Transit,1,1184.44,Approved
+321,9916,2025-02-09 18:00:00,Changed Mind,2,9054.12,Refunded
+322,9957,2025-02-05 20:14:00,Size/Fit Issue,4,840.75,Refunded
+323,9982,2025-01-31 11:45:00,Changed Mind,1,18014.50,Refunded
+324,9988,2025-02-05 19:04:00,Defective Product,3,4907.52,Refunded
+325,10011,2025-02-10 15:39:00,Defective Product,1,2418.72,Requested
+326,10019,2025-02-06 11:50:00,Damaged in Transit,3,4634.63,Approved
+327,10018,2025-01-29 19:03:00,Quality Not as Expected,1,2769.46,Refunded
+328,10089,2025-02-08 12:52:00,Damaged in Transit,1,651.74,Approved
+329,10107,2025-02-09 19:52:00,Size/Fit Issue,1,483.91,Refunded
+330,10106,2025-02-08 16:46:00,Quality Not as Expected,1,972.57,Requested
+331,10187,2025-02-10 09:34:00,Damaged in Transit,1,3036.76,Refunded
+332,10209,2025-02-02 18:40:00,Damaged in Transit,1,0.00,Rejected
+333,10210,2025-02-06 16:02:00,Damaged in Transit,1,818.93,Refunded
+334,10296,2025-02-06 14:53:00,Defective Product,1,1065.96,Refunded
+335,10303,2025-02-09 16:34:00,Quality Not as Expected,1,8560.28,Refunded
+336,10301,2025-02-07 12:51:00,Defective Product,1,1590.18,Refunded
+337,10317,2025-02-15 17:27:00,Quality Not as Expected,1,4166.62,Refunded
+338,10357,2025-02-07 16:10:00,Defective Product,1,0.00,Rejected
+339,10359,2025-02-10 19:22:00,Quality Not as Expected,3,6459.21,Refunded
+340,10454,2025-02-19 19:02:00,Defective Product,1,22844.83,Refunded
+341,10458,2025-02-13 20:35:00,Defective Product,1,7830.46,Refunded
+342,10459,2025-02-23 14:42:00,Quality Not as Expected,1,387.55,Refunded
+343,10462,2025-02-18 19:35:00,Quality Not as Expected,1,1729.75,Refunded
+344,10493,2025-02-24 10:44:00,Wrong Item Delivered,1,572.03,Refunded
+345,10521,2025-02-27 19:08:00,Damaged in Transit,1,5296.54,Approved
+346,10550,2025-03-01 13:06:00,Size/Fit Issue,1,217.54,Refunded
+347,10557,2025-02-23 16:26:00,Defective Product,1,21561.70,Refunded
+348,10586,2025-02-21 18:43:00,Size/Fit Issue,1,6558.45,Refunded
+349,10618,2025-02-23 14:14:00,Damaged in Transit,3,1159.29,Refunded
+350,10640,2025-02-22 09:04:00,Wrong Item Delivered,1,491.75,Refunded
+351,10772,2025-03-10 19:00:00,Size/Fit Issue,2,13740.90,Refunded
+352,10871,2025-03-05 10:35:00,Changed Mind,1,2311.01,Refunded
+353,10876,2025-02-26 19:53:00,Changed Mind,2,1752.89,Approved
+354,10889,2025-03-01 12:15:00,Damaged in Transit,3,9935.13,Refunded
+355,10887,2025-02-27 17:03:00,Defective Product,1,1474.99,Requested
+356,10907,2025-03-03 20:52:00,Damaged in Transit,3,65966.67,Refunded
+357,10929,2025-03-14 18:51:00,Quality Not as Expected,1,3185.19,Refunded
+358,10960,2025-03-07 13:55:00,Damaged in Transit,1,2564.21,Refunded
+359,10981,2025-03-11 18:57:00,Size/Fit Issue,1,897.49,Refunded
+360,10984,2025-03-09 19:40:00,Changed Mind,1,266.41,Refunded
+361,11037,2025-03-09 09:42:00,Late Delivery,1,822.25,Refunded
+362,11121,2025-03-17 13:56:00,Quality Not as Expected,1,438.84,Refunded
+363,11188,2025-03-18 13:58:00,Quality Not as Expected,1,13234.01,Approved
+364,11208,2025-03-19 15:44:00,Wrong Item Delivered,2,1143.40,Refunded
+365,11209,2025-03-18 10:30:00,Changed Mind,2,8191.48,Refunded
+366,11285,2025-03-20 17:12:00,Defective Product,1,1661.26,Requested
+367,11296,2025-03-17 18:26:00,Damaged in Transit,3,1870.95,Requested
+368,11353,2025-03-19 13:51:00,Wrong Item Delivered,1,1049.95,Approved
+369,11361,2025-03-17 11:51:00,Size/Fit Issue,1,1508.28,Refunded
+370,11365,2025-03-13 19:28:00,Defective Product,2,7901.09,Refunded
+371,11392,2025-03-24 14:44:00,Defective Product,1,361.98,Refunded
+372,11414,2025-03-20 09:45:00,Size/Fit Issue,1,1622.80,Refunded
+373,11519,2025-04-03 12:21:00,Wrong Item Delivered,4,31451.68,Refunded
+374,11531,2025-03-21 12:58:00,Defective Product,4,9384.28,Refunded
+375,11563,2025-04-05 11:58:00,Quality Not as Expected,2,5329.94,Refunded
+376,11634,2025-03-31 10:19:00,Wrong Item Delivered,2,454.02,Refunded
+377,11655,2025-03-29 19:29:00,Defective Product,2,3794.16,Refunded
+378,11709,2025-04-01 12:55:00,Defective Product,2,4754.96,Approved
+379,11712,2025-03-28 10:36:00,Quality Not as Expected,1,1877.83,Refunded
+380,11722,2025-03-26 15:39:00,Quality Not as Expected,3,1169.79,Refunded
+381,11751,2025-04-12 16:28:00,Defective Product,1,567.77,Refunded
+382,11829,2025-04-01 18:49:00,Size/Fit Issue,2,830.72,Requested
+383,11828,2025-03-29 14:06:00,Defective Product,1,0.00,Rejected
+384,11866,2025-04-09 18:30:00,Defective Product,2,3339.28,Requested
+385,11867,2025-03-30 20:45:00,Defective Product,1,165.35,Approved
+386,11892,2025-04-03 15:32:00,Size/Fit Issue,1,2554.93,Refunded
+387,11896,2025-04-14 12:07:00,Quality Not as Expected,1,1304.02,Refunded
+388,11912,2025-04-13 11:57:00,Quality Not as Expected,1,400.40,Refunded
+389,11960,2025-04-07 19:41:00,Size/Fit Issue,1,2096.63,Refunded
+390,11959,2025-04-07 09:39:00,Size/Fit Issue,1,584.08,Refunded
+391,11984,2025-04-08 12:25:00,Quality Not as Expected,1,471.52,Requested
+392,12023,2025-04-07 11:10:00,Damaged in Transit,1,1333.84,Refunded
+393,12090,2025-04-17 10:28:00,Wrong Item Delivered,1,4760.43,Refunded
+394,12164,2025-04-21 12:57:00,Size/Fit Issue,1,3496.15,Refunded
+395,12188,2025-04-08 14:07:00,Damaged in Transit,1,961.59,Refunded
+396,12194,2025-04-16 14:56:00,Defective Product,1,156.74,Refunded
+397,12234,2025-04-16 18:09:00,Quality Not as Expected,1,0.00,Rejected
+398,12284,2025-04-23 13:50:00,Quality Not as Expected,1,337.09,Refunded
+399,12286,2025-04-25 18:24:00,Quality Not as Expected,1,2655.74,Refunded
+400,12310,2025-04-14 15:59:00,Size/Fit Issue,3,1570.40,Refunded
+401,12307,2025-04-17 11:10:00,Quality Not as Expected,3,1136.91,Refunded
+402,12314,2025-04-21 16:44:00,Size/Fit Issue,3,0.00,Rejected
+403,12364,2025-04-20 17:23:00,Size/Fit Issue,3,1955.22,Requested
+404,12463,2025-04-28 20:47:00,Defective Product,1,0.00,Rejected
+405,12473,2025-04-24 09:34:00,Quality Not as Expected,1,2219.93,Approved
+406,12510,2025-04-20 10:39:00,Defective Product,3,10407.23,Refunded
+407,12509,2025-04-17 17:55:00,Wrong Item Delivered,1,19673.53,Refunded
+408,12520,2025-04-18 18:13:00,Defective Product,1,399.70,Refunded
+409,12523,2025-04-22 09:50:00,Changed Mind,1,2783.94,Requested
+410,12568,2025-04-23 11:48:00,Defective Product,1,12803.82,Refunded
+411,12566,2025-04-19 15:27:00,Defective Product,2,1047.76,Refunded
+412,12612,2025-04-18 19:19:00,Size/Fit Issue,2,383.31,Refunded
+413,12637,2025-04-28 16:33:00,Size/Fit Issue,1,1822.73,Refunded
+414,12633,2025-04-28 11:18:00,Defective Product,2,4651.16,Refunded
+415,12694,2025-05-03 17:45:00,Quality Not as Expected,1,0.00,Rejected
+416,12732,2025-05-03 20:12:00,Damaged in Transit,1,43673.01,Requested
+417,12809,2025-05-03 18:21:00,Size/Fit Issue,1,3925.49,Refunded
+418,12849,2025-05-05 13:47:00,Damaged in Transit,1,851.98,Refunded
+419,12887,2025-04-26 19:08:00,Size/Fit Issue,2,34758.17,Approved
+420,12994,2025-05-02 12:50:00,Quality Not as Expected,2,3927.87,Refunded
+421,13047,2025-05-06 20:24:00,Wrong Item Delivered,1,1554.72,Approved
+422,13063,2025-05-06 10:32:00,Wrong Item Delivered,3,29352.84,Refunded
+423,13080,2025-05-12 16:49:00,Late Delivery,1,244.65,Refunded
+424,13108,2025-05-13 09:15:00,Wrong Item Delivered,1,4466.28,Refunded
+425,13131,2025-05-12 10:55:00,Defective Product,2,0.00,Rejected
+426,13135,2025-05-04 14:36:00,Changed Mind,1,2976.88,Refunded
+427,13174,2025-05-14 15:02:00,Defective Product,1,3113.72,Refunded
+428,13190,2025-05-09 15:19:00,Defective Product,1,0.00,Rejected
+429,13250,2025-05-14 14:10:00,Quality Not as Expected,1,1963.02,Refunded
+430,13331,2025-05-15 13:54:00,Damaged in Transit,1,683.47,Refunded
+431,13332,2025-05-12 15:45:00,Size/Fit Issue,2,3398.65,Approved
+432,13340,2025-05-21 19:55:00,Size/Fit Issue,1,4073.58,Refunded
+433,13411,2025-05-16 12:31:00,Quality Not as Expected,1,653.24,Refunded
+434,13412,2025-05-22 18:22:00,Defective Product,1,0.00,Rejected
+435,13423,2025-05-18 15:49:00,Damaged in Transit,1,2379.36,Refunded
+436,13441,2025-05-21 14:48:00,Size/Fit Issue,1,1514.04,Refunded
+437,13480,2025-05-17 17:51:00,Damaged in Transit,1,403.98,Refunded
+438,13502,2025-05-21 14:47:00,Size/Fit Issue,1,6454.31,Refunded
+439,13505,2025-05-26 13:24:00,Quality Not as Expected,1,2683.26,Refunded
+440,13557,2025-05-18 18:29:00,Quality Not as Expected,1,601.60,Approved
+441,13567,2025-05-27 10:39:00,Changed Mind,1,0.00,Rejected
+442,13583,2025-05-23 19:28:00,Quality Not as Expected,3,1773.54,Approved
+443,13582,2025-05-30 19:22:00,Late Delivery,1,2230.96,Refunded
+444,13623,2025-05-23 13:58:00,Size/Fit Issue,1,0.00,Rejected
+445,13685,2025-05-22 11:38:00,Damaged in Transit,1,299.97,Requested
+446,13684,2025-06-03 11:50:00,Size/Fit Issue,1,703.25,Refunded
+447,13731,2025-05-25 09:54:00,Defective Product,1,1276.93,Requested
+448,13735,2025-06-04 13:15:00,Size/Fit Issue,1,5149.93,Requested
+449,13737,2025-05-31 17:31:00,Quality Not as Expected,2,1677.96,Approved
+450,13768,2025-05-23 13:51:00,Wrong Item Delivered,2,1487.52,Refunded
+451,13766,2025-05-27 11:30:00,Defective Product,2,3543.58,Approved
+452,13856,2025-06-10 13:59:00,Size/Fit Issue,1,413.02,Approved
+453,13910,2025-05-30 20:00:00,Changed Mind,2,3350.80,Refunded
+454,13909,2025-06-05 10:52:00,Size/Fit Issue,1,7438.90,Refunded
+455,13920,2025-05-27 15:55:00,Defective Product,1,342.34,Refunded
+456,13957,2025-06-10 19:17:00,Quality Not as Expected,1,817.52,Refunded
+457,13956,2025-06-04 19:01:00,Wrong Item Delivered,1,1049.95,Approved
+458,13960,2025-05-31 10:10:00,Size/Fit Issue,1,971.97,Refunded
+459,14078,2025-05-31 12:48:00,Quality Not as Expected,4,790.80,Refunded
+460,14075,2025-06-11 15:19:00,Late Delivery,1,2412.77,Refunded
+461,14106,2025-06-10 10:29:00,Defective Product,1,12821.72,Refunded
+462,14130,2025-06-10 17:38:00,Size/Fit Issue,1,9154.73,Refunded
+463,14149,2025-06-15 13:14:00,Size/Fit Issue,1,2311.01,Refunded
+464,14148,2025-06-16 10:22:00,Damaged in Transit,1,3542.19,Refunded
+465,14161,2025-06-19 15:05:00,Late Delivery,1,2306.56,Refunded
+466,14183,2025-06-17 19:18:00,Defective Product,1,2092.95,Refunded
+467,14213,2025-06-10 13:08:00,Size/Fit Issue,4,4017.25,Refunded
+468,14217,2025-06-13 16:54:00,Damaged in Transit,1,297.13,Refunded
+469,14216,2025-06-13 17:24:00,Size/Fit Issue,1,224.91,Refunded
+470,14236,2025-06-16 20:31:00,Size/Fit Issue,1,388.22,Refunded
+471,14238,2025-06-15 17:25:00,Quality Not as Expected,2,308.69,Approved
+472,14250,2025-06-18 15:37:00,Size/Fit Issue,1,1992.11,Refunded
+473,14266,2025-06-18 15:40:00,Changed Mind,1,6410.88,Refunded
+474,14282,2025-06-19 19:43:00,Defective Product,1,26076.17,Refunded
+475,14375,2025-06-10 15:37:00,Late Delivery,1,1900.99,Approved
+476,14441,2025-06-19 20:53:00,Defective Product,1,0.00,Rejected
+477,14452,2025-06-12 20:34:00,Defective Product,3,11190.15,Refunded
+478,14465,2025-06-26 11:55:00,Late Delivery,1,299.97,Refunded
+479,14500,2025-06-19 20:53:00,Damaged in Transit,1,523.88,Refunded
+480,14516,2025-06-25 19:04:00,Defective Product,1,2385.14,Approved
+481,14569,2025-06-18 17:55:00,Size/Fit Issue,1,4095.74,Refunded
+482,14691,2025-06-21 18:01:00,Size/Fit Issue,1,2096.63,Refunded
+483,14693,2025-06-24 15:38:00,Damaged in Transit,3,24864.90,Refunded
+484,14707,2025-06-24 10:06:00,Wrong Item Delivered,1,131.52,Refunded
+485,14801,2025-06-24 19:20:00,Size/Fit Issue,1,523.88,Approved
+486,14813,2025-07-02 11:24:00,Quality Not as Expected,1,213.97,Refunded
+487,14839,2025-06-28 17:02:00,Wrong Item Delivered,1,4668.76,Refunded
+488,14892,2025-06-29 10:52:00,Size/Fit Issue,2,5553.24,Refunded
+489,14930,2025-07-09 12:06:00,Quality Not as Expected,1,165.35,Refunded
+490,14943,2025-07-08 14:17:00,Size/Fit Issue,1,7438.90,Refunded
+491,14955,2025-07-13 10:10:00,Defective Product,1,1740.10,Refunded
+492,14960,2025-07-07 10:22:00,Size/Fit Issue,1,3935.63,Requested
+493,14961,2025-07-06 16:35:00,Defective Product,1,971.97,Refunded
+494,14992,2025-07-12 15:11:00,Defective Product,1,1214.81,Refunded
+495,15015,2025-07-11 15:22:00,Damaged in Transit,2,1892.28,Refunded
+496,15097,2025-07-14 13:03:00,Changed Mind,1,0.00,Rejected
+497,15117,2025-07-06 10:10:00,Size/Fit Issue,3,1209.42,Requested
+498,15255,2025-07-14 09:51:00,Quality Not as Expected,1,683.47,Refunded
+499,15263,2025-07-24 12:17:00,Defective Product,1,4798.38,Refunded
+500,15265,2025-07-20 12:33:00,Quality Not as Expected,1,795.22,Refunded
+501,15280,2025-07-10 10:11:00,Damaged in Transit,2,452.64,Refunded
+502,15286,2025-07-22 09:12:00,Wrong Item Delivered,1,168.35,Refunded
+503,15321,2025-07-24 18:31:00,Damaged in Transit,2,4079.44,Approved
+504,15408,2025-07-22 19:03:00,Quality Not as Expected,2,4093.70,Refunded
+505,15493,2025-07-23 11:56:00,Wrong Item Delivered,2,1267.72,Requested
+506,15497,2025-07-16 13:17:00,Defective Product,1,2392.11,Refunded
+507,15500,2025-07-21 11:51:00,Size/Fit Issue,2,411.14,Approved
+508,15504,2025-07-25 12:10:00,Damaged in Transit,2,5538.92,Refunded
+509,15505,2025-07-30 11:55:00,Defective Product,1,578.51,Refunded
+510,15543,2025-07-27 12:50:00,Size/Fit Issue,1,2181.56,Approved
+511,15552,2025-07-22 20:39:00,Changed Mind,2,3801.98,Requested
+512,15570,2025-07-21 11:45:00,Damaged in Transit,1,40104.19,Approved
+513,15641,2025-07-23 09:50:00,Wrong Item Delivered,1,0.00,Rejected
+514,15659,2025-07-31 19:15:00,Quality Not as Expected,3,5026.20,Refunded
+515,15660,2025-07-20 14:35:00,Defective Product,1,2125.11,Requested
+516,15665,2025-07-28 10:44:00,Defective Product,1,1258.42,Approved
+517,15695,2025-07-29 09:21:00,Late Delivery,1,2486.96,Refunded
+518,15718,2025-07-27 11:11:00,Late Delivery,1,1828.76,Refunded
+519,15721,2025-07-28 18:02:00,Size/Fit Issue,1,2317.72,Refunded
+520,15816,2025-08-03 10:00:00,Late Delivery,1,428.87,Refunded
+521,15828,2025-08-05 09:07:00,Damaged in Transit,3,1000.86,Refunded
+522,15835,2025-08-02 14:53:00,Quality Not as Expected,1,38833.01,Refunded
+523,15878,2025-08-10 09:04:00,Damaged in Transit,1,2186.45,Approved
+524,15916,2025-08-01 19:34:00,Defective Product,1,1893.95,Approved
+525,15917,2025-08-06 20:10:00,Damaged in Transit,1,18492.78,Refunded
+526,15984,2025-07-29 13:34:00,Quality Not as Expected,1,10263.24,Refunded
+527,15985,2025-08-05 09:50:00,Quality Not as Expected,1,21561.70,Refunded
+528,16018,2025-08-09 11:51:00,Defective Product,3,36047.43,Refunded
+529,16057,2025-08-03 17:14:00,Quality Not as Expected,2,0.00,Rejected
+530,16061,2025-08-07 15:58:00,Quality Not as Expected,1,1049.95,Refunded
+531,16077,2025-08-08 16:15:00,Quality Not as Expected,4,21238.40,Approved
+532,16095,2025-08-10 15:15:00,Defective Product,3,1836.42,Refunded
+533,16180,2025-08-13 20:18:00,Quality Not as Expected,1,1457.32,Refunded
+534,16191,2025-08-10 10:30:00,Damaged in Transit,3,4070.34,Refunded
+535,16218,2025-08-08 18:32:00,Quality Not as Expected,1,688.39,Requested
+536,16217,2025-08-10 19:11:00,Size/Fit Issue,1,1219.90,Refunded
+537,16272,2025-08-09 19:33:00,Size/Fit Issue,1,3223.36,Refunded
+538,16274,2025-08-21 09:02:00,Damaged in Transit,1,508.75,Refunded
+539,16276,2025-08-14 12:15:00,Wrong Item Delivered,1,4699.54,Refunded
+540,16333,2025-08-16 14:31:00,Quality Not as Expected,2,3926.66,Refunded
+541,16359,2025-08-10 12:31:00,Damaged in Transit,1,3203.72,Refunded
+542,16480,2025-08-11 20:17:00,Defective Product,1,0.00,Rejected
+543,16481,2025-08-18 20:12:00,Wrong Item Delivered,1,321.25,Refunded
+544,16610,2025-08-15 15:10:00,Defective Product,1,922.19,Refunded
+545,16653,2025-08-21 09:55:00,Size/Fit Issue,2,11631.58,Refunded
+546,16652,2025-08-28 09:21:00,Quality Not as Expected,1,8560.28,Requested
+547,16683,2025-08-26 14:16:00,Quality Not as Expected,1,205.57,Requested
+548,16692,2025-08-19 12:19:00,Defective Product,1,2110.18,Refunded
+549,16697,2025-08-27 15:14:00,Damaged in Transit,1,1976.75,Refunded
+550,16746,2025-08-19 15:32:00,Defective Product,1,451.68,Refunded
+551,16815,2025-08-14 10:40:00,Size/Fit Issue,1,1487.86,Refunded
+552,16845,2025-08-23 18:46:00,Size/Fit Issue,2,5760.96,Refunded
+553,16855,2025-08-19 17:10:00,Size/Fit Issue,1,2551.31,Refunded
+554,16859,2025-08-25 13:11:00,Quality Not as Expected,1,1402.66,Refunded
+555,16877,2025-08-18 09:37:00,Defective Product,1,2513.19,Refunded
+556,16899,2025-08-24 19:14:00,Quality Not as Expected,1,405.37,Refunded
+557,16969,2025-08-29 13:50:00,Size/Fit Issue,3,7408.19,Refunded
+558,16971,2025-08-21 13:58:00,Defective Product,1,197.70,Approved
+559,16979,2025-08-25 14:40:00,Wrong Item Delivered,1,5878.94,Approved
+560,16994,2025-08-29 11:43:00,Quality Not as Expected,1,1093.46,Refunded
+561,17062,2025-08-25 10:52:00,Size/Fit Issue,1,972.57,Refunded
+562,17064,2025-09-06 09:26:00,Defective Product,1,5497.41,Refunded
+563,17067,2025-08-30 13:13:00,Size/Fit Issue,1,474.96,Refunded
+564,17095,2025-09-05 14:08:00,Quality Not as Expected,2,5895.35,Refunded
+565,17144,2025-08-29 17:19:00,Size/Fit Issue,1,876.26,Refunded
+566,17148,2025-08-27 20:14:00,Size/Fit Issue,1,509.61,Requested
+567,17146,2025-09-01 16:04:00,Size/Fit Issue,1,614.05,Refunded
+568,17161,2025-09-02 14:06:00,Wrong Item Delivered,1,3866.67,Approved
+569,17179,2025-08-23 18:02:00,Quality Not as Expected,4,8801.87,Refunded
+570,17256,2025-09-10 11:47:00,Defective Product,1,2125.11,Approved
+571,17375,2025-09-07 15:37:00,Defective Product,1,4743.84,Refunded
+572,17392,2025-09-02 16:05:00,Size/Fit Issue,1,3866.67,Refunded
+573,17393,2025-09-02 14:01:00,Defective Product,2,4439.86,Requested
+574,17532,2025-09-09 13:20:00,Quality Not as Expected,2,0.00,Rejected
+575,17553,2025-09-11 11:11:00,Quality Not as Expected,1,8068.58,Refunded
+576,17575,2025-09-14 09:33:00,Changed Mind,1,9971.60,Refunded
+577,17687,2025-09-14 18:51:00,Size/Fit Issue,1,1900.99,Refunded
+578,17690,2025-09-08 18:40:00,Changed Mind,1,2756.18,Refunded
+579,17718,2025-09-06 16:35:00,Size/Fit Issue,1,961.59,Refunded
+580,17748,2025-09-03 19:41:00,Size/Fit Issue,2,7829.63,Refunded
+581,17785,2025-09-05 15:46:00,Damaged in Transit,2,502.14,Requested
+582,17790,2025-09-13 13:30:00,Size/Fit Issue,1,3389.66,Refunded
+583,17831,2025-09-16 15:06:00,Quality Not as Expected,1,34507.01,Refunded
+584,17907,2025-09-07 14:41:00,Defective Product,1,1197.47,Requested
+585,17911,2025-09-09 15:15:00,Defective Product,2,13117.45,Refunded
+586,17929,2025-09-08 19:46:00,Size/Fit Issue,1,1822.73,Refunded
+587,17979,2025-09-15 17:48:00,Quality Not as Expected,1,389.93,Refunded
+588,18059,2025-09-18 10:14:00,Defective Product,2,0.00,Rejected
+589,18080,2025-09-22 15:07:00,Changed Mind,1,762.88,Refunded
+590,18093,2025-09-19 14:59:00,Damaged in Transit,1,0.00,Rejected
+591,18102,2025-09-26 16:33:00,Defective Product,1,178.67,Refunded
+592,18179,2025-09-12 15:56:00,Quality Not as Expected,3,312.02,Refunded
+593,18196,2025-09-19 20:05:00,Size/Fit Issue,1,926.74,Refunded
+594,18202,2025-09-24 10:54:00,Damaged in Transit,1,728.16,Refunded
+595,18200,2025-09-17 09:37:00,Damaged in Transit,1,683.44,Approved
+596,18204,2025-09-24 09:04:00,Damaged in Transit,1,2953.03,Refunded
+597,18205,2025-09-18 15:07:00,Defective Product,4,160652.68,Refunded
+598,18230,2025-09-20 19:48:00,Quality Not as Expected,1,218.10,Requested
+599,18245,2025-09-23 13:51:00,Damaged in Transit,1,4228.07,Refunded
+600,18248,2025-09-15 12:01:00,Quality Not as Expected,1,6559.79,Refunded
+601,18276,2025-09-15 12:48:00,Late Delivery,2,1030.96,Refunded
+602,18277,2025-09-25 17:23:00,Damaged in Transit,1,662.81,Refunded
+603,18294,2025-09-27 10:31:00,Damaged in Transit,1,708.52,Requested
+604,18303,2025-09-26 18:18:00,Changed Mind,2,4354.65,Refunded
+605,18385,2025-09-29 18:52:00,Quality Not as Expected,1,1758.01,Refunded
+606,18384,2025-09-23 20:43:00,Quality Not as Expected,2,394.38,Approved
+607,18399,2025-09-19 20:09:00,Quality Not as Expected,2,1672.42,Refunded
+608,18429,2025-09-23 18:35:00,Quality Not as Expected,1,777.85,Requested
+609,18462,2025-09-18 11:16:00,Defective Product,1,961.59,Refunded
+610,18463,2025-09-27 16:52:00,Defective Product,1,2551.31,Refunded
+611,18476,2025-10-04 14:33:00,Size/Fit Issue,1,1278.06,Refunded
+612,18529,2025-10-06 18:17:00,Damaged in Transit,1,1761.86,Refunded
+613,18557,2025-09-27 10:28:00,Size/Fit Issue,3,44007.39,Refunded
+614,18556,2025-09-29 17:36:00,Changed Mind,1,2555.89,Refunded
+615,18595,2025-09-22 11:15:00,Size/Fit Issue,1,482.30,Refunded
+616,18625,2025-10-01 19:50:00,Defective Product,2,10391.74,Refunded
+617,18677,2025-10-08 11:26:00,Quality Not as Expected,1,2042.38,Refunded
+618,18680,2025-09-28 14:22:00,Defective Product,1,1635.84,Refunded
+619,18704,2025-09-29 10:30:00,Late Delivery,1,560.23,Refunded
+620,18747,2025-10-04 19:24:00,Wrong Item Delivered,1,5005.77,Refunded
+621,18847,2025-10-10 11:29:00,Quality Not as Expected,1,964.43,Refunded
+622,18921,2025-10-11 16:05:00,Defective Product,1,459.05,Refunded
+623,18932,2025-10-02 17:18:00,Wrong Item Delivered,1,3039.94,Approved
+624,18931,2025-10-08 18:46:00,Quality Not as Expected,1,17948.10,Refunded
+625,18956,2025-10-05 17:18:00,Defective Product,1,378.97,Refunded
+626,18983,2025-10-06 12:20:00,Changed Mind,1,6927.74,Refunded
+627,19013,2025-10-01 19:12:00,Quality Not as Expected,2,6593.44,Refunded
+628,19033,2025-10-07 10:45:00,Size/Fit Issue,2,555.90,Refunded
+629,19107,2025-10-11 10:33:00,Wrong Item Delivered,3,2433.90,Refunded
+630,19273,2025-10-07 17:06:00,Quality Not as Expected,1,1387.50,Refunded
+631,19361,2025-10-17 19:19:00,Size/Fit Issue,1,567.77,Refunded
+632,19360,2025-10-22 15:43:00,Quality Not as Expected,1,2620.12,Refunded
+633,19434,2025-10-23 09:25:00,Quality Not as Expected,1,1672.71,Refunded
+634,19482,2025-10-10 18:40:00,Defective Product,4,3483.42,Refunded
+635,19484,2025-10-10 15:04:00,Damaged in Transit,2,6407.44,Refunded
+636,19503,2025-10-09 10:44:00,Size/Fit Issue,1,1817.87,Refunded
+637,19593,2025-10-17 12:49:00,Damaged in Transit,2,4651.16,Refunded
+638,19608,2025-10-13 13:58:00,Size/Fit Issue,1,4970.44,Refunded
+639,19673,2025-10-19 11:49:00,Quality Not as Expected,3,21490.59,Approved
+640,19746,2025-10-27 14:13:00,Quality Not as Expected,2,1579.22,Refunded
+641,19756,2025-10-18 15:15:00,Damaged in Transit,2,5026.38,Approved
+642,19801,2025-10-23 09:38:00,Size/Fit Issue,1,197.19,Refunded
+643,19913,2025-10-20 13:12:00,Quality Not as Expected,2,4621.76,Refunded
+644,19977,2025-10-18 19:32:00,Defective Product,1,2769.46,Refunded
+645,20078,2025-10-24 09:09:00,Damaged in Transit,3,1880.95,Refunded
+646,20131,2025-10-23 15:49:00,Quality Not as Expected,1,1474.99,Requested
+647,20130,2025-10-27 12:17:00,Size/Fit Issue,2,19568.56,Refunded
+648,20141,2025-10-22 14:20:00,Wrong Item Delivered,1,632.74,Refunded
+649,20178,2025-10-18 13:57:00,Size/Fit Issue,1,1055.84,Refunded
+650,20201,2025-10-25 18:16:00,Changed Mind,2,6397.42,Refunded
+651,20198,2025-10-30 13:31:00,Size/Fit Issue,1,3799.23,Approved
+652,20230,2025-10-30 19:46:00,Quality Not as Expected,1,7441.28,Refunded
+653,20231,2025-10-31 18:42:00,Quality Not as Expected,1,19789.29,Refunded
+654,20250,2025-10-25 16:10:00,Defective Product,2,3711.05,Refunded
+655,20324,2025-10-25 18:40:00,Size/Fit Issue,1,2660.65,Approved
+656,20372,2025-10-30 20:15:00,Defective Product,1,3260.42,Refunded
+657,20384,2025-10-27 16:42:00,Changed Mind,1,807.41,Refunded
+658,20430,2025-11-03 18:07:00,Defective Product,1,323.25,Refunded
+659,20439,2025-10-31 12:17:00,Damaged in Transit,1,0.00,Rejected
+660,20445,2025-11-03 20:03:00,Size/Fit Issue,1,1590.18,Approved
+661,20446,2025-10-25 16:23:00,Defective Product,4,3270.08,Refunded
+662,20489,2025-10-27 14:00:00,Changed Mind,1,817.52,Refunded
+663,20492,2025-10-28 19:48:00,Quality Not as Expected,2,1367.12,Refunded
+664,20501,2025-10-23 20:27:00,Defective Product,1,2310.88,Refunded
+665,20504,2025-10-25 15:10:00,Quality Not as Expected,3,9611.16,Refunded
+666,20518,2025-10-29 13:02:00,Damaged in Transit,1,16060.01,Refunded
+667,20637,2025-10-29 16:30:00,Quality Not as Expected,2,1622.60,Refunded
+668,20682,2025-10-25 09:19:00,Size/Fit Issue,1,197.70,Refunded
+669,20689,2025-10-26 12:50:00,Size/Fit Issue,1,2199.81,Refunded
+670,20782,2025-10-24 14:20:00,Changed Mind,1,2769.46,Refunded
+671,20839,2025-11-03 19:31:00,Defective Product,3,0.00,Rejected
+672,20921,2025-10-25 15:33:00,Size/Fit Issue,1,653.24,Approved
+673,20934,2025-10-30 10:16:00,Size/Fit Issue,1,2022.55,Refunded
+674,21003,2025-10-31 13:05:00,Quality Not as Expected,1,29008.66,Refunded
+675,21004,2025-10-30 11:40:00,Size/Fit Issue,1,357.81,Requested
+676,21019,2025-11-04 14:19:00,Defective Product,1,518.72,Refunded
+677,21036,2025-11-11 16:45:00,Quality Not as Expected,2,1488.90,Requested
+678,21047,2025-10-31 17:25:00,Defective Product,1,2181.56,Refunded
+679,21075,2025-11-02 18:31:00,Late Delivery,3,2050.68,Refunded
+680,21152,2025-11-03 16:40:00,Size/Fit Issue,2,0.00,Rejected
+681,21194,2025-11-03 17:33:00,Size/Fit Issue,1,1329.44,Requested
+682,21197,2025-11-08 13:51:00,Quality Not as Expected,1,4356.01,Refunded
+683,21226,2025-11-10 18:14:00,Damaged in Transit,1,0.00,Rejected
+684,21264,2025-11-11 16:45:00,Quality Not as Expected,1,3520.98,Requested
+685,21277,2025-11-07 16:48:00,Defective Product,1,0.00,Rejected
+686,21503,2025-11-07 19:31:00,Changed Mind,1,103.42,Refunded
+687,21516,2025-11-13 17:00:00,Wrong Item Delivered,1,119.24,Refunded
+688,21518,2025-11-08 16:45:00,Quality Not as Expected,1,130.76,Refunded
+689,21542,2025-11-18 16:23:00,Size/Fit Issue,3,1397.00,Refunded
+690,21698,2025-11-14 13:55:00,Defective Product,3,490.27,Refunded
+691,21721,2025-11-13 16:35:00,Defective Product,1,2706.10,Refunded
+692,21724,2025-11-15 16:10:00,Damaged in Transit,2,1072.47,Refunded
+693,21774,2025-11-11 12:29:00,Quality Not as Expected,1,42974.98,Refunded
+694,21775,2025-11-15 18:37:00,Quality Not as Expected,1,0.00,Rejected
+695,21795,2025-11-07 18:54:00,Defective Product,1,795.22,Refunded
+696,21819,2025-11-15 16:22:00,Size/Fit Issue,2,694.37,Refunded
+697,21841,2025-11-08 12:12:00,Late Delivery,1,849.78,Refunded
+698,21843,2025-11-14 10:44:00,Quality Not as Expected,1,1765.02,Refunded
+699,21851,2025-11-12 13:09:00,Defective Product,1,2649.55,Refunded
+700,21860,2025-11-07 18:57:00,Quality Not as Expected,1,1524.87,Refunded
+701,21861,2025-11-06 20:17:00,Size/Fit Issue,4,1470.55,Requested
+702,21865,2025-11-09 20:21:00,Size/Fit Issue,3,2062.67,Refunded
+703,21871,2025-11-15 11:03:00,Changed Mind,1,757.63,Requested
+704,21918,2025-11-22 09:23:00,Size/Fit Issue,1,8578.95,Refunded
+705,21920,2025-11-10 15:39:00,Defective Product,1,3198.16,Refunded
+706,21970,2025-11-13 17:45:00,Size/Fit Issue,2,1047.76,Refunded
+707,21973,2025-11-15 17:37:00,Defective Product,1,1788.59,Refunded
+708,22011,2025-11-18 17:23:00,Changed Mind,1,0.00,Rejected
+709,22030,2025-11-11 09:17:00,Quality Not as Expected,2,16844.75,Refunded
+710,22053,2025-11-15 13:39:00,Size/Fit Issue,1,4237.98,Refunded
+711,22052,2025-11-15 13:42:00,Quality Not as Expected,1,2769.46,Refunded
+712,22162,2025-11-12 09:01:00,Size/Fit Issue,1,1913.80,Approved
+713,22158,2025-11-16 12:45:00,Changed Mind,1,971.97,Refunded
+714,22178,2025-11-23 15:08:00,Defective Product,3,7113.81,Refunded
+715,22284,2025-11-14 13:49:00,Size/Fit Issue,2,24599.49,Refunded
+716,22345,2025-11-23 13:38:00,Size/Fit Issue,3,471.80,Refunded
+717,22346,2025-11-21 15:02:00,Quality Not as Expected,1,1428.54,Refunded
+718,22424,2025-11-16 16:27:00,Defective Product,1,3866.67,Refunded
+719,22425,2025-11-12 18:21:00,Size/Fit Issue,1,3506.84,Refunded
+720,22442,2025-11-23 13:08:00,Quality Not as Expected,1,458.80,Refunded
+721,22490,2025-11-16 14:03:00,Damaged in Transit,1,2564.71,Refunded
+722,22527,2025-11-14 18:01:00,Quality Not as Expected,1,5084.65,Refunded
+723,22526,2025-11-26 17:04:00,Defective Product,1,443.41,Refunded
+724,22544,2025-11-24 16:57:00,Quality Not as Expected,1,21177.53,Refunded
+725,22555,2025-11-25 16:28:00,Quality Not as Expected,1,3145.37,Refunded
+726,22559,2025-11-24 17:14:00,Quality Not as Expected,2,2687.50,Refunded
+727,22591,2025-11-18 18:07:00,Size/Fit Issue,1,1985.83,Refunded
+728,22643,2025-11-25 12:44:00,Wrong Item Delivered,2,1367.12,Refunded
+729,22644,2025-11-17 11:20:00,Size/Fit Issue,1,1364.74,Requested
+730,22673,2025-11-15 20:08:00,Wrong Item Delivered,2,961.59,Refunded
+731,22677,2025-11-22 20:26:00,Late Delivery,2,4158.74,Requested
+732,22692,2025-11-23 09:00:00,Defective Product,4,5460.54,Approved
+733,22881,2025-11-20 20:20:00,Quality Not as Expected,1,721.43,Refunded
+734,22907,2025-11-16 13:42:00,Defective Product,1,4704.04,Refunded
+735,22961,2025-11-21 12:18:00,Changed Mind,4,1994.00,Refunded
+736,22966,2025-11-22 17:28:00,Changed Mind,1,0.00,Rejected
+737,22992,2025-11-24 14:42:00,Defective Product,1,0.00,Rejected
+738,23008,2025-11-21 19:41:00,Defective Product,4,13350.36,Refunded
+739,23035,2025-11-21 09:35:00,Quality Not as Expected,1,411.94,Refunded
+740,23099,2025-11-16 14:04:00,Quality Not as Expected,1,3265.05,Refunded
+741,23131,2025-11-23 14:16:00,Changed Mind,1,1907.94,Refunded
+742,23132,2025-11-19 14:50:00,Defective Product,1,2325.58,Requested
+743,23195,2025-11-17 13:27:00,Defective Product,1,279.14,Refunded
+744,23197,2025-11-25 13:04:00,Quality Not as Expected,1,921.79,Refunded
+745,23223,2025-12-01 20:44:00,Quality Not as Expected,1,6293.60,Refunded
+746,23233,2025-11-28 11:38:00,Quality Not as Expected,2,43535.24,Refunded
+747,23326,2025-11-30 17:50:00,Changed Mind,1,1980.19,Refunded
+748,23446,2025-12-03 12:39:00,Quality Not as Expected,2,72981.72,Approved
+749,23449,2025-11-24 13:42:00,Damaged in Transit,1,3203.72,Refunded
+750,23562,2025-11-25 09:21:00,Size/Fit Issue,1,1900.99,Approved
+751,23588,2025-11-28 14:29:00,Late Delivery,1,34509.84,Approved
+752,23647,2025-11-30 19:11:00,Wrong Item Delivered,1,1206.14,Refunded
+753,23648,2025-12-02 10:14:00,Size/Fit Issue,2,2087.04,Approved
+754,23663,2025-12-05 19:34:00,Defective Product,2,1817.30,Refunded
+755,23670,2025-11-27 17:45:00,Size/Fit Issue,1,429.55,Requested
+756,23687,2025-12-01 13:43:00,Defective Product,4,2848.10,Approved
+757,23704,2025-11-27 19:57:00,Damaged in Transit,1,0.00,Rejected
+758,23795,2025-12-02 19:30:00,Defective Product,1,2453.27,Refunded
+759,23841,2025-11-29 19:49:00,Defective Product,1,0.00,Rejected
+760,23883,2025-12-07 14:29:00,Quality Not as Expected,1,24289.73,Refunded
+761,23884,2025-12-06 17:25:00,Size/Fit Issue,1,701.45,Approved
+762,23950,2025-11-30 14:56:00,Defective Product,2,14327.06,Refunded
+763,23971,2025-11-27 18:48:00,Size/Fit Issue,1,2198.65,Refunded
+764,23979,2025-11-30 14:56:00,Wrong Item Delivered,1,1740.10,Refunded
+765,23996,2025-11-25 11:56:00,Wrong Item Delivered,3,12221.22,Refunded
+766,24024,2025-12-03 16:51:00,Damaged in Transit,1,4374.58,Refunded
+767,24028,2025-12-07 11:19:00,Defective Product,1,2072.93,Refunded
+768,24029,2025-12-08 18:19:00,Size/Fit Issue,1,3505.53,Refunded
+769,24072,2025-12-02 11:23:00,Damaged in Transit,1,2580.92,Refunded
+770,24105,2025-12-03 13:30:00,Wrong Item Delivered,1,1788.12,Refunded
+771,24116,2025-11-30 19:56:00,Size/Fit Issue,2,5521.50,Refunded
+772,24172,2025-12-10 19:04:00,Quality Not as Expected,1,2776.62,Refunded
+773,24184,2025-12-01 14:48:00,Defective Product,2,54801.87,Refunded
+774,24211,2025-12-10 18:46:00,Size/Fit Issue,1,6969.95,Refunded
+775,24259,2025-11-28 15:48:00,Quality Not as Expected,1,3542.19,Refunded
+776,24261,2025-12-07 19:23:00,Size/Fit Issue,1,2284.41,Refunded
+777,24260,2025-12-02 17:42:00,Size/Fit Issue,2,1622.60,Refunded
+778,24297,2025-12-01 17:36:00,Quality Not as Expected,1,2943.85,Requested
+779,24350,2025-12-03 19:59:00,Quality Not as Expected,1,651.74,Refunded
+780,24372,2025-12-14 15:04:00,Damaged in Transit,1,313.08,Approved
+781,24370,2025-12-13 10:20:00,Size/Fit Issue,4,11613.88,Approved
+782,24397,2025-12-05 20:45:00,Defective Product,1,1552.92,Requested
+783,24404,2025-12-07 19:54:00,Wrong Item Delivered,1,754.05,Refunded
+784,24405,2025-12-02 11:36:00,Damaged in Transit,1,498.50,Refunded
+785,24491,2025-12-13 16:26:00,Defective Product,2,2041.92,Refunded
+786,24506,2025-12-12 09:47:00,Defective Product,1,921.79,Refunded
+787,24508,2025-12-15 18:22:00,Defective Product,1,0.00,Rejected
+788,24554,2025-12-06 15:00:00,Defective Product,1,797.15,Refunded
+789,24614,2025-12-10 15:51:00,Late Delivery,1,1474.99,Requested
+790,24618,2025-12-10 17:08:00,Quality Not as Expected,3,6015.12,Refunded
+791,24703,2025-12-15 19:27:00,Wrong Item Delivered,2,331.16,Refunded
+792,24702,2025-12-18 09:26:00,Size/Fit Issue,1,363.82,Refunded
+793,24769,2025-12-06 20:58:00,Size/Fit Issue,1,9910.90,Refunded
+794,24771,2025-12-15 12:08:00,Quality Not as Expected,1,803.39,Refunded
+795,24797,2025-12-03 20:02:00,Defective Product,1,1517.93,Refunded
+796,24798,2025-12-08 20:24:00,Size/Fit Issue,1,1761.86,Refunded
+797,24802,2025-12-08 17:03:00,Defective Product,4,6134.29,Refunded
+798,24852,2025-12-11 13:59:00,Quality Not as Expected,2,66842.96,Requested
+799,24875,2025-12-05 11:00:00,Size/Fit Issue,1,499.41,Requested
+800,24932,2025-12-13 12:33:00,Defective Product,1,3224.01,Refunded
+801,24931,2025-12-09 15:58:00,Defective Product,1,1992.11,Refunded
+802,24935,2025-12-07 17:22:00,Defective Product,3,12190.63,Refunded
+803,25019,2025-12-15 16:59:00,Wrong Item Delivered,1,30623.92,Refunded
+804,25020,2025-12-16 11:12:00,Defective Product,2,7947.57,Refunded
+805,25026,2025-12-14 10:41:00,Late Delivery,1,737.94,Approved
+806,25088,2025-12-09 19:28:00,Wrong Item Delivered,1,438.75,Refunded
+807,25119,2025-12-15 16:31:00,Quality Not as Expected,2,794.86,Approved
+808,25118,2025-12-10 20:09:00,Defective Product,2,70480.50,Refunded
+809,25215,2025-12-20 20:18:00,Quality Not as Expected,2,1242.60,Requested
+810,25251,2025-12-10 18:26:00,Defective Product,1,2156.10,Refunded
+811,25352,2025-12-12 16:57:00,Quality Not as Expected,3,7213.15,Refunded
+812,25477,2025-12-20 17:06:00,Size/Fit Issue,2,2608.04,Refunded
+813,25481,2025-12-12 15:21:00,Size/Fit Issue,1,2428.32,Refunded
+814,25484,2025-12-13 15:49:00,Size/Fit Issue,3,594.42,Refunded
+815,25530,2025-12-16 09:27:00,Size/Fit Issue,1,731.68,Refunded
+816,25534,2025-12-22 18:54:00,Damaged in Transit,1,33421.48,Refunded
+817,25598,2025-12-16 12:24:00,Defective Product,2,4462.80,Approved
+818,25678,2025-12-23 18:21:00,Size/Fit Issue,1,3730.05,Refunded
+819,25690,2025-12-22 09:10:00,Quality Not as Expected,2,47017.00,Refunded
+820,25692,2025-12-16 13:13:00,Defective Product,3,9935.13,Refunded
+821,25697,2025-12-11 14:32:00,Defective Product,1,633.86,Refunded
+822,25797,2025-12-10 18:55:00,Defective Product,2,506.54,Refunded
+823,25810,2025-12-20 17:06:00,Damaged in Transit,1,0.00,Rejected
+824,25809,2025-12-10 12:57:00,Damaged in Transit,1,482.30,Refunded
+825,25852,2025-12-15 14:01:00,Size/Fit Issue,1,324.94,Approved
+826,25885,2025-12-16 17:27:00,Size/Fit Issue,2,5214.78,Refunded
+827,25906,2025-12-27 20:06:00,Quality Not as Expected,2,369.78,Approved
+828,25951,2025-12-19 17:00:00,Late Delivery,1,5004.55,Refunded
+829,25999,2025-12-18 15:00:00,Defective Product,1,400.60,Refunded
+830,26025,2025-12-23 13:31:00,Quality Not as Expected,1,2548.27,Refunded
+831,26051,2025-12-22 18:46:00,Size/Fit Issue,2,68592.42,Refunded
+832,26073,2026-01-01 20:00:00,Size/Fit Issue,1,205.57,Refunded
+833,26151,2025-12-18 16:06:00,Size/Fit Issue,2,1084.75,Refunded
+834,26153,2025-12-24 14:08:00,Wrong Item Delivered,2,2066.48,Approved
+835,26227,2025-12-29 14:37:00,Size/Fit Issue,1,7830.46,Refunded
+836,26241,2025-12-20 18:57:00,Defective Product,3,0.00,Rejected
+837,26271,2025-12-28 10:23:00,Defective Product,4,8717.70,Refunded
+838,26373,2025-12-28 11:53:00,Size/Fit Issue,1,3496.15,Refunded
+839,26442,2025-12-25 16:16:00,Size/Fit Issue,1,4760.43,Approved
+840,26459,2025-12-27 13:53:00,Quality Not as Expected,1,2844.91,Refunded
+841,26463,2025-12-26 10:35:00,Defective Product,1,6141.25,Refunded
+842,26483,2026-01-01 16:43:00,Quality Not as Expected,4,3761.30,Refunded
+843,26489,2025-12-28 15:13:00,Defective Product,2,6830.04,Requested
+844,26643,2025-12-31 12:16:00,Quality Not as Expected,1,1403.48,Refunded
+845,26675,2025-12-26 15:49:00,Size/Fit Issue,1,591.18,Refunded
+846,26734,2026-01-02 15:07:00,Size/Fit Issue,1,2607.26,Refunded
+847,26790,2025-12-26 17:11:00,Wrong Item Delivered,1,186.49,Refunded
+848,26838,2026-01-04 10:04:00,Quality Not as Expected,1,14669.13,Refunded

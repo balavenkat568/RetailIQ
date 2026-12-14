@@ -1,0 +1,501 @@
+inventory_id,product_id,sku,product_name,category_name,supplier_name,product_status,cost_price,selling_price,quantity_available,reorder_level,inventory_cost_value,inventory_retail_value,stock_status,last_restock_date
+1,1,RIQ-BOO-0001,Nova Modern Fiction Novel Classic #001,Books,Shetty Aura Traders,Active,370.99,536.45,0,10,0.0,0.0,Out of Stock,2022-12-20
+53,53,RIQ-HOM-0053,Nova RO+UV Water Purifier Classic #053,Home Appliances,Shah Surya Distributors,Active,1556.38,2025.52,0,10,0.0,0.0,Out of Stock,2022-12-20
+58,58,RIQ-KIT-0058,Indus Cold Press Juicer Classic #058,Kitchen Appliances,Dugal Indus Commerce,Active,8348.32,10278.43,0,20,0.0,0.0,Out of Stock,2022-12-20
+60,60,RIQ-FOO-0060,Metro Slip-On Clogs Max #060,Footwear,Kothari Swift Industries,Active,1111.75,1539.56,0,20,0.0,0.0,Out of Stock,2022-12-20
+67,67,RIQ-FOO-0067,Vibe Mesh Running Shoes Plus #067,Footwear,Shroff Bharat Enterprises,Active,3572.63,4760.43,0,25,0.0,0.0,Out of Stock,2022-12-20
+74,74,RIQ-FUR-0074,Swift 3-Door Wardrobe Pro #074,Furniture,Bhasin Vibe Industries,Active,4311.78,5774.65,0,20,0.0,0.0,Out of Stock,2022-12-20
+89,89,RIQ-BOO-0089,Prime Data Engineering Handbook Classic #089,Books,Varughese Metro Industries,Active,798.17,1065.96,0,20,0.0,0.0,Out of Stock,2022-12-20
+92,92,RIQ-ELE-0092,Pulse Portable SSD 1TB Lite #092,Electronics,Shah Surya Distributors,Active,12734.21,15109.86,0,10,0.0,0.0,Out of Stock,2022-12-20
+99,99,RIQ-FOO-0099,Vibe Mesh Running Shoes Max #099,Footwear,Chawla Zenith Supply Co,Active,2886.77,3925.49,0,15,0.0,0.0,Out of Stock,2022-12-20
+120,120,RIQ-ELE-0120,Veda Wireless Earbuds Plus #120,Electronics,Morar Surya Retail Pvt Ltd,Active,24160.57,27798.03,0,10,0.0,0.0,Out of Stock,2022-12-20
+137,137,RIQ-ELE-0137,Prime 4K Smart Monitor Plus #137,Electronics,Chawla Zenith Supply Co,Active,2772.96,3502.56,0,20,0.0,0.0,Out of Stock,2022-12-20
+147,147,RIQ-MOB-0147,Surya 65W GaN Fast Charger Lite #147,Mobile Accessories,Mukherjee Surya Commerce,Active,1921.92,2762.72,0,15,0.0,0.0,Out of Stock,2022-12-20
+154,154,RIQ-GRO-0154,Crest Basmati Rice Classic 5kg Pro #154,Groceries,Balasubramanian Vibe Traders,Active,255.74,327.58,0,25,0.0,0.0,Out of Stock,2022-12-20
+201,201,RIQ-SPO-0201,Pulse Anti-Slip Yoga Mat Edition #201,Sports,Chandran Vibe Traders,Active,4808.53,6777.51,0,25,0.0,0.0,Out of Stock,2022-12-20
+205,205,RIQ-ELE-0205,Bharat Ultrabook Laptop Plus #205,Electronics,Morar Surya Retail Pvt Ltd,Active,18821.17,22811.54,0,20,0.0,0.0,Out of Stock,2022-12-20
+219,219,RIQ-GRO-0219,Indus Organic Toor Dal 2kg Classic #219,Groceries,Varty Prime Supply Co,Active,787.99,931.61,0,20,0.0,0.0,Out of Stock,2022-12-20
+275,275,RIQ-BEA-0275,Swift Aloe Moisturizer Lite #275,Beauty and Personal Care,Nayak Bharat Enterprises,Active,321.58,501.72,0,15,0.0,0.0,Out of Stock,2022-12-20
+363,363,RIQ-STA-0363,Metro Gel Pen Pack of 12 Pro #363,Stationery,Chana Pulse Traders,Active,139.42,189.15,0,30,0.0,0.0,Out of Stock,2022-12-20
+385,385,RIQ-STA-0385,Zenith Scientific Calculator Classic #385,Stationery,Kothari Swift Industries,Active,72.46,101.14,0,20,0.0,0.0,Out of Stock,2022-12-20
+408,408,RIQ-TOY-0408,Bharat 1000-Piece Puzzle V2 #408,Toys,Chauhan Metro Commerce,Active,1425.67,2036.31,0,25,0.0,0.0,Out of Stock,2022-12-20
+438,438,RIQ-FUR-0438,Surya TV Console Unit Classic #438,Furniture,Varughese Metro Industries,Active,13366.05,18258.34,0,20,0.0,0.0,Out of Stock,2022-12-20
+455,455,RIQ-FOO-0455,Aura Ethnic Jutti Pro #455,Footwear,Kapur Bharat Exports,Active,1447.24,1891.72,0,25,0.0,0.0,Out of Stock,2022-12-20
+469,469,RIQ-FOO-0469,Prime Ethnic Jutti Classic #469,Footwear,Balasubramanian Vibe Traders,Active,3710.75,5236.94,0,15,0.0,0.0,Out of Stock,2022-12-20
+476,476,RIQ-CLO-0476,Bharat Cotton Kurta Set Lite #476,Clothing,Varughese Metro Industries,Active,1618.02,2337.04,0,15,0.0,0.0,Out of Stock,2022-12-20
+480,480,RIQ-KIT-0480,Apex Stainless Electric Kettle Plus #480,Kitchen Appliances,Bhasin Vibe Industries,Active,7275.19,9669.63,0,30,0.0,0.0,Out of Stock,2022-12-20
+497,497,RIQ-BEA-0497,Vibe Herbal Hair Oil Max #497,Beauty and Personal Care,Chander Pulse Supply Co,Active,642.58,916.13,1,20,642.58,916.13,Low Stock,2022-12-20
+35,35,RIQ-BEA-0035,Crest Vitamin C Serum Plus #035,Beauty and Personal Care,Batra Zenith Distributors,Active,1212.86,1918.94,2,20,2425.72,3837.88,Low Stock,2022-12-20
+43,43,RIQ-TOY-0043,Indus STEM Robotics Kit Edition #043,Toys,Gade Surya Retail Pvt Ltd,Active,1158.26,1546.96,2,20,2316.52,3093.92,Low Stock,2022-12-20
+76,76,RIQ-MOB-0076,Zenith Braided USB-C Cable Lite #076,Mobile Accessories,Mukherjee Zenith Retail Pvt Ltd,Active,1687.33,2591.93,2,10,3374.66,5183.86,Low Stock,2022-12-20
+93,93,RIQ-KIT-0093,Crest Stainless Electric Kettle Plus #093,Kitchen Appliances,Bhatia Veda Exports,Inactive,3904.47,5296.54,2,25,7808.94,10593.08,Low Stock,2022-12-20
+136,136,RIQ-HOM-0136,Vibe Oil-Filled Room Heater Max #136,Home Appliances,Chadha Crest Distributors,Active,7156.14,8560.28,2,10,14312.28,17120.56,Low Stock,2022-12-20
+143,143,RIQ-AUT-0143,Indus Full HD Car Dashcam Series #143,Automotive Accessories,Shetty Aura Traders,Active,4692.8,6454.31,2,25,9385.6,12908.62,Low Stock,2022-12-20
+157,157,RIQ-FOO-0157,Apex Ethnic Jutti Plus #157,Footwear,Varughese Metro Industries,Active,1916.45,2686.59,2,20,3832.9,5373.18,Low Stock,2022-12-20
+185,185,RIQ-STA-0185,Indus Fountain Pen Brass Plus #185,Stationery,Nayak Bharat Enterprises,Active,554.09,519.01,2,20,1108.18,1038.02,Low Stock,2022-12-20
+286,286,RIQ-SPO-0286,Vibe Skipping Rope Speed Edition #286,Sports,Swamy Nova Commerce,Active,3753.0,5268.38,2,10,7506.0,10536.76,Low Stock,2022-12-20
+311,311,RIQ-BEA-0311,Veda Matte Lipstick Set Classic #311,Beauty and Personal Care,Bawa Prime Supply Co,Active,260.98,403.98,2,15,521.96,807.96,Low Stock,2022-12-20
+331,331,RIQ-CLO-0331,Apex Festive Silk Saree Series #331,Clothing,Shah Surya Distributors,Active,1331.28,1877.83,2,25,2662.56,3755.66,Low Stock,2022-12-20
+390,390,RIQ-KIT-0390,Veda Digital Air Fryer 4L V2 #390,Kitchen Appliances,Thaker Zenith Exports,Active,780.46,1055.84,2,25,1560.92,2111.68,Low Stock,2022-12-20
+407,407,RIQ-BEA-0407,Indus Charcoal Face Wash Lite #407,Beauty and Personal Care,Dar Zenith Supply Co,Active,1183.84,1875.36,2,15,2367.68,3750.72,Low Stock,2022-12-20
+413,413,RIQ-TOY-0413,Bharat Kids Art Easel Edition #413,Toys,Chander Pulse Supply Co,Active,883.68,1162.6,2,15,1767.36,2325.2,Low Stock,2022-12-20
+422,422,RIQ-GRO-0422,Indus Organic Toor Dal 2kg Classic #422,Groceries,Nagarajan Bharat Supply Co,Active,808.43,1049.95,2,25,1616.86,2099.9,Low Stock,2022-12-20
+460,460,RIQ-HEA-0460,Pulse Digital BP Monitor Lite #460,Health and Wellness,Bhatia Veda Exports,Active,1049.9,1428.54,2,10,2099.8,2857.08,Low Stock,2022-12-20
+462,462,RIQ-CLO-0462,Surya Cotton Kurta Set V2 #462,Clothing,Date Vibe Exports,Active,1866.31,2621.3,2,15,3732.62,5242.6,Low Stock,2022-12-20
+477,477,RIQ-GRO-0477,Nova Raw Forest Honey Lite #477,Groceries,Varughese Metro Industries,Active,478.26,612.76,2,10,956.52,1225.52,Low Stock,2022-12-20
+500,500,RIQ-MOB-0500,Surya Braided USB-C Cable Pro #500,Mobile Accessories,Bhasin Vibe Industries,Active,666.08,961.59,2,25,1332.16,1923.18,Low Stock,2022-12-20
+56,56,RIQ-FOO-0056,Indus Ethnic Jutti Edition #056,Footwear,Balasubramanian Vibe Traders,Active,529.37,777.85,3,10,1588.11,2333.55,Low Stock,2022-12-20
+258,258,RIQ-STA-0258,Crest A4 Copier Ream Max #258,Stationery,Dar Zenith Enterprises,Active,404.24,543.29,3,25,1212.72,1629.87,Low Stock,2022-12-20
+292,292,RIQ-ELE-0292,Apex Portable SSD 1TB Classic #292,Electronics,Chandran Vibe Traders,Active,3543.67,4474.53,4,20,14174.68,17898.12,Low Stock,2022-12-20
+445,445,RIQ-HEA-0445,Vibe Multivitamin 60 Tabs Max #445,Health and Wellness,Chandra Bharat Supply Co,Active,967.8,1328.26,4,25,3871.2,5313.04,Low Stock,2022-12-20
+47,47,RIQ-SPO-0047,Pulse Carbon Badminton Racket Max #047,Sports,Kothari Swift Industries,Active,1151.99,1535.76,5,15,5759.95,7678.8,Low Stock,2022-12-20
+206,206,RIQ-TOY-0206,Crest STEM Robotics Kit Lite #206,Toys,Chana Pulse Traders,Active,2003.14,2607.26,5,25,10015.7,13036.3,Low Stock,2022-12-20
+70,70,RIQ-TOY-0070,Indus Kids Art Easel Max #070,Toys,Chauhan Metro Commerce,Active,729.26,1032.39,6,10,4375.56,6194.34,Low Stock,2022-12-20
+102,102,RIQ-GRO-0102,Swift Kashmiri Almonds 500g Edition #102,Groceries,Bajwa Crest Exports,Active,649.53,818.93,6,30,3897.18,4913.58,Low Stock,2022-12-20
+183,183,RIQ-HOM-0183,Metro BLDC Ceiling Fan Pro #183,Home Appliances,Gade Surya Retail Pvt Ltd,Inactive,15232.24,19318.14,6,10,91393.44,115908.84,Low Stock,2022-12-20
+215,215,RIQ-BOO-0215,Swift Clean Architecture Classic #215,Books,Chandran Vibe Traders,Active,691.64,955.51,6,25,4149.84,5733.06,Low Stock,2022-12-20
+419,419,RIQ-STA-0419,Swift Hardbound Dot Journal Pro #419,Stationery,Narain Metro Retail Pvt Ltd,Active,433.02,614.05,6,10,2598.12,3684.3,Low Stock,2022-12-20
+20,20,RIQ-BOO-0020,Pulse Data Engineering Handbook Edition #020,Books,Shah Surya Distributors,Active,191.84,247.88,7,10,1342.88,1735.16,Low Stock,2022-12-20
+81,81,RIQ-ELE-0081,Indus Ultrabook Laptop V2 #081,Electronics,Shroff Bharat Enterprises,Active,26626.96,34509.84,7,10,186388.72,241568.88,Low Stock,2022-12-20
+165,165,RIQ-HOM-0165,Apex BLDC Ceiling Fan Lite #165,Home Appliances,Kothari Swift Industries,Active,13401.61,16604.36,7,10,93811.27,116230.52,Low Stock,2022-12-20
+429,429,RIQ-HOM-0429,Metro RO+UV Water Purifier Lite #429,Home Appliances,Date Vibe Exports,Active,17651.87,21561.7,8,10,141214.96,172493.6,Low Stock,2022-12-20
+484,484,RIQ-SPO-0484,Crest Carbon Badminton Racket Max #484,Sports,Varty Prime Supply Co,Active,2435.3,3209.64,8,25,19482.4,25677.12,Low Stock,2022-12-20
+59,59,RIQ-CLO-0059,Veda Linen Casual Shirt Max #059,Clothing,Manne Zenith Enterprises,Active,1571.37,2371.27,10,25,15713.7,23712.7,Low Stock,2022-12-20
+80,80,RIQ-KIT-0080,Pulse Cold Press Juicer Series #080,Kitchen Appliances,Narain Metro Retail Pvt Ltd,Active,4450.66,3768.56,10,20,44506.6,37685.6,Low Stock,2022-12-20
+112,112,RIQ-STA-0112,Pulse Magnetic Whiteboard Series #112,Stationery,Setty Aura Industries,Active,83.09,119.24,10,15,830.9,1192.4,Low Stock,2025-05-10
+114,114,RIQ-GRO-0114,Aura Basmati Rice Classic 5kg Edition #114,Groceries,Dara Apex Industries,Active,544.67,653.38,10,15,5446.7,6533.8,Low Stock,2022-12-20
+276,276,RIQ-GRO-0276,Pulse Filter Coffee Powder Max #276,Groceries,Chandra Bharat Supply Co,Active,161.7,197.7,10,25,1617.0,1977.0,Low Stock,2025-11-03
+410,410,RIQ-BEA-0410,Pulse Matte Lipstick Set Pro #410,Beauty and Personal Care,Bhatt Apex Commerce,Discontinued,419.04,650.49,10,20,4190.4,6504.9,Low Stock,2022-12-20
+103,103,RIQ-SPO-0103,Kisan Adjustable Dumbbell Set Lite #103,Sports,Bawa Prime Supply Co,Active,3679.46,4865.88,12,20,44153.52,58390.56,Low Stock,2022-12-20
+106,106,RIQ-MOB-0106,Crest Tempered Glass Guard Max #106,Mobile Accessories,Sengupta Veda Commerce,Discontinued,1677.66,2564.21,12,15,20131.92,30770.52,Low Stock,2022-12-20
+364,364,RIQ-FOO-0364,Vibe Memory Foam Sneakers Classic #364,Footwear,Manne Zenith Enterprises,Active,2436.71,3496.15,12,20,29240.52,41953.8,Low Stock,2022-12-20
+128,128,RIQ-BOO-0128,Veda SQL Mastery Guide Edition #128,Books,Chandran Vibe Traders,Active,798.6,1131.95,14,20,11180.4,15847.3,Low Stock,2022-12-20
+327,327,RIQ-FUR-0327,Veda Foldable Study Table Series #327,Furniture,Dar Zenith Supply Co,Active,6421.47,5513.31,15,30,96322.05,82699.65,Low Stock,2022-12-20
+110,110,RIQ-FUR-0110,Prime 3-Door Wardrobe Classic #110,Furniture,Chadha Crest Distributors,Active,14322.11,18569.4,16,30,229153.76,297110.4,Low Stock,2022-12-20
+452,452,RIQ-FUR-0452,Swift TV Console Unit Plus #452,Furniture,Gade Surya Retail Pvt Ltd,Active,2351.66,3223.36,17,15,39978.22,54797.12,Adequate,2022-12-20
+229,229,RIQ-FOO-0229,Zenith Ethnic Jutti V2 #229,Footwear,Kothari Swift Industries,Active,1031.95,1528.15,18,25,18575.1,27506.7,Low Stock,2022-12-20
+425,425,RIQ-SPO-0425,Indus Anti-Slip Yoga Mat Classic #425,Sports,Doctor Pulse Enterprises,Active,1709.04,2256.17,18,20,30762.72,40611.06,Low Stock,2022-12-20
+317,317,RIQ-MOB-0317,Apex 20000mAh Power Bank V2 #317,Mobile Accessories,Chopra Metro Industries,Active,921.04,1258.42,21,20,19341.84,26426.82,Adequate,2022-12-20
+369,369,RIQ-GRO-0369,Indus Organic Toor Dal 2kg Edition #369,Groceries,Gade Surya Retail Pvt Ltd,Active,163.5,205.57,21,30,3433.5,4316.97,Low Stock,2025-10-19
+142,142,RIQ-GRO-0142,Zenith Raw Forest Honey Plus #142,Groceries,Konda Apex Exports,Active,769.66,921.79,22,10,16932.52,20279.38,Adequate,2022-12-20
+251,251,RIQ-AUT-0251,Surya Vacuum Car Cleaner V2 #251,Automotive Accessories,Ganesan Zenith Distributors,Active,2872.68,3730.05,22,30,63198.96,82061.1,Low Stock,2022-12-20
+289,289,RIQ-GRO-0289,Pulse Darjeeling Green Tea Max #289,Groceries,Morar Surya Retail Pvt Ltd,Active,747.86,908.65,23,25,17200.78,20898.95,Low Stock,2022-12-20
+353,353,RIQ-BOO-0353,Nova Clean Architecture Plus #353,Books,Chander Pulse Supply Co,Active,702.69,971.97,25,30,17567.25,24299.25,Low Stock,2022-12-20
+15,15,RIQ-SPO-0015,Surya Football Size 5 V2 #015,Sports,Chopra Metro Industries,Active,5088.59,6955.07,29,30,147569.11,201697.03,Low Stock,2022-12-20
+148,148,RIQ-GRO-0148,Bharat Organic Toor Dal 2kg V2 #148,Groceries,Nayak Bharat Enterprises,Active,133.37,165.35,30,15,4001.1,4960.5,Adequate,2022-12-20
+254,254,RIQ-STA-0254,Apex Scientific Calculator Classic #254,Stationery,Chadha Crest Distributors,Active,236.08,225.96,30,25,7082.4,6778.8,Adequate,2022-12-20
+328,328,RIQ-FOO-0328,Kisan Mesh Running Shoes V2 #328,Footwear,Bawa Prime Supply Co,Active,2971.11,4342.42,31,10,92104.41,134615.02,Adequate,2022-12-20
+26,26,RIQ-FOO-0026,Pulse Slip-On Clogs Series #026,Footwear,Nagarajan Bharat Supply Co,Active,1205.39,1669.64,35,15,42188.65,58437.4,Adequate,2022-12-20
+24,24,RIQ-FOO-0024,Crest Slip-On Clogs Pro #024,Footwear,Nagarajan Bharat Supply Co,Active,3102.91,4228.07,36,10,111704.76,152210.52,Adequate,2025-07-28
+174,174,RIQ-FOO-0174,Zenith Slip-On Clogs Plus #174,Footwear,Shah Surya Distributors,Active,790.82,1179.25,36,10,28469.52,42453.0,Adequate,2022-12-20
+236,236,RIQ-BOO-0236,Prime Modern Fiction Novel Plus #236,Books,Chawla Zenith Supply Co,Active,700.67,946.14,36,10,25224.12,34061.04,Adequate,2025-08-16
+463,463,RIQ-BEA-0463,Metro Beard Trimmer Pro Edition #463,Beauty and Personal Care,Bajwa Crest Exports,Active,1134.47,1809.14,37,15,41975.39,66938.18,Adequate,2022-12-20
+267,267,RIQ-STA-0267,Nova Gel Pen Pack of 12 Series #267,Stationery,Mukherjee Zenith Retail Pvt Ltd,Active,320.39,446.61,38,15,12174.82,16971.18,Adequate,2022-12-20
+444,444,RIQ-FOO-0444,Swift Canvas Loafers V2 #444,Footwear,Narain Metro Retail Pvt Ltd,Active,1769.4,2325.58,38,10,67237.2,88372.04,Adequate,2025-08-29
+431,431,RIQ-CLO-0431,Crest Festive Silk Saree V2 #431,Clothing,Dar Zenith Supply Co,Active,1792.9,2664.97,39,30,69923.1,103933.83,Adequate,2025-10-03
+46,46,RIQ-HOM-0046,Aura Robotic Vacuum Cleaner V2 #046,Home Appliances,Thaker Zenith Exports,Active,17820.08,21988.89,42,15,748443.36,923533.38,Adequate,2022-12-20
+162,162,RIQ-GRO-0162,Prime Filter Coffee Powder Edition #162,Groceries,Kapur Bharat Exports,Active,937.18,1188.0,42,25,39361.56,49896.0,Adequate,2022-12-20
+116,116,RIQ-HEA-0116,Surya Pulse Oximeter Lite #116,Health and Wellness,Manne Zenith Enterprises,Active,1361.83,1805.38,44,15,59920.52,79436.72,Adequate,2022-12-20
+406,406,RIQ-KIT-0406,Crest Stainless Electric Kettle Plus #406,Kitchen Appliances,Sachar Nova Industries,Active,4708.55,5815.79,44,30,207176.2,255894.76,Adequate,2025-08-25
+384,384,RIQ-FOO-0384,Bharat Trekking Sandals Classic #384,Footwear,Doctor Pulse Enterprises,Active,1949.58,2620.75,45,15,87731.1,117933.75,Adequate,2022-12-20
+404,404,RIQ-FOO-0404,Apex Canvas Loafers Pro #404,Footwear,Bhatt Apex Commerce,Active,3586.28,5327.12,46,15,164968.88,245047.52,Adequate,2022-12-20
+83,83,RIQ-MOB-0083,Crest Tempered Glass Guard Lite #083,Mobile Accessories,Varty Prime Supply Co,Active,1076.43,1623.07,47,15,50592.21,76284.29,Adequate,2022-12-20
+243,243,RIQ-CLO-0243,Zenith Hooded Sweatshirt Lite #243,Clothing,Kothari Swift Industries,Active,1432.26,2186.45,47,15,67316.22,102763.15,Adequate,2022-12-20
+113,113,RIQ-ELE-0113,Veda Pro Smartphone Plus #113,Electronics,Swamy Nova Commerce,Active,14293.83,18504.85,48,10,686103.84,888232.8,Adequate,2022-12-20
+392,392,RIQ-GRO-0392,Indus Basmati Rice Classic 5kg Pro #392,Groceries,Shroff Bharat Enterprises,Inactive,333.38,397.73,48,15,16002.24,19091.04,Adequate,2022-12-20
+424,424,RIQ-GRO-0424,Crest Filter Coffee Powder Edition #424,Groceries,Mukherjee Surya Commerce,Active,230.15,273.01,48,10,11047.2,13104.48,Adequate,2022-12-20
+433,433,RIQ-HEA-0433,Zenith Ashwagandha Capsules Pro #433,Health and Wellness,Manne Zenith Enterprises,Active,1247.11,1761.86,49,10,61108.39,86331.14,Adequate,2022-12-20
+468,468,RIQ-GRO-0468,Pulse Basmati Rice Classic 5kg Series #468,Groceries,Korpal Crest Exports,Active,666.82,789.61,54,10,36008.28,42638.94,Overstocked,2022-12-20
+211,211,RIQ-FOO-0211,Aura Ethnic Jutti Series #211,Footwear,Shetty Aura Traders,Active,3728.18,5005.77,55,25,205049.9,275317.35,Adequate,2022-12-20
+448,448,RIQ-HEA-0448,Zenith Glucometer Test Kit Max #448,Health and Wellness,Chadha Crest Distributors,Active,2389.84,3505.53,55,10,131441.2,192804.15,Overstocked,2022-12-20
+161,161,RIQ-TOY-0161,Aura Wooden Chess Board Series #161,Toys,Chopra Metro Industries,Active,1523.45,2092.95,56,20,85313.2,117205.2,Adequate,2022-12-20
+412,412,RIQ-FOO-0412,Prime Slip-On Clogs Pro #412,Footwear,Kapur Bharat Exports,Active,1463.57,2125.11,57,25,83423.49,121131.27,Adequate,2022-12-20
+195,195,RIQ-CLO-0195,Bharat Cotton Kurta Set Plus #195,Clothing,Doctor Pulse Enterprises,Active,339.33,482.3,58,30,19681.14,27973.4,Adequate,2022-12-20
+5,5,RIQ-STA-0005,Kisan Gel Pen Pack of 12 V2 #005,Stationery,Date Vibe Exports,Active,547.39,427.63,60,15,32843.4,25657.8,Adequate,2022-12-20
+33,33,RIQ-KIT-0033,Zenith Cold Press Juicer Edition #033,Kitchen Appliances,Manne Zenith Enterprises,Active,2446.31,3265.05,60,15,146778.6,195903.0,Adequate,2022-12-20
+170,170,RIQ-BEA-0170,Pulse Vitamin C Serum Plus #170,Beauty and Personal Care,Sachar Nova Industries,Active,1361.98,1980.93,60,10,81718.8,118855.8,Overstocked,2022-12-20
+265,265,RIQ-ELE-0265,Apex 4K Smart Monitor Plus #265,Electronics,Bawa Prime Supply Co,Active,6852.87,7830.46,60,25,411172.2,469827.6,Adequate,2022-12-20
+196,196,RIQ-AUT-0196,Pulse Vacuum Car Cleaner V2 #196,Automotive Accessories,Kothari Swift Industries,Active,1869.06,2377.48,62,30,115881.72,147403.76,Adequate,2022-12-20
+72,72,RIQ-MOB-0072,Crest Tempered Glass Guard Edition #072,Mobile Accessories,Swamy Nova Commerce,Active,2133.75,3203.72,63,15,134426.25,201834.36,Adequate,2025-10-30
+329,329,RIQ-STA-0329,Swift Watercolor Brush Set Classic #329,Stationery,Dugal Indus Commerce,Active,93.43,131.52,64,15,5979.52,8417.28,Adequate,2025-11-14
+131,131,RIQ-KIT-0131,Surya 750W Mixer Grinder Pro #131,Kitchen Appliances,Varughese Metro Industries,Active,6619.52,9009.89,66,20,436888.32,594652.74,Adequate,2022-12-20
+190,190,RIQ-HEA-0190,Crest Pulse Oximeter Lite #190,Health and Wellness,Chadha Crest Distributors,Active,2188.56,2940.95,66,20,144444.96,194102.7,Adequate,2022-12-20
+466,466,RIQ-HEA-0466,Apex Pulse Oximeter Pro #466,Health and Wellness,Bhatt Apex Commerce,Active,1912.52,2551.31,66,30,126226.32,168386.46,Adequate,2025-11-07
+294,294,RIQ-TOY-0294,Prime Magnetic Building Tiles Classic #294,Toys,Bajwa Crest Exports,Active,1972.61,2909.56,67,20,132164.87,194940.52,Adequate,2022-12-20
+242,242,RIQ-AUT-0242,Vibe LED Headlight Bulbs Lite #242,Automotive Accessories,Chauhan Metro Commerce,Active,1036.97,1417.33,68,20,70513.96,96378.44,Adequate,2022-12-20
+349,349,RIQ-GRO-0349,Aura Filter Coffee Powder Series #349,Groceries,Narain Metro Retail Pvt Ltd,Active,765.7,939.44,68,10,52067.6,63881.92,Overstocked,2022-12-20
+490,490,RIQ-BEA-0490,Apex Keratin Shampoo Max #490,Beauty and Personal Care,Dar Zenith Supply Co,Active,1208.79,1824.27,69,25,83406.51,125874.63,Adequate,2022-12-20
+146,146,RIQ-STA-0146,Kisan Acrylic Desk Organizer Max #146,Stationery,Shah Surya Distributors,Active,131.07,183.53,70,20,9174.9,12847.1,Adequate,2022-12-20
+217,217,RIQ-MOB-0217,Nova Tempered Glass Guard Classic #217,Mobile Accessories,Korpal Crest Exports,Active,2083.81,3224.01,70,30,145866.7,225680.7,Adequate,2022-12-20
+262,262,RIQ-AUT-0262,Apex Microfiber Cleaning Kit Plus #262,Automotive Accessories,Nagarajan Bharat Supply Co,Active,1199.41,1619.67,70,15,83958.7,113376.9,Adequate,2022-12-20
+307,307,RIQ-BEA-0307,Apex Keratin Shampoo Max #307,Beauty and Personal Care,Bhatia Veda Exports,Active,1316.11,1963.02,70,15,92127.7,137411.4,Adequate,2022-12-20
+155,155,RIQ-CLO-0155,Vibe Hooded Sweatshirt Series #155,Clothing,Varty Prime Supply Co,Active,1342.54,2005.04,71,10,95320.34,142357.84,Overstocked,2022-12-20
+218,218,RIQ-HEA-0218,Kisan Whey Protein Isolate 1kg Lite #218,Health and Wellness,Iyer Pulse Traders,Active,2434.7,3542.19,71,30,172863.7,251495.49,Adequate,2025-10-22
+268,268,RIQ-HEA-0268,Metro Multivitamin 60 Tabs Lite #268,Health and Wellness,Chadha Crest Distributors,Active,781.73,1059.39,71,25,55502.83,75216.69,Adequate,2022-12-20
+352,352,RIQ-GRO-0352,Swift Raw Forest Honey Classic #352,Groceries,Dara Apex Industries,Discontinued,711.85,877.96,73,25,51965.05,64091.08,Adequate,2022-12-20
+495,495,RIQ-KIT-0495,Pulse Digital Air Fryer 4L Classic #495,Kitchen Appliances,Korpal Crest Exports,Active,5665.31,7136.45,73,20,413567.63,520960.85,Adequate,2025-11-21
+169,169,RIQ-BOO-0169,Pulse SQL Mastery Guide Classic #169,Books,Dar Zenith Enterprises,Active,301.29,389.93,74,10,22295.46,28854.82,Overstocked,2022-12-20
+90,90,RIQ-ELE-0090,Vibe Tablet 11-inch Plus #090,Electronics,Dara Apex Industries,Active,7862.38,9635.56,75,30,589678.5,722667.0,Adequate,2022-12-20
+115,115,RIQ-CLO-0115,Crest Festive Silk Saree Plus #115,Clothing,Dara Apex Industries,Active,2189.06,3059.04,75,30,164179.5,229428.0,Adequate,2022-12-20
+173,173,RIQ-BOO-0173,Aura Modern Fiction Novel Lite #173,Books,Shetty Aura Traders,Active,401.33,537.81,75,15,30099.75,40335.75,Adequate,2022-12-20
+28,28,RIQ-TOY-0028,Prime Plush Teddy Bear Lite #028,Toys,Chadha Crest Distributors,Active,321.43,442.7,76,25,24428.68,33645.2,Adequate,2022-12-20
+415,415,RIQ-MOB-0415,Zenith Car Phone Mount Classic #415,Mobile Accessories,Varty Prime Supply Co,Active,1903.51,2907.18,76,20,144666.76,220945.68,Adequate,2025-11-10
+65,65,RIQ-FUR-0065,Crest 3-Door Wardrobe Pro #065,Furniture,Nayak Surya Distributors,Active,5572.99,6877.81,77,15,429120.23,529591.37,Overstocked,2022-12-20
+179,179,RIQ-KIT-0179,Zenith 2000W Induction Cooktop V2 #179,Kitchen Appliances,Dar Zenith Supply Co,Active,3475.94,4476.36,77,10,267647.38,344679.72,Overstocked,2022-12-20
+222,222,RIQ-FOO-0222,Swift Canvas Loafers V2 #222,Footwear,Chopra Metro Industries,Inactive,1398.88,1992.11,77,20,107713.76,153392.47,Adequate,2022-12-20
+440,440,RIQ-ELE-0440,Zenith Portable SSD 1TB Pro #440,Electronics,Bhasin Vibe Industries,Active,28515.04,33421.48,77,15,2195658.08,2573453.96,Overstocked,2022-12-20
+374,374,RIQ-MOB-0374,Vibe Car Phone Mount Classic #374,Mobile Accessories,Shetty Aura Traders,Active,355.9,538.18,79,30,28116.1,42516.22,Adequate,2022-12-20
+336,336,RIQ-HEA-0336,Aura Ashwagandha Capsules Lite #336,Health and Wellness,Bhatt Apex Commerce,Active,1426.26,2042.38,80,20,114100.8,163390.4,Adequate,2022-12-20
+95,95,RIQ-MOB-0095,Veda Braided USB-C Cable V2 #095,Mobile Accessories,Bhasin Vibe Industries,Active,1253.5,1825.02,81,25,101533.5,147826.62,Adequate,2022-12-20
+232,232,RIQ-CLO-0232,Surya Slim Fit Denim Jeans V2 #232,Clothing,Thaker Zenith Exports,Active,2012.53,2769.46,83,20,167039.99,229865.18,Adequate,2025-11-02
+264,264,RIQ-ELE-0264,Pulse AMOLED Smartwatch V2 #264,Electronics,Nayak Surya Distributors,Active,5211.25,6293.6,83,15,432533.75,522368.8,Overstocked,2022-12-20
+104,104,RIQ-MOB-0104,Prime Laptop Stand Aluminum Max #104,Mobile Accessories,Mukherjee Zenith Retail Pvt Ltd,Active,346.9,546.04,84,15,29139.6,45867.36,Overstocked,2022-12-20
+209,209,RIQ-GRO-0209,Bharat Raw Forest Honey Plus #209,Groceries,Kapur Bharat Exports,Active,377.91,477.91,84,25,31744.44,40144.44,Adequate,2022-12-20
+220,220,RIQ-FOO-0220,Indus Slip-On Clogs Pro #220,Footwear,Iyer Pulse Traders,Active,1824.8,2500.78,84,25,153283.2,210065.52,Adequate,2022-12-20
+347,347,RIQ-FUR-0347,Nova Coffee Table Oak Classic #347,Furniture,Narain Metro Retail Pvt Ltd,Active,7316.39,8923.43,84,30,614576.76,749568.12,Adequate,2022-12-20
+178,178,RIQ-HEA-0178,Apex Glucometer Test Kit Pro #178,Health and Wellness,Dugal Indus Commerce,Active,579.86,803.39,85,25,49288.1,68288.15,Adequate,2022-12-20
+41,41,RIQ-KIT-0041,Apex Cold Press Juicer Plus #041,Kitchen Appliances,Mukherjee Surya Commerce,Inactive,5503.59,6927.74,86,25,473308.74,595785.64,Adequate,2022-12-20
+82,82,RIQ-CLO-0082,Swift Chino Trousers V2 #082,Clothing,Kothari Swift Industries,Active,2224.76,3415.02,86,20,191329.36,293691.72,Adequate,2022-12-20
+234,234,RIQ-TOY-0234,Indus 1000-Piece Puzzle Classic #234,Toys,Agate Veda Traders,Active,364.18,483.91,86,15,31319.48,41616.26,Overstocked,2022-12-20
+482,482,RIQ-SPO-0482,Apex Kashmir Willow Bat Pro #482,Sports,Kothari Swift Industries,Active,592.08,836.21,86,15,50918.88,71914.06,Overstocked,2025-11-11
+464,464,RIQ-AUT-0464,Kisan Vacuum Car Cleaner Plus #464,Automotive Accessories,Kaur Nova Distributors,Active,1559.63,2138.32,88,25,137247.44,188172.16,Adequate,2022-12-20
+213,213,RIQ-AUT-0213,Nova LED Headlight Bulbs Lite #213,Automotive Accessories,Dara Apex Industries,Active,4313.48,5526.83,89,10,383899.72,491887.87,Overstocked,2022-12-20
+225,225,RIQ-AUT-0225,Swift Microfiber Cleaning Kit Pro #225,Automotive Accessories,Setty Aura Industries,Active,1845.29,2555.61,89,20,164230.81,227449.29,Adequate,2022-12-20
+123,123,RIQ-GRO-0123,Surya Basmati Rice Classic 5kg Plus #123,Groceries,Mukherjee Zenith Retail Pvt Ltd,Active,228.55,299.97,91,30,20798.05,27297.27,Adequate,2022-12-20
+158,158,RIQ-MOB-0158,Kisan Tempered Glass Guard Max #158,Mobile Accessories,Bhasin Vibe Industries,Active,478.01,669.26,91,30,43498.91,60902.66,Adequate,2022-12-20
+210,210,RIQ-BEA-0210,Apex Matte Lipstick Set Classic #210,Beauty and Personal Care,Sachar Nova Industries,Active,398.53,591.18,91,20,36266.23,53797.38,Adequate,2025-11-13
+57,57,RIQ-GRO-0057,Vibe Kashmiri Almonds 500g Lite #057,Groceries,Morar Surya Retail Pvt Ltd,Active,685.76,830.55,92,15,63089.92,76410.6,Overstocked,2025-11-26
+357,357,RIQ-FOO-0357,Pulse Trekking Sandals V2 #357,Footwear,Morar Surya Retail Pvt Ltd,Active,2408.93,3198.16,92,30,221621.56,294230.72,Adequate,2022-12-20
+14,14,RIQ-SPO-0014,Apex Skipping Rope Speed Pro #014,Sports,Date Vibe Exports,Active,1959.92,2596.45,94,20,184232.48,244066.3,Adequate,2022-12-20
+339,339,RIQ-KIT-0339,Nova Digital Air Fryer 4L V2 #339,Kitchen Appliances,Kothari Swift Industries,Discontinued,8902.38,11270.3,97,10,863530.86,1093219.1,Overstocked,2022-12-20
+94,94,RIQ-AUT-0094,Aura Leatherette Seat Cover Lite #094,Automotive Accessories,Shroff Bharat Enterprises,Active,4708.32,6141.25,98,20,461415.36,601842.5,Adequate,2022-12-20
+310,310,RIQ-TOY-0310,Vibe Wooden Chess Board Max #310,Toys,Kothari Swift Industries,Active,2161.29,3136.38,98,10,211806.42,307365.24,Overstocked,2022-12-20
+332,332,RIQ-CLO-0332,Bharat Hooded Sweatshirt Plus #332,Clothing,Mukherjee Zenith Retail Pvt Ltd,Inactive,1110.33,1590.18,98,30,108812.34,155837.64,Adequate,2022-12-20
+212,212,RIQ-HOM-0212,Metro Steam Iron Press Max #212,Home Appliances,Mukherjee Surya Commerce,Active,3581.2,4382.76,99,25,354538.8,433893.24,Adequate,2022-12-20
+320,320,RIQ-BEA-0320,Surya Keratin Shampoo Classic #320,Beauty and Personal Care,Sachar Nova Industries,Active,1297.88,1822.73,99,25,128490.12,180450.27,Adequate,2025-11-04
+238,238,RIQ-STA-0238,Veda Hardbound Dot Journal Series #238,Stationery,Dar Zenith Supply Co,Active,345.51,498.5,100,30,34551.0,49850.0,Adequate,2025-10-25
+375,375,RIQ-CLO-0375,Indus Cotton Kurta Set Classic #375,Clothing,Ganesan Zenith Distributors,Inactive,632.07,900.85,100,15,63207.0,90085.0,Overstocked,2022-12-20
+124,124,RIQ-BEA-0124,Apex Keratin Shampoo Max #124,Beauty and Personal Care,Chauhan Metro Commerce,Active,155.77,232.56,101,25,15732.77,23488.56,Adequate,2025-09-07
+287,287,RIQ-CLO-0287,Crest Linen Casual Shirt Lite #287,Clothing,Shetty Aura Traders,Active,1654.31,2260.02,101,20,167085.31,228262.02,Overstocked,2022-12-20
+62,62,RIQ-STA-0062,Apex Acrylic Desk Organizer Pro #062,Stationery,Shetty Aura Traders,Active,358.12,525.36,102,15,36528.24,53586.72,Overstocked,2022-12-20
+302,302,RIQ-ELE-0302,Prime Wireless Earbuds V2 #302,Electronics,Chana Pulse Traders,Active,34094.28,41398.44,102,10,3477616.56,4222640.88,Overstocked,2022-12-20
+346,346,RIQ-BEA-0346,Surya Aloe Moisturizer Series #346,Beauty and Personal Care,Butala Prime Industries,Inactive,1058.66,1514.04,102,10,107983.32,154432.08,Overstocked,2022-12-20
+420,420,RIQ-HOM-0420,Aura Robotic Vacuum Cleaner Series #420,Home Appliances,Thaker Zenith Exports,Active,11497.06,14878.69,104,30,1195694.24,1547383.76,Adequate,2022-12-20
+88,88,RIQ-BOO-0088,Veda Financial Freedom Pro #088,Books,Dara Apex Industries,Active,514.69,680.1,105,10,54042.45,71410.5,Overstocked,2022-12-20
+141,141,RIQ-KIT-0141,Veda Sandwich Grill Maker V2 #141,Kitchen Appliances,Chawla Zenith Supply Co,Active,5518.59,7438.9,105,30,579451.95,781084.5,Adequate,2022-12-20
+246,246,RIQ-MOB-0246,Aura Laptop Stand Aluminum Plus #246,Mobile Accessories,Date Vibe Exports,Active,1808.53,2620.12,105,20,189895.65,275112.6,Overstocked,2022-12-20
+78,78,RIQ-MOB-0078,Apex Braided USB-C Cable Pro #078,Mobile Accessories,Morar Surya Retail Pvt Ltd,Active,1709.09,2311.01,106,10,181163.54,244967.06,Overstocked,2022-12-20
+132,132,RIQ-STA-0132,Swift Scientific Calculator Max #132,Stationery,Swamy Nova Commerce,Active,268.44,357.07,106,20,28454.64,37849.42,Overstocked,2022-12-20
+197,197,RIQ-ELE-0197,Nova Bluetooth ANC Headphones Max #197,Electronics,Thaker Zenith Exports,Active,25693.43,30861.35,106,15,2723503.58,3271303.1,Overstocked,2022-12-20
+491,491,RIQ-TOY-0491,Indus Kids Art Easel Max #491,Toys,Chander Pulse Supply Co,Active,1250.16,1746.22,106,25,132516.96,185099.32,Adequate,2022-12-20
+39,39,RIQ-HOM-0039,Prime Oil-Filled Room Heater Pro #039,Home Appliances,Varughese Metro Industries,Active,5446.48,6867.85,107,30,582773.36,734859.95,Adequate,2022-12-20
+261,261,RIQ-FOO-0261,Crest Trekking Sandals Plus #261,Footwear,Dugal Indus Commerce,Active,3705.41,4861.7,107,15,396478.87,520201.9,Overstocked,2022-12-20
+290,290,RIQ-SPO-0290,Metro Carbon Badminton Racket Pro #290,Sports,Sachar Nova Industries,Active,1237.2,1740.1,107,15,132380.4,186190.7,Overstocked,2022-12-20
+6,6,RIQ-STA-0006,Zenith Fountain Pen Brass Edition #006,Stationery,Korpal Crest Exports,Active,174.7,251.07,108,10,18867.6,27115.56,Overstocked,2022-12-20
+121,121,RIQ-HEA-0121,Swift Pulse Oximeter Lite #121,Health and Wellness,Agate Veda Traders,Inactive,251.37,345.74,108,20,27147.96,37339.92,Overstocked,2022-12-20
+315,315,RIQ-KIT-0315,Surya Rice Cooker 1.8L Plus #315,Kitchen Appliances,Nagarajan Bharat Supply Co,Active,2289.94,3061.18,108,15,247313.52,330607.44,Overstocked,2022-12-20
+358,358,RIQ-GRO-0358,Veda Cold Pressed Mustard Oil V2 #358,Groceries,Iyer Pulse Traders,Active,519.37,623.65,108,30,56091.96,67354.2,Adequate,2022-12-20
+100,100,RIQ-SPO-0100,Bharat Tennis Racket Pro V2 #100,Sports,Morar Surya Retail Pvt Ltd,Active,2751.26,3630.73,109,10,299887.34,395749.57,Overstocked,2022-12-20
+145,145,RIQ-ELE-0145,Crest Wireless Earbuds Lite #145,Electronics,Dara Apex Industries,Active,34914.07,40910.42,109,30,3805633.63,4459235.78,Adequate,2022-12-20
+446,446,RIQ-STA-0446,Vibe Gel Pen Pack of 12 Plus #446,Stationery,Sengupta Veda Commerce,Active,195.74,277.95,109,15,21335.66,30296.55,Overstocked,2022-12-20
+461,461,RIQ-CLO-0461,Bharat Cotton Kurta Set Pro #461,Clothing,Bhatt Apex Commerce,Active,2054.44,2953.03,109,20,223933.96,321880.27,Overstocked,2022-12-20
+44,44,RIQ-KIT-0044,Crest Cold Press Juicer Classic #044,Kitchen Appliances,Chopra Metro Industries,Active,7831.88,10358.15,110,30,861506.8,1139396.5,Adequate,2022-12-20
+280,280,RIQ-CLO-0280,Vibe Festive Silk Saree V2 #280,Clothing,Chopra Metro Industries,Active,566.08,795.22,110,25,62268.8,87474.2,Adequate,2022-12-20
+340,340,RIQ-BEA-0340,Zenith Matte Lipstick Set V2 #340,Beauty and Personal Care,Bajwa Crest Exports,Active,1377.75,2181.56,110,10,151552.5,239971.6,Overstocked,2022-12-20
+30,30,RIQ-AUT-0030,Kisan Full-Face Helmet Plus #030,Automotive Accessories,Shroff Bharat Enterprises,Active,1541.37,1987.78,111,20,171092.07,220643.58,Overstocked,2022-12-20
+269,269,RIQ-MOB-0269,Indus 65W GaN Fast Charger Lite #269,Mobile Accessories,Setty Aura Industries,Active,600.14,817.52,111,25,66615.54,90744.72,Adequate,2022-12-20
+281,281,RIQ-TOY-0281,Metro Magnetic Building Tiles Series #281,Toys,Nagarajan Bharat Supply Co,Discontinued,1048.08,896.23,111,10,116336.88,99481.53,Overstocked,2022-12-20
+150,150,RIQ-BEA-0150,Metro Sunscreen SPF 50 Pro #150,Beauty and Personal Care,Agate Veda Traders,Active,1648.08,2310.88,112,30,184584.96,258818.56,Adequate,2022-12-20
+367,367,RIQ-ELE-0367,Nova Portable SSD 1TB Edition #367,Electronics,Bhatia Veda Exports,Active,37243.56,31157.45,112,20,4171278.72,3489634.4,Overstocked,2022-12-20
+456,456,RIQ-GRO-0456,Kisan Raw Forest Honey Max #456,Groceries,Mukherjee Surya Commerce,Active,545.44,653.24,113,20,61634.72,73816.12,Overstocked,2022-12-20
+105,105,RIQ-KIT-0105,Surya Hand Blender 300W V2 #105,Kitchen Appliances,Gade Surya Retail Pvt Ltd,Active,6198.71,7963.1,114,20,706652.94,907793.4,Overstocked,2022-12-20
+202,202,RIQ-MOB-0202,Zenith Car Phone Mount Edition #202,Mobile Accessories,Varughese Metro Industries,Active,289.73,429.55,114,25,33029.22,48968.7,Adequate,2022-12-20
+3,3,RIQ-BOO-0003,Surya System Design Primer Edition #003,Books,Iyer Pulse Traders,Active,359.89,467.07,115,30,41387.35,53713.05,Adequate,2022-12-20
+75,75,RIQ-BOO-0075,Zenith Clean Architecture Max #075,Books,Varty Prime Supply Co,Active,256.07,333.62,115,10,29448.05,38366.3,Overstocked,2022-12-20
+118,118,RIQ-HEA-0118,Veda Multivitamin 60 Tabs Edition #118,Health and Wellness,Chopra Metro Industries,Active,2435.83,3260.42,115,20,280120.45,374948.3,Overstocked,2022-12-20
+411,411,RIQ-HEA-0411,Zenith Pulse Oximeter Max #411,Health and Wellness,Nayak Bharat Enterprises,Active,3001.27,4095.74,115,15,345146.05,471010.1,Overstocked,2022-12-20
+416,416,RIQ-TOY-0416,Prime Die-Cast Racing Car Series #416,Toys,Date Vibe Exports,Active,2251.69,3375.48,115,15,258944.35,388180.2,Overstocked,2022-12-20
+350,350,RIQ-TOY-0350,Surya 1000-Piece Puzzle Classic #350,Toys,Varughese Metro Industries,Active,997.63,1354.96,116,25,115725.08,157175.36,Adequate,2022-12-20
+437,437,RIQ-BOO-0437,Aura Quantitative Aptitude Lite #437,Books,Balasubramanian Vibe Traders,Active,802.37,1153.46,116,25,93074.92,133801.36,Adequate,2022-12-20
+488,488,RIQ-FOO-0488,Apex Canvas Loafers Pro #488,Footwear,Morar Surya Retail Pvt Ltd,Active,1437.85,2083.08,116,15,166790.6,241637.28,Overstocked,2022-12-20
+168,168,RIQ-FOO-0168,Veda Ethnic Jutti Max #168,Footwear,Kothari Swift Industries,Active,2963.99,3860.18,117,15,346786.83,451641.06,Overstocked,2022-12-20
+396,396,RIQ-BEA-0396,Surya Aloe Moisturizer Lite #396,Beauty and Personal Care,Mukherjee Surya Commerce,Active,374.61,567.77,117,15,43829.37,66429.09,Overstocked,2022-12-20
+252,252,RIQ-FOO-0252,Metro Slip-On Clogs Max #252,Footwear,Chadha Crest Distributors,Active,573.98,807.41,118,25,67729.64,95274.38,Adequate,2022-12-20
+343,343,RIQ-SPO-0343,Aura Resistance Bands Set Pro #343,Sports,Butala Prime Industries,Active,5321.92,7163.53,118,20,627986.56,845296.54,Overstocked,2022-12-20
+32,32,RIQ-GRO-0032,Crest Garam Masala Blend Plus #032,Groceries,Shroff Bharat Enterprises,Active,910.93,852.47,119,30,108400.67,101443.93,Adequate,2022-12-20
+175,175,RIQ-BEA-0175,Vibe Charcoal Face Wash Plus #175,Beauty and Personal Care,Butala Prime Industries,Active,1143.48,1622.8,119,25,136074.12,193113.2,Adequate,2022-12-20
+274,274,RIQ-CLO-0274,Vibe Hooded Sweatshirt Plus #274,Clothing,Varughese Metro Industries,Active,1868.58,2841.4,119,10,222361.02,338126.6,Overstocked,2022-12-20
+394,394,RIQ-BEA-0394,Apex Herbal Hair Oil Lite #394,Beauty and Personal Care,Bhatia Veda Exports,Active,1758.82,2580.92,119,20,209299.58,307129.48,Overstocked,2022-12-20
+19,19,RIQ-MOB-0019,Apex MagSafe Silicone Case Lite #019,Mobile Accessories,Chauhan Metro Commerce,Active,1472.98,2110.18,120,30,176757.6,253221.6,Adequate,2022-12-20
+250,250,RIQ-FUR-0250,Kisan Bookshelf 5-Tier Classic #250,Furniture,Chawla Zenith Supply Co,Active,13070.59,18014.5,121,25,1581541.39,2179754.5,Adequate,2022-12-20
+428,428,RIQ-CLO-0428,Metro Linen Casual Shirt Classic #428,Clothing,Shroff Bharat Enterprises,Active,1929.48,2673.49,121,15,233467.08,323492.29,Overstocked,2022-12-20
+107,107,RIQ-TOY-0107,Swift Kids Art Easel V2 #107,Toys,Agate Veda Traders,Active,1583.78,2199.91,123,20,194804.94,270588.93,Overstocked,2022-12-20
+296,296,RIQ-STA-0296,Crest Fountain Pen Brass Classic #296,Stationery,Chana Pulse Traders,Active,180.99,244.12,123,10,22261.77,30026.76,Overstocked,2022-12-20
+382,382,RIQ-ELE-0382,Indus Portable SSD 1TB Lite #382,Electronics,Thaker Zenith Exports,Active,13991.74,17086.68,123,25,1720984.02,2101661.64,Adequate,2022-12-20
+459,459,RIQ-GRO-0459,Prime Raw Forest Honey Classic #459,Groceries,Date Vibe Exports,Active,906.81,1102.64,123,25,111537.63,135624.72,Adequate,2022-12-20
+27,27,RIQ-MOB-0027,Bharat Tempered Glass Guard Classic #027,Mobile Accessories,Bhatia Veda Exports,Active,1759.98,2749.25,124,10,218237.52,340907.0,Overstocked,2022-12-20
+359,359,RIQ-KIT-0359,Aura Cold Press Juicer Max #359,Kitchen Appliances,Setty Aura Industries,Active,4354.84,5846.29,124,10,540000.16,724939.96,Overstocked,2022-12-20
+380,380,RIQ-MOB-0380,Veda Braided USB-C Cable Edition #380,Mobile Accessories,Iyer Pulse Traders,Active,2137.19,3045.16,126,30,269285.94,383690.16,Adequate,2022-12-20
+63,63,RIQ-CLO-0063,Pulse Cotton Kurta Set V2 #063,Clothing,Shetty Aura Traders,Inactive,2267.22,3404.85,127,30,287936.94,432415.95,Adequate,2022-12-20
+34,34,RIQ-TOY-0034,Veda Kids Art Easel V2 #034,Toys,Narain Metro Retail Pvt Ltd,Active,1972.8,2772.12,128,25,252518.4,354831.36,Overstocked,2022-12-20
+308,308,RIQ-AUT-0308,Surya Vacuum Car Cleaner V2 #308,Automotive Accessories,Dugal Indus Commerce,Active,454.43,633.86,128,30,58167.04,81134.08,Adequate,2022-12-20
+355,355,RIQ-FUR-0355,Crest Engineered Wood Desk Lite #355,Furniture,Korpal Crest Exports,Active,18175.0,24689.66,128,10,2326400.0,3160276.48,Overstocked,2022-12-20
+400,400,RIQ-MOB-0400,Zenith Laptop Stand Aluminum Classic #400,Mobile Accessories,Varughese Metro Industries,Active,1215.87,1675.4,128,10,155631.36,214451.2,Overstocked,2025-11-21
+451,451,RIQ-HOM-0451,Pulse Oil-Filled Room Heater Pro #451,Home Appliances,Kale Kisan Distributors,Active,6829.07,8642.9,128,10,874120.96,1106291.2,Overstocked,2022-12-20
+11,11,RIQ-FUR-0011,Bharat Coffee Table Oak V2 #011,Furniture,Chopra Metro Industries,Active,7531.18,9100.04,129,30,971522.22,1173905.16,Adequate,2022-12-20
+156,156,RIQ-HEA-0156,Zenith Whey Protein Isolate 1kg Edition #156,Health and Wellness,Chana Pulse Traders,Inactive,3296.61,2743.23,129,30,425262.69,353876.67,Adequate,2022-12-20
+330,330,RIQ-CLO-0330,Metro Festive Silk Saree Max #330,Clothing,Narain Metro Retail Pvt Ltd,Active,1227.03,1817.87,129,30,158286.87,234505.23,Adequate,2022-12-20
+337,337,RIQ-TOY-0337,Vibe Strategy Board Game Classic #337,Toys,Narain Metro Retail Pvt Ltd,Active,1854.94,2536.15,129,25,239287.26,327163.35,Overstocked,2022-12-20
+481,481,RIQ-FOO-0481,Pulse Leather Derby Shoes V2 #481,Footwear,Chauhan Metro Commerce,Active,3409.25,4798.41,129,30,439793.25,618994.89,Adequate,2022-12-20
+140,140,RIQ-FUR-0140,Aura Orthopedic Mattress Max #140,Furniture,Chadha Crest Distributors,Active,11379.02,14333.22,130,10,1479272.6,1863318.6,Overstocked,2022-12-20
+235,235,RIQ-STA-0235,Apex Fountain Pen Brass Plus #235,Stationery,Konda Apex Exports,Active,143.68,197.19,130,15,18678.4,25634.7,Overstocked,2022-12-20
+45,45,RIQ-BEA-0045,Aura Aloe Moisturizer Classic #045,Beauty and Personal Care,Mukherjee Zenith Retail Pvt Ltd,Inactive,1422.2,2202.65,131,30,186308.2,288547.15,Adequate,2022-12-20
+405,405,RIQ-BEA-0405,Aura Aloe Moisturizer Series #405,Beauty and Personal Care,Iyer Pulse Traders,Discontinued,437.51,649.05,131,25,57313.81,85025.55,Overstocked,2022-12-20
+414,414,RIQ-FOO-0414,Swift Memory Foam Sneakers V2 #414,Footwear,Chandran Vibe Traders,Active,1929.52,2776.62,131,20,252767.12,363737.22,Overstocked,2022-12-20
+447,447,RIQ-ELE-0447,Prime Ultrabook Laptop Max #447,Electronics,Shetty Aura Traders,Active,8454.53,10058.99,132,10,1115997.96,1327786.68,Overstocked,2022-12-20
+288,288,RIQ-STA-0288,Prime Gel Pen Pack of 12 V2 #288,Stationery,Konda Apex Exports,Active,586.89,882.71,133,15,78056.37,117400.43,Overstocked,2022-12-20
+449,449,RIQ-FUR-0449,Pulse TV Console Unit Classic #449,Furniture,Varughese Metro Industries,Active,9154.76,11932.71,133,10,1217583.08,1587050.43,Overstocked,2022-12-20
+18,18,RIQ-FUR-0018,Prime Coffee Table Oak Pro #018,Furniture,Bajwa Crest Exports,Active,11628.62,14723.6,134,30,1558235.08,1972962.4,Adequate,2022-12-20
+138,138,RIQ-HEA-0138,Bharat Omega-3 Fish Oil V2 #138,Health and Wellness,Date Vibe Exports,Discontinued,1925.84,2607.39,134,20,258062.56,349390.26,Overstocked,2022-12-20
+152,152,RIQ-GRO-0152,Kisan Darjeeling Green Tea Edition #152,Groceries,Bhatt Apex Commerce,Active,588.36,701.45,134,20,78840.24,93994.3,Overstocked,2022-12-20
+176,176,RIQ-TOY-0176,Vibe Magnetic Building Tiles Edition #176,Toys,Kaur Nova Distributors,Active,1994.99,2732.49,134,20,267328.66,366153.66,Overstocked,2022-12-20
+450,450,RIQ-FUR-0450,Prime TV Console Unit Classic #450,Furniture,Doctor Pulse Enterprises,Active,11464.59,15288.85,134,15,1536255.06,2048705.9,Overstocked,2022-12-20
+71,71,RIQ-AUT-0071,Indus Digital Tyre Inflator V2 #071,Automotive Accessories,Chadha Crest Distributors,Inactive,3462.62,4901.7,135,15,467453.7,661729.5,Overstocked,2022-12-20
+366,366,RIQ-GRO-0366,Metro Raw Forest Honey Series #366,Groceries,Shroff Bharat Enterprises,Active,357.16,430.37,135,20,48216.6,58099.95,Overstocked,2022-12-20
+49,49,RIQ-HEA-0049,Aura Pulse Oximeter V2 #049,Health and Wellness,Sengupta Veda Commerce,Active,1225.64,1688.73,137,20,167912.68,231356.01,Overstocked,2022-12-20
+344,344,RIQ-STA-0344,Metro Fountain Pen Brass Series #344,Stationery,Dugal Indus Commerce,Active,319.86,438.72,137,30,43820.82,60104.64,Adequate,2022-12-20
+458,458,RIQ-FUR-0458,Surya 3-Door Wardrobe Plus #458,Furniture,Shroff Bharat Enterprises,Active,13375.38,17796.9,137,30,1832427.06,2438175.3,Adequate,2022-12-20
+323,323,RIQ-TOY-0323,Veda Strategy Board Game V2 #323,Toys,Narain Metro Retail Pvt Ltd,Active,1821.22,2706.1,138,15,251328.36,373441.8,Overstocked,2022-12-20
+403,403,RIQ-TOY-0403,Surya Strategy Board Game Max #403,Toys,Gade Surya Retail Pvt Ltd,Active,824.24,1184.44,138,15,113745.12,163452.72,Overstocked,2022-12-20
+338,338,RIQ-BEA-0338,Pulse Sunscreen SPF 50 Classic #338,Beauty and Personal Care,Nagarajan Bharat Supply Co,Active,1344.81,2039.72,139,25,186928.59,283521.08,Overstocked,2022-12-20
+371,371,RIQ-FOO-0371,Nova Slip-On Clogs Max #371,Footwear,Bajwa Crest Exports,Active,1438.05,1900.99,139,25,199888.95,264237.61,Overstocked,2025-10-02
+297,297,RIQ-SPO-0297,Metro Anti-Slip Yoga Mat Edition #297,Sports,Kothari Swift Industries,Active,5443.41,6811.29,140,25,762077.4,953580.6,Overstocked,2022-12-20
+144,144,RIQ-AUT-0144,Pulse Digital Tyre Inflator V2 #144,Automotive Accessories,Ganesan Zenith Distributors,Active,3060.14,4204.55,141,30,431479.74,592841.55,Adequate,2022-12-20
+436,436,RIQ-FOO-0436,Crest Ethnic Jutti V2 #436,Footwear,Nayak Bharat Enterprises,Active,3244.22,4381.37,142,30,460679.24,622154.54,Adequate,2022-12-20
+13,13,RIQ-GRO-0013,Kisan Garam Masala Blend Plus #013,Groceries,Nayak Bharat Enterprises,Active,768.17,972.57,143,15,109848.31,139077.51,Overstocked,2022-12-20
+498,498,RIQ-MOB-0498,Veda USB-C Multiport Hub Classic #498,Mobile Accessories,Kapur Bharat Exports,Active,1769.53,2418.6,143,30,253042.79,345859.8,Adequate,2022-12-20
+351,351,RIQ-BEA-0351,Pulse Sunscreen SPF 50 Series #351,Beauty and Personal Care,Swamy Nova Commerce,Active,1328.17,2049.7,148,30,196569.16,303355.6,Adequate,2022-12-20
+457,457,RIQ-ELE-0457,Apex Ultrabook Laptop Lite #457,Electronics,Kothari Swift Industries,Active,34909.18,42974.98,148,15,5166558.64,6360297.04,Overstocked,2025-12-25
+12,12,RIQ-CLO-0012,Pulse Hooded Sweatshirt Max #012,Clothing,Kapur Bharat Exports,Active,883.55,1304.02,150,20,132532.5,195603.0,Overstocked,2022-12-20
+177,177,RIQ-FOO-0177,Pulse Canvas Loafers Plus #177,Footwear,Bhasin Vibe Industries,Active,3336.74,4990.46,150,25,500511.0,748569.0,Overstocked,2022-12-20
+192,192,RIQ-HEA-0192,Kisan Glucometer Test Kit Edition #192,Health and Wellness,Konda Apex Exports,Active,551.99,757.63,150,25,82798.5,113644.5,Overstocked,2022-12-20
+333,333,RIQ-BOO-0333,Vibe Modern Fiction Novel Max #333,Books,Chander Pulse Supply Co,Active,288.29,405.37,150,15,43243.5,60805.5,Overstocked,2022-12-20
+470,470,RIQ-TOY-0470,Prime Magnetic Building Tiles Plus #470,Toys,Konda Apex Exports,Active,1058.56,1420.86,150,30,158784.0,213129.0,Adequate,2022-12-20
+341,341,RIQ-HOM-0341,Kisan Robotic Vacuum Cleaner Edition #341,Home Appliances,Nagarajan Bharat Supply Co,Active,10794.19,12803.82,151,15,1629922.69,1933376.82,Overstocked,2022-12-20
+372,372,RIQ-CLO-0372,Apex Polo T-Shirt Edition #372,Clothing,Mukherjee Surya Commerce,Active,2291.07,3547.99,151,10,345951.57,535746.49,Overstocked,2022-12-20
+493,493,RIQ-HEA-0493,Surya Ashwagandha Capsules Classic #493,Health and Wellness,Bawa Prime Supply Co,Active,2909.47,4237.98,152,25,442239.44,644172.96,Overstocked,2022-12-20
+36,36,RIQ-GRO-0036,Surya Raw Forest Honey Max #036,Groceries,Iyer Pulse Traders,Active,296.75,387.55,153,15,45402.75,59295.15,Overstocked,2022-12-20
+273,273,RIQ-SPO-0273,Zenith Anti-Slip Yoga Mat Series #273,Sports,Bajwa Crest Exports,Active,1020.37,1278.06,153,10,156116.61,195543.18,Overstocked,2022-12-20
+101,101,RIQ-BEA-0101,Crest Matte Lipstick Set Lite #101,Beauty and Personal Care,Chana Pulse Traders,Active,1561.38,2289.97,154,25,240452.52,352655.38,Overstocked,2022-12-20
+324,324,RIQ-BOO-0324,Veda SQL Mastery Guide Classic #324,Books,Chawla Zenith Supply Co,Active,490.55,682.14,154,30,75544.7,105049.56,Overstocked,2022-12-20
+381,381,RIQ-AUT-0381,Indus Vacuum Car Cleaner Plus #381,Automotive Accessories,Dar Zenith Supply Co,Active,3421.21,4686.44,154,20,526866.34,721711.76,Overstocked,2022-12-20
+391,391,RIQ-ELE-0391,Kisan Portable SSD 1TB Edition #391,Electronics,Kapur Bharat Exports,Active,19293.53,24289.73,154,10,2971203.62,3740618.42,Overstocked,2022-12-20
+434,434,RIQ-TOY-0434,Swift Strategy Board Game Classic #434,Toys,Varughese Metro Industries,Active,1115.53,1524.87,154,30,171791.62,234829.98,Overstocked,2022-12-20
+54,54,RIQ-MOB-0054,Surya Braided USB-C Cable Plus #054,Mobile Accessories,Mukherjee Zenith Retail Pvt Ltd,Active,431.99,632.74,155,25,66958.45,98074.7,Overstocked,2025-11-22
+84,84,RIQ-GRO-0084,Indus Kashmiri Almonds 500g Series #084,Groceries,Thaker Zenith Exports,Inactive,631.39,822.25,155,20,97865.45,127448.75,Overstocked,2022-12-20
+122,122,RIQ-SPO-0122,Nova Anti-Slip Yoga Mat Edition #122,Sports,Manne Zenith Enterprises,Active,4567.41,6156.52,156,10,712515.96,960417.12,Overstocked,2022-12-20
+432,432,RIQ-ELE-0432,Veda Wireless Earbuds Lite #432,Electronics,Chauhan Metro Commerce,Inactive,11121.07,13142.16,156,10,1734886.92,2050176.96,Overstocked,2022-12-20
+494,494,RIQ-HEA-0494,Indus Heating Pad Electric Classic #494,Health and Wellness,Chadha Crest Distributors,Active,2211.96,3296.72,156,20,345065.76,514288.32,Overstocked,2022-12-20
+321,321,RIQ-FUR-0321,Bharat Ergonomic Mesh Chair V2 #321,Furniture,Chauhan Metro Commerce,Active,6571.15,8935.75,157,25,1031670.55,1402912.75,Overstocked,2022-12-20
+365,365,RIQ-AUT-0365,Pulse Leatherette Seat Cover Plus #365,Automotive Accessories,Shah Surya Distributors,Active,1602.94,2096.63,157,20,251661.58,329170.91,Overstocked,2022-12-20
+483,483,RIQ-TOY-0483,Prime Strategy Board Game Pro #483,Toys,Shetty Aura Traders,Active,1928.08,2546.46,157,20,302708.56,399794.22,Overstocked,2022-12-20
+293,293,RIQ-FUR-0293,Surya Bookshelf 5-Tier Series #293,Furniture,Dar Zenith Enterprises,Active,15735.4,21431.37,158,25,2486193.2,3386156.46,Overstocked,2022-12-20
+55,55,RIQ-KIT-0055,Vibe Stainless Electric Kettle Pro #055,Kitchen Appliances,Bawa Prime Supply Co,Active,8414.39,10446.32,159,20,1337888.01,1660964.88,Overstocked,2022-12-20
+389,389,RIQ-BEA-0389,Metro Vitamin C Serum Plus #389,Beauty and Personal Care,Shroff Bharat Enterprises,Active,1227.76,1729.75,159,30,195213.84,275030.25,Overstocked,2022-12-20
+21,21,RIQ-HOM-0021,Metro Oil-Filled Room Heater Edition #021,Home Appliances,Bawa Prime Supply Co,Active,14901.49,19213.48,160,25,2384238.4,3074156.8,Overstocked,2022-12-20
+207,207,RIQ-FUR-0207,Swift TV Console Unit Plus #207,Furniture,Shah Surya Distributors,Active,10663.26,13683.2,160,10,1706121.6,2189312.0,Overstocked,2022-12-20
+342,342,RIQ-ELE-0342,Veda Pro Smartphone Edition #342,Electronics,Bhatia Veda Exports,Active,28600.67,36430.39,160,20,4576107.2,5828862.4,Overstocked,2022-12-20
+435,435,RIQ-STA-0435,Zenith A4 Copier Ream Pro #435,Stationery,Sachar Nova Industries,Active,169.83,224.91,160,10,27172.8,35985.6,Overstocked,2022-12-20
+454,454,RIQ-HEA-0454,Metro Heating Pad Electric V2 #454,Health and Wellness,Nagarajan Bharat Supply Co,Discontinued,2366.49,3439.38,160,25,378638.4,550300.8,Overstocked,2022-12-20
+109,109,RIQ-HEA-0109,Prime Pulse Oximeter Pro #109,Health and Wellness,Sengupta Veda Commerce,Active,2454.7,3337.59,162,15,397661.4,540689.58,Overstocked,2022-12-20
+151,151,RIQ-SPO-0151,Veda Football Size 5 Plus #151,Sports,Dara Apex Industries,Active,351.31,477.91,162,30,56912.22,77421.42,Overstocked,2022-12-20
+189,189,RIQ-BOO-0189,Vibe Quantitative Aptitude Edition #189,Books,Kale Kisan Distributors,Active,285.94,411.28,162,25,46322.28,66627.36,Overstocked,2022-12-20
+313,313,RIQ-ELE-0313,Indus Tablet 11-inch Edition #313,Electronics,Shah Surya Distributors,Active,10447.11,12180.64,162,25,1692431.82,1973263.68,Overstocked,2022-12-20
+401,401,RIQ-CLO-0401,Apex Polo T-Shirt Max #401,Clothing,Chopra Metro Industries,Active,2151.19,3113.72,162,20,348492.78,504422.64,Overstocked,2022-12-20
+191,191,RIQ-HOM-0191,Swift Robotic Vacuum Cleaner Pro #191,Home Appliances,Nayak Bharat Enterprises,Active,6461.59,8288.3,163,20,1053239.17,1350992.9,Overstocked,2022-12-20
+257,257,RIQ-FUR-0257,Vibe Orthopedic Mattress Classic #257,Furniture,Setty Aura Industries,Active,3246.47,4073.58,163,25,529174.61,663993.54,Overstocked,2022-12-20
+348,348,RIQ-STA-0348,Kisan Watercolor Brush Set Series #348,Stationery,Bhatia Veda Exports,Active,279.1,414.33,163,30,45493.3,67535.79,Overstocked,2022-12-20
+208,208,RIQ-BOO-0208,Veda Financial Freedom Plus #208,Books,Date Vibe Exports,Inactive,654.2,939.41,164,15,107288.8,154063.24,Overstocked,2022-12-20
+214,214,RIQ-FOO-0214,Kisan Memory Foam Sneakers Series #214,Footwear,Iyer Pulse Traders,Active,2063.44,2903.47,164,25,338404.16,476169.08,Overstocked,2022-12-20
+283,283,RIQ-TOY-0283,Apex STEM Robotics Kit Max #283,Toys,Bajwa Crest Exports,Active,1691.65,2376.15,164,25,277430.6,389688.6,Overstocked,2022-12-20
+442,442,RIQ-MOB-0442,Apex 65W GaN Fast Charger Max #442,Mobile Accessories,Dar Zenith Supply Co,Active,354.82,523.88,164,25,58190.48,85916.32,Overstocked,2025-11-16
+48,48,RIQ-HOM-0048,Surya RO+UV Water Purifier Lite #048,Home Appliances,Sachar Nova Industries,Active,7837.07,9784.28,165,20,1293116.55,1614406.2,Overstocked,2022-12-20
+181,181,RIQ-HOM-0181,Veda Tower Air Cooler V2 #181,Home Appliances,Chander Pulse Supply Co,Active,10908.32,14082.2,165,15,1799872.8,2323563.0,Overstocked,2022-12-20
+388,388,RIQ-TOY-0388,Nova Wooden Chess Board V2 #388,Toys,Chawla Zenith Supply Co,Active,273.87,371.54,165,15,45188.55,61304.1,Overstocked,2022-12-20
+241,241,RIQ-FUR-0241,Veda Bookshelf 5-Tier Series #241,Furniture,Kale Kisan Distributors,Active,14222.64,17820.65,166,15,2360958.24,2958227.9,Overstocked,2022-12-20
+325,325,RIQ-AUT-0325,Vibe Full HD Car Dashcam Classic #325,Automotive Accessories,Thaker Zenith Exports,Active,3769.94,5232.42,167,30,629579.98,873814.14,Overstocked,2022-12-20
+17,17,RIQ-CLO-0017,Zenith Slim Fit Denim Jeans Plus #017,Clothing,Batra Zenith Distributors,Active,1333.47,1893.95,168,10,224022.96,318183.6,Overstocked,2022-12-20
+230,230,RIQ-TOY-0230,Nova Magnetic Building Tiles Plus #230,Toys,Chopra Metro Industries,Active,1460.79,2013.56,168,20,245412.72,338278.08,Overstocked,2022-12-20
+335,335,RIQ-FUR-0335,Metro TV Console Unit Plus #335,Furniture,Mukherjee Zenith Retail Pvt Ltd,Active,8284.22,10850.3,169,10,1400033.18,1833700.7,Overstocked,2022-12-20
+487,487,RIQ-FOO-0487,Nova Memory Foam Sneakers Edition #487,Footwear,Thaker Zenith Exports,Active,1190.42,1635.84,170,15,202371.4,278092.8,Overstocked,2022-12-20
+496,496,RIQ-BEA-0496,Crest Sunscreen SPF 50 Pro #496,Beauty and Personal Care,Date Vibe Exports,Active,206.79,313.08,170,30,35154.3,53223.6,Overstocked,2022-12-20
+270,270,RIQ-AUT-0270,Metro Digital Tyre Inflator Lite #270,Automotive Accessories,Kaur Nova Distributors,Active,3432.78,4527.06,171,20,587005.38,774127.26,Overstocked,2022-12-20
+471,471,RIQ-ELE-0471,Nova Portable SSD 1TB V2 #471,Electronics,Dar Zenith Supply Co,Active,32175.6,38833.01,171,10,5502027.6,6640444.71,Overstocked,2022-12-20
+198,198,RIQ-AUT-0198,Zenith Full-Face Helmet Pro #198,Automotive Accessories,Mukherjee Surya Commerce,Active,4277.68,3408.42,172,25,735760.96,586248.24,Overstocked,2022-12-20
+228,228,RIQ-BEA-0228,Bharat Charcoal Face Wash Max #228,Beauty and Personal Care,Bhatia Veda Exports,Active,1788.1,2562.71,172,30,307553.2,440786.12,Overstocked,2022-12-20
+255,255,RIQ-BEA-0255,Aura Herbal Hair Oil Lite #255,Beauty and Personal Care,Mukherjee Zenith Retail Pvt Ltd,Discontinued,1510.26,2130.25,172,30,259764.72,366403.0,Overstocked,2022-12-20
+301,301,RIQ-BOO-0301,Nova Indian Polity Edition Lite #301,Books,Nayak Bharat Enterprises,Active,470.74,625.71,173,30,81438.02,108247.83,Overstocked,2022-12-20
+86,86,RIQ-MOB-0086,Metro Laptop Stand Aluminum Lite #086,Mobile Accessories,Kale Kisan Distributors,Active,443.48,651.74,175,10,77609.0,114054.5,Overstocked,2022-12-20
+119,119,RIQ-BOO-0119,Prime Indian Polity Edition Max #119,Books,Kapur Bharat Exports,Active,844.49,1143.2,175,30,147785.75,200060.0,Overstocked,2022-12-20
+159,159,RIQ-STA-0159,Metro A4 Copier Ream Lite #159,Stationery,Batra Zenith Distributors,Active,477.87,683.56,175,25,83627.25,119623.0,Overstocked,2025-12-04
+253,253,RIQ-FOO-0253,Apex Leather Derby Shoes Plus #253,Footwear,Iyer Pulse Traders,Active,2872.9,3892.59,175,30,502757.5,681203.25,Overstocked,2022-12-20
+312,312,RIQ-FUR-0312,Veda Coffee Table Oak Pro #312,Furniture,Shroff Bharat Enterprises,Active,5104.12,6710.55,175,20,893221.0,1174346.25,Overstocked,2022-12-20
+362,362,RIQ-SPO-0362,Surya Skipping Rope Speed Plus #362,Sports,Kothari Swift Industries,Active,516.14,721.43,175,15,90324.5,126250.25,Overstocked,2022-12-20
+25,25,RIQ-SPO-0025,Apex Adjustable Dumbbell Set Pro #025,Sports,Chandran Vibe Traders,Active,437.14,558.57,176,20,76936.64,98308.32,Overstocked,2022-12-20
+126,126,RIQ-BOO-0126,Metro Quantitative Aptitude V2 #126,Books,Chander Pulse Supply Co,Active,807.42,1154.48,176,10,142105.92,203188.48,Overstocked,2025-12-05
+475,475,RIQ-KIT-0475,Surya 750W Mixer Grinder Lite #475,Kitchen Appliances,Dar Zenith Enterprises,Active,6045.9,7862.92,176,15,1064078.4,1383873.92,Overstocked,2022-12-20
+221,221,RIQ-SPO-0221,Vibe Carbon Badminton Racket Max #221,Sports,Bajwa Crest Exports,Active,2516.16,3234.22,177,15,445360.32,572456.94,Overstocked,2022-12-20
+426,426,RIQ-HEA-0426,Veda Ashwagandha Capsules Plus #426,Health and Wellness,Mukherjee Surya Commerce,Active,800.35,1054.29,177,25,141661.95,186609.33,Overstocked,2022-12-20
+38,38,RIQ-GRO-0038,Vibe Organic Toor Dal 2kg Pro #038,Groceries,Iyer Pulse Traders,Discontinued,943.38,1186.2,178,10,167921.64,211143.6,Overstocked,2022-12-20
+97,97,RIQ-CLO-0097,Metro Formal Blazer Plus #097,Clothing,Agate Veda Traders,Active,2592.81,3866.67,178,25,461520.18,688267.26,Overstocked,2022-12-20
+272,272,RIQ-BOO-0272,Nova Indian Polity Edition Pro #272,Books,Bawa Prime Supply Co,Active,342.89,491.75,179,15,61377.31,88023.25,Overstocked,2022-12-20
+453,453,RIQ-HOM-0453,Prime Dehumidifier Pro Classic #453,Home Appliances,Bajwa Crest Exports,Active,5932.79,7116.07,180,15,1067902.2,1280892.6,Overstocked,2022-12-20
+117,117,RIQ-CLO-0117,Prime Hooded Sweatshirt Max #117,Clothing,Chadha Crest Distributors,Active,1359.83,2092.71,181,20,246129.23,378780.51,Overstocked,2022-12-20
+409,409,RIQ-SPO-0409,Metro Adjustable Dumbbell Set Max #409,Sports,Chauhan Metro Commerce,Active,3222.3,4109.53,181,10,583236.3,743824.93,Overstocked,2022-12-20
+199,199,RIQ-MOB-0199,Nova MagSafe Silicone Case Series #199,Mobile Accessories,Korpal Crest Exports,Active,1759.97,2513.19,182,20,320314.54,457400.58,Overstocked,2022-12-20
+73,73,RIQ-KIT-0073,Veda Digital Air Fryer 4L Series #073,Kitchen Appliances,Gade Surya Retail Pvt Ltd,Active,3030.84,3799.23,183,15,554643.72,695259.09,Overstocked,2022-12-20
+291,291,RIQ-KIT-0291,Crest Cold Press Juicer Series #291,Kitchen Appliances,Swamy Nova Commerce,Active,8923.69,11904.34,183,20,1633035.27,2178494.22,Overstocked,2022-12-20
+203,203,RIQ-STA-0203,Apex A4 Copier Ream Edition #203,Stationery,Balasubramanian Vibe Traders,Active,577.23,837.02,184,25,106210.32,154011.68,Overstocked,2022-12-20
+370,370,RIQ-MOB-0370,Vibe 65W GaN Fast Charger Lite #370,Mobile Accessories,Bhasin Vibe Industries,Active,1151.15,1771.79,184,20,211811.6,326009.36,Overstocked,2022-12-20
+386,386,RIQ-KIT-0386,Indus Digital Air Fryer 4L Classic #386,Kitchen Appliances,Chander Pulse Supply Co,Discontinued,2512.6,3280.64,184,15,462318.4,603637.76,Overstocked,2022-12-20
+134,134,RIQ-BEA-0134,Aura Sunscreen SPF 50 V2 #134,Beauty and Personal Care,Bhatt Apex Commerce,Inactive,1672.27,2649.55,185,30,309369.95,490166.75,Overstocked,2022-12-20
+239,239,RIQ-ELE-0239,Kisan Bluetooth ANC Headphones Classic #239,Electronics,Sachar Nova Industries,Active,3410.01,4166.62,186,25,634261.86,774991.32,Overstocked,2022-12-20
+334,334,RIQ-HOM-0334,Kisan HEPA Air Purifier Pro #334,Home Appliances,Sengupta Veda Commerce,Inactive,14038.43,18706.03,186,10,2611147.98,3479321.58,Overstocked,2022-12-20
+465,465,RIQ-MOB-0465,Nova Car Phone Mount V2 #465,Mobile Accessories,Nayak Bharat Enterprises,Active,2056.24,2781.87,186,30,382460.64,517427.82,Overstocked,2022-12-20
+441,441,RIQ-BEA-0441,Swift Sunscreen SPF 50 Lite #441,Beauty and Personal Care,Shetty Aura Traders,Active,289.68,415.36,187,20,54170.16,77672.32,Overstocked,2022-12-20
+271,271,RIQ-MOB-0271,Kisan USB-C Multiport Hub Max #271,Mobile Accessories,Bhatt Apex Commerce,Active,862.65,1221.72,188,25,162178.2,229683.36,Overstocked,2022-12-20
+473,473,RIQ-SPO-0473,Swift Football Size 5 Pro #473,Sports,Varughese Metro Industries,Active,5102.81,6559.79,189,25,964431.09,1239800.31,Overstocked,2022-12-20
+52,52,RIQ-FUR-0052,Zenith Coffee Table Oak Series #052,Furniture,Dara Apex Industries,Active,12710.44,16019.21,190,25,2414983.6,3043649.9,Overstocked,2022-12-20
+77,77,RIQ-BOO-0077,Swift Data Engineering Handbook Max #077,Books,Mukherjee Surya Commerce,Active,333.98,448.94,190,25,63456.2,85298.6,Overstocked,2022-12-20
+226,226,RIQ-CLO-0226,Bharat Cotton Kurta Set Lite #226,Clothing,Swamy Nova Commerce,Active,966.62,1474.99,190,20,183657.8,280248.1,Overstocked,2025-12-19
+259,259,RIQ-MOB-0259,Indus Laptop Stand Aluminum Pro #259,Mobile Accessories,Dara Apex Industries,Active,400.87,589.82,190,15,76165.3,112065.8,Overstocked,2022-12-20
+418,418,RIQ-HOM-0418,Indus HEPA Air Purifier Edition #418,Home Appliances,Sengupta Veda Commerce,Active,9242.75,10971.39,190,30,1756122.5,2084564.1,Overstocked,2022-12-20
+50,50,RIQ-HEA-0050,Aura Heating Pad Electric Plus #050,Health and Wellness,Bhatt Apex Commerce,Active,1527.29,2219.93,192,25,293239.68,426226.56,Overstocked,2022-12-20
+172,172,RIQ-TOY-0172,Aura Wooden Chess Board Classic #172,Toys,Konda Apex Exports,Active,1389.11,1834.34,193,20,268098.23,354027.62,Overstocked,2022-12-20
+266,266,RIQ-STA-0266,Bharat Magnetic Whiteboard Edition #266,Stationery,Setty Aura Industries,Active,606.89,811.3,193,30,117129.77,156580.9,Overstocked,2022-12-20
+314,314,RIQ-ELE-0314,Surya Bluetooth ANC Headphones Classic #314,Electronics,Chopra Metro Industries,Active,40413.38,46693.34,194,10,7840195.72,9058507.96,Overstocked,2022-12-20
+87,87,RIQ-FUR-0087,Zenith Ergonomic Mesh Chair Pro #087,Furniture,Mukherjee Surya Commerce,Active,8769.39,11585.69,195,10,1710031.05,2259209.55,Overstocked,2022-12-20
+395,395,RIQ-BOO-0395,Indus Data Engineering Handbook Edition #395,Books,Nagarajan Bharat Supply Co,Active,224.95,312.02,195,30,43865.25,60843.9,Overstocked,2022-12-20
+111,111,RIQ-FUR-0111,Pulse Engineered Wood Desk Lite #111,Furniture,Dara Apex Industries,Active,21767.73,26829.15,196,30,4266475.08,5258513.4,Overstocked,2022-12-20
+129,129,RIQ-MOB-0129,Apex MagSafe Silicone Case Pro #129,Mobile Accessories,Swamy Nova Commerce,Active,1554.5,2340.55,196,15,304682.0,458747.8,Overstocked,2022-12-20
+279,279,RIQ-BOO-0279,Apex System Design Primer Classic #279,Books,Ganesan Zenith Distributors,Active,541.64,757.37,196,20,106161.44,148444.52,Overstocked,2022-12-20
+345,345,RIQ-HEA-0345,Kisan Pulse Oximeter Max #345,Health and Wellness,Gade Surya Retail Pvt Ltd,Active,2990.54,4280.05,196,10,586145.84,838889.8,Overstocked,2022-12-20
+31,31,RIQ-BOO-0031,Nova System Design Primer Classic #031,Books,Varughese Metro Industries,Discontinued,358.54,514.39,197,10,70632.38,101334.83,Overstocked,2022-12-20
+300,300,RIQ-BOO-0300,Swift Quantitative Aptitude Pro #300,Books,Dara Apex Industries,Active,570.53,772.21,197,10,112394.41,152125.37,Overstocked,2022-12-20
+79,79,RIQ-KIT-0079,Veda 750W Mixer Grinder Lite #079,Kitchen Appliances,Chander Pulse Supply Co,Active,7657.31,6490.49,198,25,1516147.38,1285117.02,Overstocked,2022-12-20
+306,306,RIQ-HOM-0306,Crest Dehumidifier Pro Max #306,Home Appliances,Agate Veda Traders,Inactive,14387.34,18492.78,199,10,2863080.66,3680063.22,Overstocked,2022-12-20
+256,256,RIQ-BOO-0256,Zenith Modern Fiction Novel Plus #256,Books,Nayak Surya Distributors,Active,648.6,919.77,201,20,130368.6,184873.77,Overstocked,2022-12-20
+282,282,RIQ-HEA-0282,Swift Heating Pad Electric Plus #282,Health and Wellness,Shetty Aura Traders,Active,2749.16,3885.48,203,25,558079.48,788752.44,Overstocked,2022-12-20
+378,378,RIQ-STA-0378,Indus Gel Pen Pack of 12 Lite #378,Stationery,Chopra Metro Industries,Inactive,265.74,378.97,203,20,53945.22,76930.91,Overstocked,2022-12-20
+499,499,RIQ-SPO-0499,Veda Adjustable Dumbbell Set Lite #499,Sports,Narain Metro Retail Pvt Ltd,Active,2823.34,3850.66,203,15,573138.02,781683.98,Overstocked,2022-12-20
+51,51,RIQ-BEA-0051,Metro Beard Trimmer Pro Plus #051,Beauty and Personal Care,Narain Metro Retail Pvt Ltd,Active,678.43,1030.39,204,10,138399.72,210199.56,Overstocked,2022-12-20
+260,260,RIQ-SPO-0260,Pulse Skipping Rope Speed Pro #260,Sports,Shah Surya Distributors,Active,759.19,1065.33,204,15,154874.76,217327.32,Overstocked,2022-12-20
+360,360,RIQ-AUT-0360,Swift Full-Face Helmet Classic #360,Automotive Accessories,Shetty Aura Traders,Active,358.89,458.8,204,30,73213.56,93595.2,Overstocked,2022-12-20
+354,354,RIQ-BOO-0354,Kisan Quantitative Aptitude Edition #354,Books,Ganesan Zenith Distributors,Discontinued,359.94,509.61,208,20,74867.52,105998.88,Overstocked,2022-12-20
+29,29,RIQ-TOY-0029,Veda 1000-Piece Puzzle Max #029,Toys,Konda Apex Exports,Active,1678.25,2241.35,209,10,350754.25,468442.15,Overstocked,2022-12-20
+240,240,RIQ-FUR-0240,Aura Bookshelf 5-Tier Series #240,Furniture,Dar Zenith Enterprises,Inactive,6990.79,9304.7,209,10,1461075.11,1944682.3,Overstocked,2022-12-20
+7,7,RIQ-BEA-0007,Metro Sunscreen SPF 50 Max #007,Beauty and Personal Care,Shah Surya Distributors,Active,1609.73,2476.0,210,30,338043.3,519960.0,Overstocked,2022-12-20
+2,2,RIQ-AUT-0002,Kisan Vacuum Car Cleaner Pro #002,Automotive Accessories,Chana Pulse Traders,Active,3397.88,4517.34,211,10,716952.68,953158.74,Overstocked,2022-12-20
+167,167,RIQ-CLO-0167,Vibe Linen Casual Shirt Max #167,Clothing,Chadha Crest Distributors,Active,1887.2,2618.62,211,30,398199.2,552528.82,Overstocked,2022-12-20
+200,200,RIQ-TOY-0200,Kisan Plush Teddy Bear Lite #200,Toys,Kaur Nova Distributors,Active,1527.27,2278.08,212,10,323781.24,482952.96,Overstocked,2022-12-20
+443,443,RIQ-STA-0443,Crest Magnetic Whiteboard Lite #443,Stationery,Balasubramanian Vibe Traders,Active,601.0,839.91,212,25,127412.0,178060.92,Overstocked,2022-12-20
+125,125,RIQ-AUT-0125,Aura Leatherette Seat Cover Series #125,Automotive Accessories,Kale Kisan Distributors,Active,3787.75,5171.4,213,30,806790.75,1101508.2,Overstocked,2022-12-20
+305,305,RIQ-FUR-0305,Bharat Bookshelf 5-Tier V2 #305,Furniture,Swamy Nova Commerce,Active,3568.29,4703.24,214,25,763614.06,1006493.36,Overstocked,2022-12-20
+16,16,RIQ-SPO-0016,Prime Adjustable Dumbbell Set Lite #016,Sports,Doctor Pulse Enterprises,Active,2498.62,3311.71,215,20,537203.3,712017.65,Overstocked,2022-12-20
+64,64,RIQ-KIT-0064,Metro 2000W Induction Cooktop V2 #064,Kitchen Appliances,Bajwa Crest Exports,Active,3356.75,4247.35,215,10,721701.25,913180.25,Overstocked,2022-12-20
+98,98,RIQ-CLO-0098,Crest Hooded Sweatshirt V2 #098,Clothing,Mukherjee Zenith Retail Pvt Ltd,Active,2557.01,3622.33,215,10,549757.15,778800.95,Overstocked,2022-12-20
+227,227,RIQ-HEA-0227,Aura Multivitamin 60 Tabs V2 #227,Health and Wellness,Butala Prime Industries,Active,269.39,358.47,215,15,57918.85,77071.05,Overstocked,2022-12-20
+237,237,RIQ-STA-0237,Prime Gel Pen Pack of 12 Series #237,Stationery,Chopra Metro Industries,Active,595.9,882.95,215,10,128118.5,189834.25,Overstocked,2022-12-20
+37,37,RIQ-ELE-0037,Prime Bluetooth ANC Headphones Classic #037,Electronics,Ganesan Zenith Distributors,Active,37478.9,43673.01,216,10,8095442.4,9433370.16,Overstocked,2025-12-29
+139,139,RIQ-HOM-0139,Zenith BLDC Ceiling Fan Series #139,Home Appliances,Bawa Prime Supply Co,Active,8490.53,10506.84,216,20,1833954.48,2269477.44,Overstocked,2022-12-20
+393,393,RIQ-HOM-0393,Vibe Steam Iron Press Lite #393,Home Appliances,Shroff Bharat Enterprises,Active,1489.17,1875.65,216,15,321660.72,405140.4,Overstocked,2022-12-20
+245,245,RIQ-KIT-0245,Vibe 2000W Induction Cooktop Classic #245,Kitchen Appliances,Swamy Nova Commerce,Active,2889.61,3714.79,217,10,627045.37,806109.43,Overstocked,2022-12-20
+69,69,RIQ-KIT-0069,Vibe 750W Mixer Grinder Series #069,Kitchen Appliances,Chopra Metro Industries,Active,6903.05,8452.93,218,30,1504864.9,1842738.74,Overstocked,2022-12-20
+223,223,RIQ-KIT-0223,Veda Digital Air Fryer 4L Classic #223,Kitchen Appliances,Kaur Nova Distributors,Active,8902.6,11008.85,218,25,1940766.8,2399929.3,Overstocked,2022-12-20
+397,397,RIQ-HEA-0397,Aura Multivitamin 60 Tabs Pro #397,Health and Wellness,Chauhan Metro Commerce,Active,1529.71,2215.18,218,30,333476.78,482909.24,Overstocked,2022-12-20
+216,216,RIQ-HOM-0216,Bharat BLDC Ceiling Fan Series #216,Home Appliances,Bhasin Vibe Industries,Discontinued,3728.51,4673.26,219,30,816543.69,1023443.94,Overstocked,2022-12-20
+383,383,RIQ-KIT-0383,Metro Hand Blender 300W Series #383,Kitchen Appliances,Iyer Pulse Traders,Active,4113.7,5309.6,219,15,900900.3,1162802.4,Overstocked,2022-12-20
+85,85,RIQ-ELE-0085,Surya AMOLED Smartwatch Pro #085,Electronics,Chadha Crest Distributors,Active,31698.58,40163.17,220,20,6973687.6,8835897.4,Overstocked,2022-12-20
+184,184,RIQ-ELE-0184,Aura AMOLED Smartwatch Max #184,Electronics,Setty Aura Industries,Active,40501.05,50732.99,221,20,8950732.05,11211990.79,Overstocked,2022-12-20
+4,4,RIQ-HEA-0004,Indus Whey Protein Isolate 1kg Lite #004,Health and Wellness,Chana Pulse Traders,Active,952.27,1356.78,222,15,211403.94,301205.16,Overstocked,2022-12-20
+421,421,RIQ-SPO-0421,Prime Carbon Badminton Racket Plus #421,Sports,Mukherjee Zenith Retail Pvt Ltd,Active,2594.43,3611.75,222,30,575963.46,801808.5,Overstocked,2022-12-20
+263,263,RIQ-HEA-0263,Indus Ashwagandha Capsules Max #263,Health and Wellness,Swamy Nova Commerce,Active,556.0,737.26,223,25,123988.0,164408.98,Overstocked,2022-12-20
+295,295,RIQ-HOM-0295,Swift Steam Iron Press Plus #295,Home Appliances,Nagarajan Bharat Supply Co,Active,11184.91,14669.13,223,20,2494234.93,3271215.99,Overstocked,2022-12-20
+40,40,RIQ-BOO-0040,Bharat Clean Architecture V2 #040,Books,Nayak Surya Distributors,Active,409.57,525.0,224,15,91743.68,117600.0,Overstocked,2022-12-20
+278,278,RIQ-CLO-0278,Veda Chino Trousers Edition #278,Clothing,Morar Surya Retail Pvt Ltd,Discontinued,1504.02,2222.88,225,15,338404.5,500148.0,Overstocked,2022-12-20
+387,387,RIQ-FUR-0387,Metro Bookshelf 5-Tier Max #387,Furniture,Varty Prime Supply Co,Inactive,9426.75,11677.96,225,10,2121018.75,2627541.0,Overstocked,2022-12-20
+22,22,RIQ-FUR-0022,Aura Orthopedic Mattress Edition #022,Furniture,Batra Zenith Distributors,Active,20126.33,26988.67,226,10,4548550.58,6099439.42,Overstocked,2022-12-20
+130,130,RIQ-BEA-0130,Vibe Sunscreen SPF 50 Classic #130,Beauty and Personal Care,Kale Kisan Distributors,Active,845.46,1266.12,226,30,191073.96,286143.12,Overstocked,2022-12-20
+361,361,RIQ-ELE-0361,Vibe Portable SSD 1TB V2 #361,Electronics,Dar Zenith Supply Co,Active,7534.39,9429.35,226,30,1702772.14,2131033.1,Overstocked,2022-12-20
+244,244,RIQ-AUT-0244,Surya Digital Tyre Inflator V2 #244,Automotive Accessories,Shetty Aura Traders,Active,1158.73,1517.93,227,30,263031.71,344570.11,Overstocked,2022-12-20
+299,299,RIQ-BOO-0299,Prime Financial Freedom Classic #299,Books,Setty Aura Industries,Inactive,338.94,461.72,228,15,77278.32,105272.16,Overstocked,2022-12-20
+322,322,RIQ-AUT-0322,Kisan Full HD Car Dashcam Pro #322,Automotive Accessories,Dugal Indus Commerce,Active,3915.76,5270.05,228,25,892793.28,1201571.4,Overstocked,2022-12-20
+423,423,RIQ-FUR-0423,Nova Coffee Table Oak Classic #423,Furniture,Dara Apex Industries,Active,10989.17,14844.05,228,30,2505530.76,3384443.4,Overstocked,2022-12-20
+356,356,RIQ-HEA-0356,Vibe Digital BP Monitor Series #356,Health and Wellness,Sengupta Veda Commerce,Active,1759.61,1445.45,229,20,402950.69,331008.05,Overstocked,2022-12-20
+489,489,RIQ-STA-0489,Metro Gel Pen Pack of 12 Lite #489,Stationery,Thaker Zenith Exports,Active,562.04,807.45,229,10,128707.16,184906.05,Overstocked,2022-12-20
+68,68,RIQ-AUT-0068,Indus Blind Spot Mirror Series #068,Automotive Accessories,Chana Pulse Traders,Active,512.56,674.28,231,30,118401.36,155758.68,Overstocked,2022-12-20
+319,319,RIQ-MOB-0319,Veda Car Phone Mount Max #319,Mobile Accessories,Batra Zenith Distributors,Active,303.29,267.98,233,15,70666.57,62439.34,Overstocked,2022-12-20
+479,479,RIQ-SPO-0479,Kisan Resistance Bands Set Max #479,Sports,Bajwa Crest Exports,Active,2891.12,3678.17,233,25,673630.96,857013.61,Overstocked,2022-12-20
+285,285,RIQ-AUT-0285,Aura Digital Tyre Inflator Pro #285,Automotive Accessories,Doctor Pulse Enterprises,Active,273.16,357.81,234,25,63919.44,83727.54,Overstocked,2022-12-20
+398,398,RIQ-STA-0398,Swift Gel Pen Pack of 12 Classic #398,Stationery,Agate Veda Traders,Active,467.33,687.45,234,20,109355.22,160863.3,Overstocked,2022-12-20
+171,171,RIQ-HOM-0171,Swift Dehumidifier Pro Max #171,Home Appliances,Doctor Pulse Enterprises,Active,6773.51,8160.2,235,30,1591774.85,1917647.0,Overstocked,2022-12-20
+478,478,RIQ-AUT-0478,Zenith Vacuum Car Cleaner Edition #478,Automotive Accessories,Dugal Indus Commerce,Active,4319.73,5551.68,236,15,1019456.28,1310196.48,Overstocked,2022-12-20
+486,486,RIQ-SPO-0486,Metro Skipping Rope Speed Pro #486,Sports,Nagarajan Bharat Supply Co,Active,4390.09,6101.84,236,25,1036061.24,1440034.24,Overstocked,2022-12-20
+164,164,RIQ-AUT-0164,Swift Leatherette Seat Cover Lite #164,Automotive Accessories,Korpal Crest Exports,Active,1253.91,1624.68,238,15,298430.58,386673.84,Overstocked,2022-12-20
+309,309,RIQ-FUR-0309,Vibe Foldable Study Table Pro #309,Furniture,Kapur Bharat Exports,Active,18766.02,25834.04,238,10,4466312.76,6148501.52,Overstocked,2022-12-20
+474,474,RIQ-BOO-0474,Indus Financial Freedom Max #474,Books,Morar Surya Retail Pvt Ltd,Active,782.32,1052.35,239,30,186974.48,251511.65,Overstocked,2022-12-20
+373,373,RIQ-HEA-0373,Crest Multivitamin 60 Tabs Plus #373,Health and Wellness,Kapur Bharat Exports,Active,718.39,982.09,240,30,172413.6,235701.6,Overstocked,2022-12-20
+166,166,RIQ-HOM-0166,Zenith Dehumidifier Pro Max #166,Home Appliances,Nayak Surya Distributors,Active,10770.25,10229.63,241,20,2595630.25,2465340.83,Overstocked,2022-12-20
+163,163,RIQ-ELE-0163,Metro 4K Smart Monitor Classic #163,Electronics,Sachar Nova Industries,Inactive,28464.04,36402.01,242,30,6888297.68,8809286.42,Overstocked,2022-12-20
+298,298,RIQ-SPO-0298,Aura Carbon Badminton Racket Max #298,Sports,Narain Metro Retail Pvt Ltd,Active,4873.07,6597.96,242,30,1179282.94,1596706.32,Overstocked,2022-12-20
+91,91,RIQ-STA-0091,Vibe Watercolor Brush Set Plus #091,Stationery,Sengupta Veda Commerce,Active,262.5,394.28,243,25,63787.5,95810.04,Overstocked,2022-12-20
+326,326,RIQ-AUT-0326,Aura Blind Spot Mirror V2 #326,Automotive Accessories,Chandra Bharat Supply Co,Active,1966.39,2499.85,245,25,481765.55,612463.25,Overstocked,2022-12-20
+149,149,RIQ-GRO-0149,Bharat Basmati Rice Classic 5kg V2 #149,Groceries,Ganesan Zenith Distributors,Active,358.26,425.13,247,30,88490.22,105007.11,Overstocked,2022-12-20
+399,399,RIQ-KIT-0399,Apex Hand Blender 300W Pro #399,Kitchen Appliances,Swamy Nova Commerce,Active,5560.04,7441.28,247,10,1373329.88,1837996.16,Overstocked,2022-12-20
+224,224,RIQ-BOO-0224,Nova Financial Freedom Classic #224,Books,Dara Apex Industries,Discontinued,331.63,448.2,248,15,82244.24,111153.6,Overstocked,2022-12-20
+316,316,RIQ-AUT-0316,Swift Microfiber Cleaning Kit Lite #316,Automotive Accessories,Bhatia Veda Exports,Active,4015.47,5361.23,249,10,999852.03,1334946.27,Overstocked,2022-12-20
+492,492,RIQ-SPO-0492,Metro Adjustable Dumbbell Set Lite #492,Sports,Shah Surya Distributors,Active,1063.46,1458.78,249,15,264801.54,363236.22,Overstocked,2022-12-20
+193,193,RIQ-STA-0193,Zenith A4 Copier Ream Plus #193,Stationery,Dugal Indus Commerce,Active,185.03,244.65,250,20,46257.5,61162.5,Overstocked,2022-12-20
+379,379,RIQ-HEA-0379,Indus Omega-3 Fish Oil Pro #379,Health and Wellness,Chawla Zenith Supply Co,Active,2753.65,3795.75,252,25,693919.8,956529.0,Overstocked,2022-12-20
+187,187,RIQ-AUT-0187,Apex Leatherette Seat Cover V2 #187,Automotive Accessories,Kothari Swift Industries,Active,1784.88,2468.2,253,20,451574.64,624454.6,Overstocked,2022-12-20
+249,249,RIQ-CLO-0249,Crest Hooded Sweatshirt Plus #249,Clothing,Bhatia Veda Exports,Active,2355.27,3378.28,253,10,595883.31,854704.84,Overstocked,2022-12-20
+303,303,RIQ-KIT-0303,Veda Cold Press Juicer V2 #303,Kitchen Appliances,Bhasin Vibe Industries,Active,5787.76,7092.63,253,30,1464303.28,1794435.39,Overstocked,2022-12-20
+402,402,RIQ-HOM-0402,Metro HEPA Air Purifier Plus #402,Home Appliances,Shetty Aura Traders,Active,17928.5,23220.83,253,10,4535910.5,5874869.99,Overstocked,2022-12-20
+61,61,RIQ-HOM-0061,Indus Dehumidifier Pro Lite #061,Home Appliances,Agate Veda Traders,Inactive,15688.75,19720.56,254,15,3984942.5,5009022.24,Overstocked,2022-12-20
+467,467,RIQ-HOM-0467,Indus Robotic Vacuum Cleaner Pro #467,Home Appliances,Chandran Vibe Traders,Active,17747.11,21177.53,254,30,4507765.94,5379092.62,Overstocked,2022-12-20
+108,108,RIQ-KIT-0108,Indus Cold Press Juicer Lite #108,Kitchen Appliances,Thaker Zenith Exports,Active,5843.63,8052.38,255,10,1490125.65,2053356.9,Overstocked,2022-12-20
+153,153,RIQ-TOY-0153,Aura Wooden Chess Board Lite #153,Toys,Nayak Surya Distributors,Active,1744.35,2590.53,255,25,444809.25,660585.15,Overstocked,2022-12-20
+233,233,RIQ-KIT-0233,Kisan 2000W Induction Cooktop Lite #233,Kitchen Appliances,Doctor Pulse Enterprises,Active,2365.39,3203.86,255,25,603174.45,816984.3,Overstocked,2022-12-20
+318,318,RIQ-ELE-0318,Veda Bluetooth ANC Headphones Pro #318,Electronics,Shah Surya Distributors,Discontinued,4533.42,5560.18,257,30,1165088.94,1428966.26,Overstocked,2022-12-20
+430,430,RIQ-GRO-0430,Bharat Darjeeling Green Tea Pro #430,Groceries,Chopra Metro Industries,Inactive,677.72,815.88,257,25,174174.04,209681.16,Overstocked,2022-12-20
+376,376,RIQ-TOY-0376,Zenith Kids Art Easel Pro #376,Toys,Date Vibe Exports,Active,1808.5,2453.27,258,10,466593.0,632943.66,Overstocked,2022-12-20
+135,135,RIQ-SPO-0135,Vibe Resistance Bands Set Pro #135,Sports,Mukherjee Zenith Retail Pvt Ltd,Active,2136.98,2934.3,260,15,555614.8,762918.0,Overstocked,2022-12-20
+439,439,RIQ-AUT-0439,Zenith Full-Face Helmet Series #439,Automotive Accessories,Mukherjee Zenith Retail Pvt Ltd,Active,4664.98,6076.49,260,20,1212894.8,1579887.4,Overstocked,2022-12-20
+66,66,RIQ-STA-0066,Prime Magnetic Whiteboard V2 #066,Stationery,Chadha Crest Distributors,Active,632.59,882.23,262,25,165738.58,231144.26,Overstocked,2022-12-20
+231,231,RIQ-HOM-0231,Bharat BLDC Ceiling Fan Lite #231,Home Appliances,Mukherjee Surya Commerce,Active,2766.86,3458.54,263,25,727684.18,909596.02,Overstocked,2022-12-20
+180,180,RIQ-BOO-0180,Pulse Indian Polity Edition Lite #180,Books,Shroff Bharat Enterprises,Active,425.62,580.76,266,20,113214.92,154482.16,Overstocked,2022-12-20
+182,182,RIQ-ELE-0182,Aura Ultrabook Laptop Lite #182,Electronics,Thaker Zenith Exports,Inactive,16814.74,20443.84,268,20,4506350.32,5478949.12,Overstocked,2022-12-20
+304,304,RIQ-HOM-0304,Vibe HEPA Air Purifier Series #304,Home Appliances,Dar Zenith Enterprises,Active,9060.84,11740.04,268,20,2428305.12,3146330.72,Overstocked,2022-12-20
+472,472,RIQ-SPO-0472,Indus Carbon Badminton Racket Series #472,Sports,Swamy Nova Commerce,Active,3075.97,4086.23,268,10,824359.96,1095109.64,Overstocked,2022-12-20
+8,8,RIQ-TOY-0008,Aura Die-Cast Racing Car Max #008,Toys,Chauhan Metro Commerce,Active,2201.64,2871.38,269,30,592241.16,772401.22,Overstocked,2022-12-20
+10,10,RIQ-SPO-0010,Vibe Tennis Racket Pro Plus #010,Sports,Setty Aura Industries,Active,1033.94,1483.53,270,15,279163.8,400553.1,Overstocked,2022-12-20
+248,248,RIQ-FUR-0248,Vibe Coffee Table Oak Lite #248,Furniture,Chandran Vibe Traders,Active,3643.93,4558.74,270,30,983861.1,1230859.8,Overstocked,2022-12-20
+23,23,RIQ-CLO-0023,Apex Cotton Kurta Set Max #023,Clothing,Chadha Crest Distributors,Inactive,838.88,1253.85,272,10,228175.36,341047.2,Overstocked,2022-12-20
+186,186,RIQ-MOB-0186,Veda Braided USB-C Cable Classic #186,Mobile Accessories,Bhatia Veda Exports,Active,1853.69,2680.05,272,25,504203.68,728973.6,Overstocked,2022-12-20
+377,377,RIQ-GRO-0377,Prime Kashmiri Almonds 500g Plus #377,Groceries,Chawla Zenith Supply Co,Active,565.23,683.47,272,20,153742.56,185903.84,Overstocked,2022-12-20
+277,277,RIQ-AUT-0277,Indus Leatherette Seat Cover Pro #277,Automotive Accessories,Chauhan Metro Commerce,Active,1907.52,2388.8,273,15,520752.96,652142.4,Overstocked,2022-12-20
+194,194,RIQ-KIT-0194,Kisan 750W Mixer Grinder Edition #194,Kitchen Appliances,Mukherjee Surya Commerce,Active,9293.47,12177.86,274,15,2546410.78,3336733.64,Overstocked,2022-12-20
+417,417,RIQ-SPO-0417,Surya Kashmir Willow Bat Edition #417,Sports,Nagarajan Bharat Supply Co,Active,771.25,1020.96,274,15,211322.5,279743.04,Overstocked,2022-12-20
+133,133,RIQ-STA-0133,Vibe Scientific Calculator Lite #133,Stationery,Sachar Nova Industries,Active,561.96,838.2,277,20,155662.92,232181.4,Overstocked,2022-12-20
+127,127,RIQ-BEA-0127,Prime Matte Lipstick Set Series #127,Beauty and Personal Care,Mukherjee Surya Commerce,Active,1193.56,1667.25,278,25,331809.68,463495.5,Overstocked,2022-12-20
+485,485,RIQ-CLO-0485,Veda Hooded Sweatshirt Series #485,Clothing,Sengupta Veda Commerce,Active,1901.67,2741.54,279,25,530565.93,764889.66,Overstocked,2022-12-20
+9,9,RIQ-FUR-0009,Vibe Coffee Table Oak Lite #009,Furniture,Doctor Pulse Enterprises,Active,12145.24,15382.38,281,20,3412812.44,4322448.78,Overstocked,2022-12-20
+368,368,RIQ-GRO-0368,Apex Basmati Rice Classic 5kg Pro #368,Groceries,Shah Surya Distributors,Active,850.25,1037.63,283,30,240620.75,293649.29,Overstocked,2022-12-20
+188,188,RIQ-AUT-0188,Vibe Full HD Car Dashcam Classic #188,Automotive Accessories,Narain Metro Retail Pvt Ltd,Active,3667.65,4898.37,290,20,1063618.5,1420527.3,Overstocked,2022-12-20
+284,284,RIQ-TOY-0284,Apex 1000-Piece Puzzle Edition #284,Toys,Dugal Indus Commerce,Active,1955.52,2548.27,290,20,567100.8,738998.3,Overstocked,2022-12-20
+204,204,RIQ-HOM-0204,Bharat HEPA Air Purifier Edition #204,Home Appliances,Chadha Crest Distributors,Active,8071.76,10324.99,295,25,2381169.2,3045872.05,Overstocked,2022-12-20
+427,427,RIQ-ELE-0427,Kisan Pro Smartphone Series #427,Electronics,Bajwa Crest Exports,Active,5710.36,7171.55,295,20,1684556.2,2115607.25,Overstocked,2022-12-20
+42,42,RIQ-HOM-0042,Zenith BLDC Ceiling Fan Classic #042,Home Appliances,Narain Metro Retail Pvt Ltd,Active,2888.65,3544.56,300,25,866595.0,1063368.0,Overstocked,2022-12-20
+160,160,RIQ-HOM-0160,Aura Steam Iron Press Max #160,Home Appliances,Agate Veda Traders,Active,16777.77,20523.74,301,25,5050108.77,6177645.74,Overstocked,2022-12-20
+247,247,RIQ-AUT-0247,Bharat Vacuum Car Cleaner Max #247,Automotive Accessories,Chandra Bharat Supply Co,Active,1680.76,2103.7,304,30,510951.04,639524.8,Overstocked,2022-12-20
+96,96,RIQ-FUR-0096,Indus Foldable Study Table Pro #096,Furniture,Gade Surya Retail Pvt Ltd,Active,15311.95,18776.38,318,30,4869200.1,5970888.84,Overstocked,2022-12-20

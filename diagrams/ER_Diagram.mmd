@@ -1,0 +1,129 @@
+erDiagram
+    CUSTOMERS ||--o{ ORDERS : "places (1:N)"
+    CATEGORIES ||--o{ PRODUCTS : "classifies (1:N)"
+    SUPPLIERS ||--o{ PRODUCTS : "supplies (1:N)"
+    PRODUCTS ||--|| INVENTORY : "tracks stock (1:1)"
+    PRODUCTS ||--o{ INVENTORY_TRANSACTIONS : "logs movement (1:N)"
+    ORDERS ||--|{ ORDER_ITEMS : "contains (1:N / M:N junction)"
+    PRODUCTS ||--o{ ORDER_ITEMS : "purchased in (1:N)"
+    ORDERS ||--|{ PAYMENTS : "settled by (1:N)"
+    ORDER_ITEMS ||--o{ PRODUCT_RETURNS : "returned via (1:N)"
+
+    CUSTOMERS {
+        int customer_id PK
+        varchar first_name
+        varchar last_name
+        varchar email UK
+        varchar phone UK
+        enum gender
+        date date_of_birth
+        varchar city
+        varchar state
+        varchar country
+        date registration_date
+        timestamp created_at
+    }
+
+    CATEGORIES {
+        int category_id PK
+        varchar category_name UK
+        varchar description
+    }
+
+    SUPPLIERS {
+        int supplier_id PK
+        varchar supplier_name UK
+        varchar contact_person
+        varchar email UK
+        varchar phone
+        varchar city
+        varchar state
+        varchar country
+    }
+
+    PRODUCTS {
+        int product_id PK
+        varchar product_name
+        varchar sku UK
+        int category_id FK
+        int supplier_id FK
+        decimal cost_price
+        decimal selling_price
+        text product_description
+        enum product_status
+        timestamp created_at
+    }
+
+    INVENTORY {
+        int inventory_id PK
+        int product_id FK_UK
+        int quantity_available
+        int reorder_level
+        date last_restock_date
+        timestamp last_updated
+    }
+
+    ORDERS {
+        int order_id PK
+        int customer_id FK
+        datetime order_date
+        enum order_status
+        varchar shipping_address
+        varchar shipping_city
+        decimal shipping_cost
+        decimal discount_amount
+        decimal total_amount
+        date delivery_date
+    }
+
+    ORDER_ITEMS {
+        int order_item_id PK
+        int order_id FK
+        int product_id FK
+        int quantity
+        decimal unit_price
+        decimal unit_cost
+        decimal discount_amount
+        decimal subtotal
+    }
+
+    PAYMENTS {
+        int payment_id PK
+        int order_id FK
+        datetime payment_date
+        enum payment_method
+        enum payment_status
+        decimal payment_amount
+        varchar transaction_reference UK
+    }
+
+    PRODUCT_RETURNS {
+        int return_id PK
+        int order_item_id FK
+        datetime return_date
+        enum return_reason
+        int quantity_returned
+        decimal refund_amount
+        enum return_status
+    }
+
+    INVENTORY_TRANSACTIONS {
+        int transaction_id PK
+        int product_id FK
+        enum transaction_type
+        int quantity_change
+        int reference_id
+        datetime transaction_date
+        varchar description
+    }
+
+    AUDIT_LOGS {
+        bigint audit_id PK
+        varchar table_name
+        int record_id
+        enum action_type
+        varchar old_value
+        varchar new_value
+        varchar changed_by
+        timestamp changed_at
+    }

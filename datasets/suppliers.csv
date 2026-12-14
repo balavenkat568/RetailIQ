@@ -1,0 +1,51 @@
+supplier_id,supplier_name,contact_person,email,phone,city,state,country
+1,Bhasin Vibe Industries,Yashawini Mangat,sales@bhasinvibeindust1.in,+91-7867939251,Bengaluru,Karnataka,India
+2,Thaker Zenith Exports,Pallavi Ratti,sales@thakerzenithexpo2.in,+91-7863844029,Chennai,Tamil Nadu,India
+3,Butala Prime Industries,Arunima Chacko,sales@butalaprimeindus3.in,+91-8958730450,Mumbai,Maharashtra,India
+4,Mukherjee Zenith Retail Pvt Ltd,Yasti Jani,sales@mukherjeezenithr4.in,+91-8841630844,Vijayawada,Andhra Pradesh,India
+5,Dugal Indus Commerce,Mahika Bhatti,sales@dugalinduscommer5.in,+91-9286069909,Pune,Maharashtra,India
+6,Mukherjee Surya Commerce,William Bhardwaj,sales@mukherjeesuryaco6.in,+91-9951995296,Bengaluru,Karnataka,India
+7,Konda Apex Exports,Radha D’Alia,sales@kondaapexexports7.in,+91-9324876907,Mumbai,Maharashtra,India
+8,Setty Aura Industries,Dayamai Gill,sales@settyauraindustr8.in,+91-8483372937,Delhi,Delhi,India
+9,Dar Zenith Enterprises,Laksh Apte,sales@darzenithenterpr9.in,+91-9462639932,Chennai,Tamil Nadu,India
+10,Gade Surya Retail Pvt Ltd,Idika Virk,sales@gadesuryaretailp10.in,+91-9703422986,Mumbai,Maharashtra,India
+11,Varughese Metro Industries,Ojas Prabhu,sales@varughesemetroin11.in,+91-8926108943,Bengaluru,Karnataka,India
+12,Date Vibe Exports,Jacob Balan,sales@datevibeexports12.in,+91-9841027438,Hyderabad,Telangana,India
+13,Nayak Surya Distributors,Anita Viswanathan,sales@nayaksuryadistri13.in,+91-7154140252,Ahmedabad,Gujarat,India
+14,Bhatt Apex Commerce,Faraj Taneja,sales@bhattapexcommerc14.in,+91-9213700517,Visakhapatnam,Andhra Pradesh,India
+15,Shah Surya Distributors,Christopher Tata,sales@shahsuryadistrib15.in,+91-7145064341,Pune,Maharashtra,India
+16,Ganesan Zenith Distributors,Nakul Kumer,sales@ganesanzenithdis16.in,+91-9488306318,Delhi,Delhi,India
+17,Chauhan Metro Commerce,Vedant Upadhyay,sales@chauhanmetrocomm17.in,+91-7635143260,Hyderabad,Telangana,India
+18,Agate Veda Traders,Advik Konda,sales@agatevedatraders18.in,+91-7490559533,Pune,Maharashtra,India
+19,Batra Zenith Distributors,Januja Rajagopal,sales@batrazenithdistr19.in,+91-9571489117,Mumbai,Maharashtra,India
+20,Doctor Pulse Enterprises,Balendra Saini,sales@doctorpulseenter20.in,+91-9996374030,Vijayawada,Andhra Pradesh,India
+21,Kapur Bharat Exports,Yuvraj Saha,sales@kapurbharatexpor21.in,+91-7283890958,Kolkata,West Bengal,India
+22,Nagarajan Bharat Supply Co,Faras Pradhan,sales@nagarajanbharats22.in,+91-8775856484,Hyderabad,Telangana,India
+23,Dar Zenith Supply Co,Praneel Kapoor,sales@darzenithsupplyc23.in,+91-9248170281,Chennai,Tamil Nadu,India
+24,Varty Prime Supply Co,Nandini Biswas,sales@vartyprimesupply24.in,+91-8654217523,Kolkata,West Bengal,India
+25,Shroff Bharat Enterprises,Deepa Narang,sales@shroffbharatente25.in,+91-8256319955,Pune,Maharashtra,India
+26,Chadha Crest Distributors,Abhiram Pillay,sales@chadhacrestdistr26.in,+91-9463250759,Pune,Maharashtra,India
+27,Iyer Pulse Traders,Daksha Kibe,sales@iyerpulsetraders27.in,+91-8166001117,Bengaluru,Karnataka,India
+28,Shetty Aura Traders,Wakeeta Hayre,sales@shettyauratrader28.in,+91-7162072829,Mumbai,Maharashtra,India
+29,Korpal Crest Exports,Abeer Rout,sales@korpalcrestexpor29.in,+91-8531647235,Vijayawada,Andhra Pradesh,India
+30,Bajwa Crest Exports,Hiral Andra,sales@bajwacrestexport30.in,+91-7897465374,Ahmedabad,Gujarat,India
+31,Nayak Bharat Enterprises,Krisha Mohanty,sales@nayakbharatenter31.in,+91-8666712063,Bengaluru,Karnataka,India
+32,Chawla Zenith Supply Co,Wazir Saini,sales@chawlazenithsupp32.in,+91-8791360184,Chennai,Tamil Nadu,India
+33,Swamy Nova Commerce,Lucky Mammen,sales@swamynovacommerc33.in,+91-7470710020,Bengaluru,Karnataka,India
+34,Chander Pulse Supply Co,Vincent Venkatesh,sales@chanderpulsesupp34.in,+91-9423766892,Ahmedabad,Gujarat,India
+35,Sachar Nova Industries,Tara Chad,sales@sacharnovaindust35.in,+91-8878568781,Hyderabad,Telangana,India
+36,Chandran Vibe Traders,Meera Borde,sales@chandranvibetrad36.in,+91-7680669084,Pune,Maharashtra,India
+37,Bhatia Veda Exports,Kalpit Khalsa,sales@bhatiavedaexport37.in,+91-7465833373,Bengaluru,Karnataka,India
+38,Manne Zenith Enterprises,Divya Ramaswamy,sales@mannezenithenter38.in,+91-9955341340,Pune,Maharashtra,India
+39,Narain Metro Retail Pvt Ltd,Sneha Magar,sales@narainmetroretai39.in,+91-8880083367,Delhi,Delhi,India
+40,Kaur Nova Distributors,Samaksh Deshpande,sales@kaurnovadistribu40.in,+91-7164366244,Mumbai,Maharashtra,India
+41,Chopra Metro Industries,Hitesh Gala,sales@choprametroindus41.in,+91-9151252777,Kolkata,West Bengal,India
+42,Sengupta Veda Commerce,Dipta Ray,sales@senguptavedacomm42.in,+91-8714647698,Pune,Maharashtra,India
+43,Dara Apex Industries,Sarthak Seth,sales@daraapexindustri43.in,+91-9964778305,Pune,Maharashtra,India
+44,Morar Surya Retail Pvt Ltd,Alka Dar,sales@morarsuryaretail44.in,+91-8421265286,Pune,Maharashtra,India
+45,Chana Pulse Traders,Daksha Baria,sales@chanapulsetrader45.in,+91-7505515484,Bengaluru,Karnataka,India
+46,Kale Kisan Distributors,Manbir Chand,sales@kalekisandistrib46.in,+91-8654535921,Delhi,Delhi,India
+47,Kothari Swift Industries,Meghana Varghese,sales@kothariswiftindu47.in,+91-8205213639,Delhi,Delhi,India
+48,Bawa Prime Supply Co,Abha Ghosh,sales@bawaprimesupplyc48.in,+91-9199051192,Hyderabad,Telangana,India
+49,Balasubramanian Vibe Traders,Sneha Krish,sales@balasubramanianv49.in,+91-8330622993,Hyderabad,Telangana,India
+50,Chandra Bharat Supply Co,Harsh Dey,sales@chandrabharatsup50.in,+91-7700187804,Mumbai,Maharashtra,India

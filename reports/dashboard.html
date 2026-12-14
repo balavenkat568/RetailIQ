@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RetailIQ – Executive Analytics Dashboard</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <script src="dashboard_data.js"></script>
+  <style>
+    :root {
+      --bg-deep: #071326;
+      --bg-card: #0e2240;
+      --bg-panel: #132c52;
+      --border: #1e3a66;
+      --accent: #38bdf8;
+      --accent-2: #60a5fa;
+      --text-main: #ffffff;
+      --text-muted: #94a3b8;
+      --good: #34d399;
+      --warn: #fbbf24;
+      --bad: #f87171;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: linear-gradient(180deg, #050e1d 0%, var(--bg-deep) 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      padding: 24px;
+    }
+    .header {
+      display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+      gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--border); margin-bottom: 24px;
+    }
+    .brand h1 { font-size: 1.65rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand p { color: var(--text-muted); font-size: 0.9rem; margin-top: 4px; }
+    .controls { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+    select {
+      background: var(--bg-panel); color: var(--text-main); border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 8px; font-size: 0.9rem; cursor: pointer;
+    }
+    .tabs { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
+    .tab-btn {
+      background: var(--bg-card); color: var(--text-muted); border: 1px solid var(--border);
+      padding: 9px 18px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.9rem;
+    }
+    .tab-btn.active { background: #1d4ed8; color: #ffffff; border-color: #3b82f6; }
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px; margin-bottom: 24px;
+    }
+    .kpi-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px; box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+    }
+    .kpi-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); }
+    .kpi-value { font-size: 1.65rem; font-weight: 700; margin-top: 8px; color: #ffffff; }
+    .kpi-sub { font-size: 0.8rem; color: var(--accent); margin-top: 6px; }
+    .chart-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+      gap: 20px; margin-bottom: 24px;
+    }
+    .panel {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
+      padding: 20px;
+    }
+    .panel h3 { font-size: 1rem; font-weight: 600; margin-bottom: 14px; color: #e2e8f0; }
+    .canvas-wrap { position: relative; height: 300px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid var(--border); }
+    th { color: var(--accent); font-weight: 600; background: var(--bg-panel); }
+    tr:hover td { background: rgba(56, 189, 248, 0.06); }
+    .badge { padding: 3px 8px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; }
+    .badge-bad { background: rgba(248,113,113,0.18); color: var(--bad); }
+    .badge-warn { background: rgba(251,191,36,0.18); color: var(--warn); }
+    .badge-good { background: rgba(52,211,153,0.18); color: var(--good); }
+    .page { display: none; }
+    .page.active { display: block; }
+    .notice {
+      background: #172554; border: 1px solid #3b82f6; padding: 16px; border-radius: 10px;
+      color: #dbeafe; margin-bottom: 20px; display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand">
+      <h1>RetailIQ Analytics Dashboard</h1>
+      <p>Synthetic Indian E-Commerce Dataset (2023–2025) &bull; Backed by MySQL 8.0 <code>retailiq_db</code></p>
+    </div>
+    <div class="controls">
+      <label for="yearFilter" style="color:var(--text-muted);font-size:0.85rem;">Year Filter:</label>
+      <select id="yearFilter">
+        <option value="ALL">All Years (2023–2025)</option>
+        <option value="2023">2023</option>
+        <option value="2024">2024</option>
+        <option value="2025">2025</option>
+      </select>
+    </div>
+  </div>
+
+  <div id="missingNotice" class="notice">
+    Live dataset payload (<code>reports/dashboard_data.js</code>) is not yet populated. Run <code>setup.bat</code> or <code>python scripts/export_reports.py</code> after loading MySQL to populate charts.
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="switchTab('exec', this)">1. Executive Overview</button>
+    <button class="tab-btn" onclick="switchTab('cust', this)">2. Customer Analytics</button>
+    <button class="tab-btn" onclick="switchTab('inv', this)">3. Inventory Analytics</button>
+    <button class="tab-btn" onclick="switchTab('prof', this)">4. Profit &amp; Returns</button>
+  </div>
+
+  <!-- PAGE 1: EXECUTIVE OVERVIEW -->
+  <div id="page-exec" class="page active">
+    <div class="kpi-grid" id="exec-kpis"></div>
+    <div class="chart-grid">
+      <div class="panel">
+        <h3>Monthly Net Revenue &amp; Gross Profit (INR)</h3>
+        <div class="canvas-wrap"><canvas id="chartMonthly"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3>Net Revenue by Category (INR)</h3>
+        <div class="canvas-wrap"><canvas id="chartCategory"></canvas></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Top 10 Products by Net Revenue</h3>
+      <table id="tblTopProducts"></table>
+    </div>
+  </div>
+
+  <!-- PAGE 2: CUSTOMER ANALYTICS -->
+  <div id="page-cust" class="page">
+    <div class="kpi-grid" id="cust-kpis"></div>
+    <div class="chart-grid">
+      <div class="panel">
+        <h3>RFM Customer Segments</h3>
+        <div class="canvas-wrap"><canvas id="chartRFM"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3>Payment Method Settled Volume (INR)</h3>
+        <div class="canvas-wrap"><canvas id="chartPayments"></canvas></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Top 15 High-Value Customers</h3>
+      <table id="tblTopCustomers"></table>
+    </div>
+  </div>
+
+  <!-- PAGE 3: INVENTORY ANALYTICS -->
+  <div id="page-inv" class="page">
+    <div class="kpi-grid" id="inv-kpis"></div>
+    <div class="panel">
+      <h3>Active Low-Stock &amp; Out-of-Stock Priority Alerts</h3>
+      <table id="tblLowStock"></table>
+    </div>
+  </div>
+
+  <!-- PAGE 4: PROFIT & RETURNS -->
+  <div id="page-prof" class="page">
+    <div class="chart-grid">
+      <div class="panel">
+        <h3>Category Gross Profit &amp; Return Rate</h3>
+        <div class="canvas-wrap"><canvas id="chartCatProfit"></canvas></div>
+      </div>
+      <div class="panel">
+        <h3>Return Reasons Distribution</h3>
+        <div class="canvas-wrap"><canvas id="chartReturnReasons"></canvas></div>
+      </div>
+    </div>
+    <div class="panel">
+      <h3>Loss-Making Products (Margin Alert)</h3>
+      <table id="tblLossProducts"></table>
+    </div>
+  </div>
+
+<script>
+const inr = (n) => "₹" + Number(n || 0).toLocaleString("en-IN", { maximumFractionDigits: 0 });
+let charts = {};
+
+function switchTab(id, btn) {
+  document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+  document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+  document.getElementById("page-" + id).classList.add("active");
+  btn.classList.add("active");
+}
+
+function makeChart(id, cfg) {
+  if (charts[id]) charts[id].destroy();
+  charts[id] = new Chart(document.getElementById(id), cfg);
+}
+
+function renderAll() {
+  const data = window.RETAILIQ_DATA;
+  if (!data) {
+    document.getElementById("missingNotice").style.display = "block";
+    return;
+  }
+  const yr = document.getElementById("yearFilter").value;
+  const monthly = yr === "ALL" ? data.monthly : data.monthly.filter(m => String(m.sales_year) === yr);
+
+  const totRev = monthly.reduce((a, b) => a + Number(b.net_revenue), 0);
+  const totProf = monthly.reduce((a, b) => a + Number(b.gross_profit), 0);
+  const totOrd = monthly.reduce((a, b) => a + Number(b.total_orders), 0);
+  const margin = totRev ? ((totProf / totRev) * 100).toFixed(2) : "0.00";
+  const aov = totOrd ? (totRev / totOrd) : 0;
+
+  document.getElementById("exec-kpis").innerHTML = `
+    <div class="kpi-card"><div class="kpi-label">Recognized Net Revenue</div><div class="kpi-value">${inr(totRev)}</div><div class="kpi-sub">After discounts &amp; refunds</div></div>
+    <div class="kpi-card"><div class="kpi-label">Gross Profit</div><div class="kpi-value">${inr(totProf)}</div><div class="kpi-sub">${margin}% Gross Margin</div></div>
+    <div class="kpi-card"><div class="kpi-label">Recognized Orders</div><div class="kpi-value">${totOrd.toLocaleString("en-IN")}</div><div class="kpi-sub">Paid &amp; active fulfillment</div></div>
+    <div class="kpi-card"><div class="kpi-label">Average Order Value</div><div class="kpi-value">${inr(aov)}</div><div class="kpi-sub">Net revenue per order</div></div>
+  `;
+
+  makeChart("chartMonthly", {
+    type: "line",
+    data: {
+      labels: monthly.map(m => m.month_label),
+      datasets: [
+        { label: "Net Revenue", data: monthly.map(m => m.net_revenue), borderColor: "#38bdf8", backgroundColor: "rgba(56,189,248,0.15)", fill: true, tension: 0.3 },
+        { label: "Gross Profit", data: monthly.map(m => m.gross_profit), borderColor: "#34d399", backgroundColor: "rgba(52,211,153,0.1)", fill: false, tension: 0.3 }
+      ]
+    },
+    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { labels: { color: "#e2e8f0" } } }, scales: { x: { ticks: { color: "#94a3b8" } }, y: { ticks: { color: "#94a3b8" } } } }
+  });
+
+  const cats = [...data.categories].sort((a, b) => b.net_revenue - a.net_revenue);
+  makeChart("chartCategory", {
+    type: "bar",
+    data: {
+      labels: cats.map(c => c.category_name),
+      datasets: [{ label: "Net Revenue (INR)", data: cats.map(c => c.net_revenue), backgroundColor: "#2563eb" }]
+    },
+    options: { indexAxis: "y", responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: "#94a3b8" } }, y: { ticks: { color: "#e2e8f0", font: { size: 11 } } } } }
+  });
+
+  document.getElementById("tblTopProducts").innerHTML = `
+    <tr><th>SKU</th><th>Product</th><th>Category</th><th>Net Units</th><th>Net Revenue</th><th>Gross Profit</th><th>Margin %</th></tr>
+    ${data.top_products.slice(0, 10).map(p => `
+      <tr>
+        <td><code>${p.sku}</code></td><td>${p.product_name}</td><td>${p.category_name}</td>
+        <td>${p.net_units_sold}</td><td>${inr(p.net_revenue)}</td><td>${inr(p.gross_profit)}</td><td>${p.gross_margin_pct}%</td>
+      </tr>
+    `).join("")}
+  `;
+
+  // Customer Page
+  const rfmCounts = {};
+  data.rfm_segments.forEach(r => { rfmCounts[r.rfm_segment] = (rfmCounts[r.rfm_segment] || 0) + 1; });
+  const totalBuyers = data.rfm_segments.length;
+  const repeatBuyers = data.rfm_segments.filter(r => r.frequency >= 2).length;
+  document.getElementById("cust-kpis").innerHTML = `
+    <div class="kpi-card"><div class="kpi-label">Active Ordering Customers</div><div class="kpi-value">${totalBuyers}</div><div class="kpi-sub">Out of 1,000 registered</div></div>
+    <div class="kpi-card"><div class="kpi-label">Repeat Buyers (2+ Orders)</div><div class="kpi-value">${repeatBuyers}</div><div class="kpi-sub">${totalBuyers ? ((repeatBuyers/totalBuyers)*100).toFixed(1) : 0}% Retention</div></div>
+    <div class="kpi-card"><div class="kpi-label">Champions Segment</div><div class="kpi-value">${rfmCounts["Champions"] || 0}</div><div class="kpi-sub">Top RFM tier</div></div>
+  `;
+
+  makeChart("chartRFM", {
+    type: "doughnut",
+    data: {
+      labels: Object.keys(rfmCounts),
+      datasets: [{ data: Object.values(rfmCounts), backgroundColor: ["#38bdf8", "#34d399", "#60a5fa", "#fbbf24", "#f87171", "#a78bfa"] }]
+    },
+    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: "right", labels: { color: "#e2e8f0" } } } }
+  });
+
+  makeChart("chartPayments", {
+    type: "bar",
+    data: {
+      labels: data.payments.map(p => p.payment_method),
+      datasets: [{ label: "Settled Volume (INR)", data: data.payments.map(p => p.total_settled_amount), backgroundColor: "#38bdf8" }]
+    },
+    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: "#e2e8f0" } }, y: { ticks: { color: "#94a3b8" } } } }
+  });
+
+  document.getElementById("tblTopCustomers").innerHTML = `
+    <tr><th>Customer</th><th>City</th><th>Orders</th><th>Lifetime Net Spend</th><th>AOV</th><th>Segment</th></tr>
+    ${data.top_customers.map(c => `
+      <tr>
+        <td>${c.customer_name}</td><td>${c.city}</td><td>${c.total_orders}</td>
+        <td>${inr(c.lifetime_net_spend)}</td><td>${inr(c.avg_order_value)}</td><td><span class="badge badge-good">${c.customer_segment}</span></td>
+      </tr>
+    `).join("")}
+  `;
+
+  // Inventory Page
+  const oos = data.low_stock.filter(i => i.quantity_available === 0).length;
+  const low = data.low_stock.filter(i => i.quantity_available > 0).length;
+  document.getElementById("inv-kpis").innerHTML = `
+    <div class="kpi-card"><div class="kpi-label">Active Out-of-Stock Alerts</div><div class="kpi-value">${oos}</div><div class="kpi-sub">Immediate replenishment needed</div></div>
+    <div class="kpi-card"><div class="kpi-label">Active Low-Stock Alerts</div><div class="kpi-value">${low}</div><div class="kpi-sub">At or below reorder level</div></div>
+  `;
+  document.getElementById("tblLowStock").innerHTML = `
+    <tr><th>SKU</th><th>Product</th><th>Category</th><th>Supplier</th><th>Available</th><th>Reorder Level</th><th>Status</th></tr>
+    ${data.low_stock.map(i => `
+      <tr>
+        <td><code>${i.sku}</code></td><td>${i.product_name}</td><td>${i.category_name}</td><td>${i.supplier_name}</td>
+        <td>${i.quantity_available}</td><td>${i.reorder_level}</td>
+        <td><span class="badge ${i.quantity_available === 0 ? 'badge-bad' : 'badge-warn'}">${i.stock_status}</span></td>
+      </tr>
+    `).join("")}
+  `;
+
+  // Profit & Returns Page
+  makeChart("chartCatProfit", {
+    type: "bar",
+    data: {
+      labels: cats.map(c => c.category_name),
+      datasets: [{ label: "Gross Profit (INR)", data: cats.map(c => c.gross_profit), backgroundColor: "#34d399" }]
+    },
+    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: "#94a3b8", maxRotation: 45 } }, y: { ticks: { color: "#94a3b8" } } } }
+  });
+
+  const reasonCounts = {};
+  data.returns.forEach(r => { reasonCounts[r.return_reason] = (reasonCounts[r.return_reason] || 0) + 1; });
+  makeChart("chartReturnReasons", {
+    type: "bar",
+    data: {
+      labels: Object.keys(reasonCounts),
+      datasets: [{ label: "Return Requests", data: Object.values(reasonCounts), backgroundColor: "#f87171" }]
+    },
+    options: { indexAxis: "y", responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } }, scales: { x: { ticks: { color: "#94a3b8" } }, y: { ticks: { color: "#e2e8f0" } } } }
+  });
+
+  document.getElementById("tblLossProducts").innerHTML = `
+    <tr><th>SKU</th><th>Product</th><th>Category</th><th>Cost Price</th><th>Selling Price</th><th>Net Revenue</th><th>Gross Profit</th></tr>
+    ${data.loss_products.map(p => `
+      <tr>
+        <td><code>${p.sku}</code></td><td>${p.product_name}</td><td>${p.category_name}</td>
+        <td>${inr(p.cost_price)}</td><td>${inr(p.selling_price)}</td><td>${inr(p.net_revenue)}</td>
+        <td><span class="badge badge-bad">${inr(p.gross_profit)}</span></td>
+      </tr>
+    `).join("")}
+  `;
+}
+
+document.getElementById("yearFilter").addEventListener("change", renderAll);
+window.addEventListener("DOMContentLoaded", renderAll);
+</script>
+</body>
+</html>

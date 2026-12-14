@@ -1,0 +1,929 @@
+customer_id,customer_name,city,state,value_tier,recency_days,frequency,monetary,r_score,f_score,m_score,rfm_cell,rfm_segment
+261,Wahab Manne,Hyderabad,Telangana,High Value,13,36,852229.86,4,5,5,455,Champions
+564,Parth Sekhon,Chennai,Tamil Nadu,High Value,13,28,835889.58,4,5,5,455,Champions
+153,Brijesh Mander,Vijayawada,Andhra Pradesh,High Value,14,26,826639.04,4,5,5,455,Champions
+53,Xavier Biswas,Delhi,Delhi,High Value,21,41,804335.44,4,5,5,455,Champions
+659,Amol Choudhary,Pune,Maharashtra,High Value,1,32,731067.11,5,5,5,555,Champions
+228,Yatan Sem,Mumbai,Maharashtra,High Value,59,27,730785.01,2,5,5,255,At Risk High-Value
+404,Ishwar Kale,Mumbai,Maharashtra,High Value,11,33,708289.91,5,5,5,555,Champions
+444,Eiravati Rai,Bengaluru,Karnataka,High Value,13,26,668317.08,4,5,5,455,Champions
+627,Zaid Morar,Delhi,Delhi,High Value,17,24,667445.59,4,5,5,455,Champions
+459,Dakshesh Wali,Mumbai,Maharashtra,High Value,12,30,650188.33,5,5,5,555,Champions
+903,Pushti Ramachandran,Bengaluru,Karnataka,High Value,0,34,648233.98,5,5,5,555,Champions
+651,Yash Mistry,Hyderabad,Telangana,High Value,0,35,630306.17,5,5,5,555,Champions
+202,Raksha Ganesh,Vijayawada,Andhra Pradesh,High Value,15,45,607741.86,4,5,5,455,Champions
+393,Darika Seth,Bengaluru,Karnataka,High Value,23,23,600844.85,4,5,5,455,Champions
+108,Henry Oza,Mumbai,Maharashtra,High Value,1,31,598576.24,5,5,5,555,Champions
+134,Pranav Lanka,Mumbai,Maharashtra,High Value,41,36,594706.82,3,5,5,355,Loyal Customers
+842,Dalaja Deo,Vijayawada,Andhra Pradesh,High Value,14,27,594499.32,4,5,5,455,Champions
+140,Guneet Patla,Ahmedabad,Gujarat,High Value,60,29,588268.93,2,5,5,255,At Risk High-Value
+46,Chatresh Misra,Hyderabad,Telangana,High Value,46,26,588084.13,3,5,5,355,Loyal Customers
+784,Nathaniel Jani,Ahmedabad,Gujarat,High Value,12,28,583819.34,5,5,5,555,Champions
+555,Ryan Sarraf,Delhi,Delhi,High Value,4,26,582691.71,5,5,5,555,Champions
+706,Waida Naik,Chennai,Tamil Nadu,High Value,24,28,577325.53,4,5,5,455,Champions
+429,Qasim Muni,Vijayawada,Andhra Pradesh,High Value,12,37,573568.89,5,5,5,555,Champions
+150,Ekanta Shroff,Bengaluru,Karnataka,High Value,13,20,570520.93,4,5,5,455,Champions
+711,Radha Keer,Hyderabad,Telangana,High Value,37,25,569811.12,3,5,5,355,Loyal Customers
+540,Anya Ram,Pune,Maharashtra,High Value,10,30,569000.74,5,5,5,555,Champions
+845,Agastya Chakraborty,Kolkata,West Bengal,High Value,15,19,563639.96,4,5,5,455,Champions
+949,Jatin Ramaswamy,Pune,Maharashtra,High Value,8,32,552995.53,5,5,5,555,Champions
+487,Jonathan Doctor,Chennai,Tamil Nadu,High Value,8,30,549557.85,5,5,5,555,Champions
+644,Yamini Baria,Mumbai,Maharashtra,High Value,3,26,545348.23,5,5,5,555,Champions
+766,Netra Dhawan,Vijayawada,Andhra Pradesh,High Value,26,11,537756.79,4,4,5,445,Champions
+511,Atharv Srivastava,Bengaluru,Karnataka,High Value,6,23,536215.95,5,5,5,555,Champions
+437,Meghana Sur,Kolkata,West Bengal,High Value,32,29,534097.5,3,5,5,355,Loyal Customers
+21,Rajata Gaba,Delhi,Delhi,High Value,26,31,528490.04,4,5,5,455,Champions
+565,Patrick Saran,Visakhapatnam,Andhra Pradesh,High Value,37,27,520029.09,3,5,5,355,Loyal Customers
+626,Zaid Varma,Kolkata,West Bengal,High Value,17,23,517234.62,4,5,5,455,Champions
+914,Daniel Khare,Hyderabad,Telangana,High Value,6,23,515040.86,5,5,5,555,Champions
+882,Tanveer Cherian,Delhi,Delhi,High Value,2,30,511383.0,5,5,5,555,Champions
+439,Rudra Bhakta,Chennai,Tamil Nadu,High Value,16,27,509870.48,4,5,5,455,Champions
+760,Harita Sane,Delhi,Delhi,High Value,17,26,509861.6,4,5,5,455,Champions
+503,Tripti Patla,Delhi,Delhi,High Value,14,32,507355.38,4,5,5,455,Champions
+432,Chaitaly Magar,Chennai,Tamil Nadu,High Value,30,20,507298.83,3,5,5,355,Loyal Customers
+254,Umang Savant,Delhi,Delhi,High Value,36,19,507249.8,3,5,5,355,Loyal Customers
+946,Ekansh Sabharwal,Kolkata,West Bengal,High Value,0,26,506074.05,5,5,5,555,Champions
+405,Upkaar Kari,Ahmedabad,Gujarat,High Value,49,25,504668.13,3,5,5,355,Loyal Customers
+64,Amol Narayanan,Hyderabad,Telangana,High Value,4,25,502494.6,5,5,5,555,Champions
+818,Noah Chandran,Bengaluru,Karnataka,High Value,0,31,490699.42,5,5,5,555,Champions
+921,Maanas Dey,Bengaluru,Karnataka,High Value,21,33,490606.31,4,5,5,455,Champions
+958,Jagvi Talwar,Mumbai,Maharashtra,High Value,46,31,488368.58,3,5,5,355,Loyal Customers
+871,Bakhshi Rege,Mumbai,Maharashtra,High Value,9,23,476856.18,5,5,5,555,Champions
+557,Yuvraj Pillai,Chennai,Tamil Nadu,High Value,20,30,475729.01,4,5,5,455,Champions
+628,Advay Chana,Delhi,Delhi,High Value,16,22,472978.92,4,5,5,455,Champions
+838,Ranveer Dube,Pune,Maharashtra,High Value,3,28,470067.11,5,5,5,555,Champions
+346,Ekapad Chatterjee,Hyderabad,Telangana,High Value,44,32,468614.85,3,5,5,355,Loyal Customers
+850,Ranveer Gara,Hyderabad,Telangana,High Value,59,11,457055.44,2,4,5,245,At Risk High-Value
+733,Ikbal Bora,Mumbai,Maharashtra,High Value,27,26,455211.0,4,5,5,455,Champions
+241,Hemal Mittal,Kolkata,West Bengal,High Value,42,21,453809.26,3,5,5,355,Loyal Customers
+434,Timothy Sachdeva,Ahmedabad,Gujarat,High Value,12,22,451971.87,5,5,5,555,Champions
+578,Rishi Dalal,Mumbai,Maharashtra,High Value,42,27,442927.07,3,5,5,355,Loyal Customers
+89,Farhan Bhandari,Delhi,Delhi,High Value,48,24,431652.92,3,5,5,355,Loyal Customers
+821,Baljiwan Mand,Vijayawada,Andhra Pradesh,High Value,2,29,425611.95,5,5,5,555,Champions
+360,Quincy Chokshi,Ahmedabad,Gujarat,High Value,3,27,425455.37,5,5,5,555,Champions
+1,Dayita Bakshi,Hyderabad,Telangana,High Value,26,12,421662.27,4,5,5,455,Champions
+923,Avi Parmer,Kolkata,West Bengal,High Value,51,12,417389.8,3,5,5,355,Loyal Customers
+999,Adweta Bir,Delhi,Delhi,High Value,1,26,417352.87,5,5,5,555,Champions
+269,David Sidhu,Kolkata,West Bengal,High Value,265,14,416342.07,1,5,5,155,At Risk High-Value
+989,Lucky Bala,Bengaluru,Karnataka,High Value,0,30,408252.93,5,5,5,555,Champions
+482,Fariq Patla,Bengaluru,Karnataka,High Value,4,16,406125.28,5,5,5,555,Champions
+981,Zilmil Anand,Mumbai,Maharashtra,High Value,3,13,401879.86,5,5,5,555,Champions
+568,Fariq Balasubramanian,Hyderabad,Telangana,High Value,57,20,401720.52,2,5,5,255,At Risk High-Value
+142,Naksh Dash,Pune,Maharashtra,High Value,18,30,392031.2,4,5,5,455,Champions
+222,Widisha Kala,Hyderabad,Telangana,High Value,7,23,391540.59,5,5,5,555,Champions
+543,Damini Natarajan,Bengaluru,Karnataka,High Value,26,29,386401.8,4,5,5,455,Champions
+242,Edhitha Mahal,Pune,Maharashtra,High Value,36,26,385339.47,3,5,5,355,Loyal Customers
+747,Prisha Dubey,Hyderabad,Telangana,High Value,3,24,384318.96,5,5,5,555,Champions
+755,Zayan Mann,Visakhapatnam,Andhra Pradesh,High Value,11,26,383484.04,5,5,5,555,Champions
+830,Vincent Borra,Chennai,Tamil Nadu,High Value,1,18,381353.92,5,5,5,555,Champions
+253,Isaiah Virk,Bengaluru,Karnataka,High Value,26,21,380863.76,4,5,5,455,Champions
+548,Nandini Jaggi,Ahmedabad,Gujarat,High Value,14,14,379316.9,4,5,5,455,Champions
+977,Rehaan Chakraborty,Hyderabad,Telangana,High Value,3,25,377888.07,5,5,5,555,Champions
+413,Ayushman Narayan,Kolkata,West Bengal,High Value,2,35,376890.36,5,5,5,555,Champions
+978,Charan Munshi,Hyderabad,Telangana,High Value,25,10,376372.75,4,4,5,445,Champions
+728,Udant Bhakta,Bengaluru,Karnataka,High Value,0,26,373827.7,5,5,5,555,Champions
+79,Abhimanyu Chander,Hyderabad,Telangana,High Value,52,25,372364.99,3,5,5,355,Loyal Customers
+300,Girish Trivedi,Ahmedabad,Gujarat,High Value,91,20,368706.04,2,5,5,255,At Risk High-Value
+509,Zarna Sahota,Mumbai,Maharashtra,High Value,36,26,367530.24,3,5,5,355,Loyal Customers
+502,Fitan Sarma,Bengaluru,Karnataka,High Value,22,27,366784.55,4,5,5,455,Champions
+722,Zarna Pathak,Chennai,Tamil Nadu,High Value,31,10,364187.05,3,4,5,345,Loyal Customers
+754,Ikbal Bhalla,Bengaluru,Karnataka,High Value,13,16,361579.45,4,5,5,455,Champions
+518,Rudra Thakkar,Delhi,Delhi,High Value,1,30,358994.77,5,5,5,555,Champions
+11,Pahal Chaudry,Bengaluru,Karnataka,High Value,31,23,355551.16,3,5,5,355,Loyal Customers
+906,Idika Pau,Mumbai,Maharashtra,High Value,245,11,355280.25,1,4,5,145,At Risk High-Value
+592,Mohammed Rao,Mumbai,Maharashtra,High Value,6,19,354686.7,5,5,5,555,Champions
+191,Sachi Narang,Chennai,Tamil Nadu,High Value,12,26,354287.63,4,5,5,455,Champions
+657,Wakeeta Garde,Delhi,Delhi,High Value,17,27,352948.35,4,5,5,455,Champions
+792,Xalak Sharma,Hyderabad,Telangana,High Value,3,23,351977.67,5,5,5,555,Champions
+497,Brinda Merchant,Delhi,Delhi,High Value,8,9,347308.33,5,4,5,545,Champions
+839,Nitara Patel,Kolkata,West Bengal,High Value,21,10,347029.09,4,4,5,445,Champions
+979,Netra Devan,Kolkata,West Bengal,High Value,4,30,341680.39,5,5,5,555,Champions
+465,Yatin Shetty,Pune,Maharashtra,High Value,38,15,341600.8,3,5,5,355,Loyal Customers
+467,Nakul Dora,Ahmedabad,Gujarat,High Value,270,12,341452.61,1,5,5,155,At Risk High-Value
+183,Imaran Sura,Chennai,Tamil Nadu,High Value,12,29,338264.64,4,5,5,455,Champions
+881,Anthony Ratta,Chennai,Tamil Nadu,High Value,2,28,336917.68,5,5,5,555,Champions
+82,Bhanumati Gala,Hyderabad,Telangana,High Value,259,13,335587.68,1,5,5,155,At Risk High-Value
+372,Qasim Kalla,Bengaluru,Karnataka,High Value,50,22,335254.45,3,5,5,355,Loyal Customers
+129,Arjun Hans,Chennai,Tamil Nadu,High Value,33,12,334550.34,3,5,5,355,Loyal Customers
+938,Caleb Sarna,Bengaluru,Karnataka,High Value,32,13,334111.27,3,5,5,355,Loyal Customers
+538,Yashica Tripathi,Hyderabad,Telangana,High Value,56,9,333755.59,3,4,5,345,Loyal Customers
+581,Divya Deshmukh,Mumbai,Maharashtra,High Value,13,28,331990.59,4,5,5,455,Champions
+927,Sarthak Sawhney,Chennai,Tamil Nadu,High Value,4,20,331928.42,5,5,5,555,Champions
+995,Abeer Patel,Vijayawada,Andhra Pradesh,High Value,7,23,330950.81,5,5,5,555,Champions
+937,Umang Lall,Kolkata,West Bengal,High Value,18,11,330051.46,4,4,5,445,Champions
+299,Vasatika Dhillon,Bengaluru,Karnataka,High Value,4,16,325808.53,5,5,5,555,Champions
+980,Ekalinga Dhar,Chennai,Tamil Nadu,High Value,0,15,325480.77,5,5,5,555,Champions
+218,Chameli Mallick,Pune,Maharashtra,High Value,257,11,325155.61,1,4,5,145,At Risk High-Value
+661,Ubika Doshi,Mumbai,Maharashtra,High Value,42,9,324346.87,3,4,5,345,Loyal Customers
+851,Krish Mitra,Mumbai,Maharashtra,High Value,2,12,323728.38,5,4,5,545,Champions
+347,Anmol More,Pune,Maharashtra,High Value,57,19,322595.78,2,5,5,255,At Risk High-Value
+869,Gautam Bala,Bengaluru,Karnataka,High Value,4,21,319446.6,5,5,5,555,Champions
+448,Veda Brahmbhatt,Pune,Maharashtra,High Value,53,9,319146.19,3,4,5,345,Loyal Customers
+204,Chatura Bal,Pune,Maharashtra,High Value,12,14,318103.52,4,5,5,455,Champions
+104,Nidhi Wadhwa,Visakhapatnam,Andhra Pradesh,High Value,52,14,316379.88,3,5,5,355,Loyal Customers
+948,Jeet Dhingra,Kolkata,West Bengal,High Value,57,11,312412.78,3,4,5,345,Loyal Customers
+892,Harshil Verma,Bengaluru,Karnataka,High Value,249,10,311913.42,1,4,5,145,At Risk High-Value
+862,Ekansh Mital,Hyderabad,Telangana,High Value,9,14,310420.8,5,5,5,555,Champions
+593,Samesh Rout,Bengaluru,Karnataka,High Value,50,13,309690.31,3,5,5,355,Loyal Customers
+388,Ojasvi Babu,Pune,Maharashtra,High Value,21,20,309012.41,4,5,5,455,Champions
+246,Thomas Oak,Mumbai,Maharashtra,High Value,34,27,307722.97,3,5,5,355,Loyal Customers
+620,Viraj Das,Mumbai,Maharashtra,High Value,26,13,307244.8,4,5,5,455,Champions
+622,Chanakya Bedi,Mumbai,Maharashtra,High Value,17,7,304858.29,4,3,5,435,Loyal Customers
+640,Logan Dani,Mumbai,Maharashtra,High Value,252,15,304527.38,1,5,5,155,At Risk High-Value
+171,Jagdish Maharaj,Delhi,Delhi,High Value,33,21,303640.36,3,5,5,355,Loyal Customers
+244,Yatan Chauhan,Hyderabad,Telangana,High Value,259,12,302519.05,1,4,5,145,At Risk High-Value
+761,Yachana Batta,Chennai,Tamil Nadu,High Value,17,19,300766.33,4,5,5,455,Champions
+201,Janani Shroff,Bengaluru,Karnataka,High Value,72,10,300333.7,2,4,5,245,At Risk High-Value
+363,Bhavika Shetty,Hyderabad,Telangana,High Value,145,13,300181.06,2,5,5,255,At Risk High-Value
+472,Varsha Barad,Ahmedabad,Gujarat,High Value,17,11,298777.2,4,4,5,445,Champions
+961,Arjun Batra,Delhi,Delhi,High Value,5,21,295787.82,5,5,5,555,Champions
+43,Nandini Saran,Bengaluru,Karnataka,High Value,407,11,295352.44,1,4,5,145,At Risk High-Value
+889,Neelima Sagar,Ahmedabad,Gujarat,High Value,8,7,294716.81,5,3,5,535,Loyal Customers
+823,Adweta Johal,Mumbai,Maharashtra,High Value,26,22,294180.02,4,5,5,455,Champions
+506,Nilima Singh,Chennai,Tamil Nadu,High Value,277,17,292675.75,1,5,5,155,At Risk High-Value
+634,Ekani Lalla,Hyderabad,Telangana,High Value,38,24,289470.12,3,5,5,355,Loyal Customers
+837,Benjamin Loyal,Hyderabad,Telangana,High Value,38,14,289009.16,3,5,5,355,Loyal Customers
+746,Jyoti Kota,Hyderabad,Telangana,High Value,18,7,288450.26,4,3,5,435,Loyal Customers
+907,Guneet Shankar,Delhi,Delhi,High Value,18,8,288009.65,4,3,5,435,Loyal Customers
+834,Riya Sankaran,Pune,Maharashtra,High Value,23,18,286774.27,4,5,5,455,Champions
+951,Sarthak Prashad,Pune,Maharashtra,High Value,8,20,286530.38,5,5,5,555,Champions
+971,Aadi Kala,Delhi,Delhi,High Value,245,18,285377.55,1,5,5,155,At Risk High-Value
+17,Gopal Boase,Ahmedabad,Gujarat,High Value,45,13,284477.11,3,5,5,355,Loyal Customers
+325,Netra Balakrishnan,Ahmedabad,Gujarat,High Value,49,13,284167.54,3,5,5,355,Loyal Customers
+910,Rohan Comar,Vijayawada,Andhra Pradesh,High Value,18,9,282993.25,4,4,5,445,Champions
+900,Tanmayi Gour,Bengaluru,Karnataka,High Value,1,24,282726.57,5,5,5,555,Champions
+902,Hardik Sengupta,Mumbai,Maharashtra,High Value,3,8,282575.89,5,3,5,535,Loyal Customers
+625,Naksh Gupta,Bengaluru,Karnataka,High Value,15,9,282417.9,4,4,5,445,Champions
+30,Nisha Kala,Vijayawada,Andhra Pradesh,High Value,42,10,280929.21,3,4,5,345,Loyal Customers
+8,Udarsh Mall,Chennai,Tamil Nadu,High Value,3,9,280857.57,5,4,5,545,Champions
+986,Rehaan Panchal,Hyderabad,Telangana,High Value,0,10,279496.87,5,4,5,545,Champions
+154,Oliver Chander,Pune,Maharashtra,High Value,323,15,277643.41,1,5,5,155,At Risk High-Value
+478,Bhavani Seshadri,Chennai,Tamil Nadu,High Value,6,14,276134.96,5,5,5,555,Champions
+165,Ekalinga Shetty,Mumbai,Maharashtra,High Value,5,11,275323.5,5,4,5,545,Champions
+630,Hritik Pandit,Kolkata,West Bengal,High Value,56,13,274601.59,3,5,5,355,Loyal Customers
+692,Andrew Ranganathan,Hyderabad,Telangana,High Value,27,23,273408.08,4,5,5,455,Champions
+584,Prisha Bhattacharyya,Bengaluru,Karnataka,High Value,39,15,272075.48,3,5,5,355,Loyal Customers
+387,Praneel Khanna,Chennai,Tamil Nadu,High Value,52,11,271475.3,3,4,5,345,Loyal Customers
+685,Chandresh Devan,Vijayawada,Andhra Pradesh,High Value,249,11,271388.65,1,4,5,145,At Risk High-Value
+101,Ekaja Palla,Hyderabad,Telangana,High Value,1,20,270291.61,5,5,5,555,Champions
+703,Samaksh Sane,Delhi,Delhi,High Value,12,20,270102.02,5,5,5,555,Champions
+717,Waida Dua,Delhi,Delhi,High Value,31,13,269856.24,3,5,5,355,Loyal Customers
+905,Azad Chaudry,Mumbai,Maharashtra,High Value,6,7,269779.4,5,3,5,535,Loyal Customers
+974,Aayush Anand,Mumbai,Maharashtra,High Value,12,14,269744.24,5,5,5,555,Champions
+753,Sai Sarna,Pune,Maharashtra,High Value,2,17,269122.39,5,5,5,555,Champions
+731,Vedhika Morar,Mumbai,Maharashtra,High Value,1,18,268976.41,5,5,5,555,Champions
+174,Banjeet Devi,Bengaluru,Karnataka,High Value,31,9,268899.07,3,4,5,345,Loyal Customers
+545,Omkaar Gill,Chennai,Tamil Nadu,High Value,14,13,268756.22,4,5,5,455,Champions
+189,Tanish Deshmukh,Vijayawada,Andhra Pradesh,High Value,176,10,267732.17,2,4,5,245,At Risk High-Value
+50,Aditya Choudhury,Kolkata,West Bengal,High Value,61,15,267096.84,2,5,5,255,At Risk High-Value
+576,Liam Krish,Delhi,Delhi,High Value,39,10,266888.7,3,4,5,345,Loyal Customers
+389,Libni Ben,Ahmedabad,Gujarat,High Value,293,12,264450.72,1,4,5,145,At Risk High-Value
+435,Hritik Vala,Kolkata,West Bengal,High Value,33,8,263462.81,3,3,5,335,Loyal Customers
+451,Tanmayi Bail,Mumbai,Maharashtra,High Value,34,8,261787.91,3,3,5,335,Loyal Customers
+616,Onkar Dhawan,Kolkata,West Bengal,High Value,265,6,261492.88,1,2,5,125,Hibernating / Lost
+846,Girik Nair,Bengaluru,Karnataka,High Value,17,8,259954.45,4,3,5,435,Loyal Customers
+787,Kalpit Sahni,Hyderabad,Telangana,High Value,5,12,257616.35,5,4,5,545,Champions
+534,Patrick Khosla,Chennai,Tamil Nadu,High Value,5,19,257529.07,5,5,5,555,Champions
+515,Falak Sarkar,Ahmedabad,Gujarat,High Value,313,9,257349.3,1,4,4,144,At Risk High-Value
+874,Faraj Sampath,Delhi,Delhi,High Value,3,13,255179.26,5,5,4,554,Champions
+118,Anvi Morar,Delhi,Delhi,High Value,367,6,254069.06,1,2,4,124,Hibernating / Lost
+668,Raagini Lalla,Hyderabad,Telangana,High Value,28,18,253918.29,4,5,4,454,Champions
+726,Yoshita Sathe,Kolkata,West Bengal,High Value,7,9,252897.8,5,4,4,544,Champions
+498,Yashica Zacharia,Pune,Maharashtra,High Value,25,23,252304.14,4,5,4,454,Champions
+370,Chandran Suri,Delhi,Delhi,High Value,20,12,252227.52,4,4,4,444,Champions
+184,Laban Sarin,Chennai,Tamil Nadu,High Value,138,11,252065.27,2,4,4,244,At Risk High-Value
+340,Rayaan Parmer,Kolkata,West Bengal,High Value,150,9,251045.35,2,4,4,244,At Risk High-Value
+72,Chavvi Bhat,Visakhapatnam,Andhra Pradesh,High Value,246,9,250990.88,1,4,4,144,At Risk High-Value
+794,Wishi Gour,Hyderabad,Telangana,High Value,24,14,249381.58,4,5,4,454,Champions
+656,Jhalak Behl,Delhi,Delhi,High Value,38,27,246791.78,3,5,4,354,Loyal Customers
+489,Nilima Ramanathan,Delhi,Delhi,High Value,257,12,245939.58,1,4,4,144,At Risk High-Value
+912,Harini Mishra,Delhi,Delhi,High Value,2,19,245847.04,5,5,4,554,Champions
+741,Priya Dani,Bengaluru,Karnataka,High Value,59,8,245110.79,2,3,4,234,At Risk High-Value
+276,Wahab Venkataraman,Mumbai,Maharashtra,High Value,89,7,244930.58,2,3,4,234,At Risk High-Value
+23,Kiaan Bora,Bengaluru,Karnataka,High Value,39,14,243837.58,3,5,4,354,Loyal Customers
+579,Kalpit Sehgal,Mumbai,Maharashtra,High Value,31,9,242465.95,3,4,4,344,Loyal Customers
+756,Nathaniel Nagi,Visakhapatnam,Andhra Pradesh,High Value,11,12,242348.99,5,4,4,544,Champions
+119,Anmol Parmar,Hyderabad,Telangana,High Value,29,17,241401.38,4,5,4,454,Champions
+638,Mitali Borah,Hyderabad,Telangana,High Value,5,27,241214.89,5,5,4,554,Champions
+298,Warhi Sodhi,Mumbai,Maharashtra,High Value,10,22,241024.03,5,5,4,554,Champions
+178,Viraj Sagar,Chennai,Tamil Nadu,High Value,249,13,240932.91,1,5,4,154,At Risk High-Value
+936,Jatin Mishra,Vijayawada,Andhra Pradesh,High Value,31,10,240615.55,3,4,4,344,Loyal Customers
+569,Theodore Banerjee,Delhi,Delhi,High Value,9,9,240382.05,5,4,4,544,Champions
+144,Samarth Narain,Visakhapatnam,Andhra Pradesh,High Value,352,10,240314.79,1,4,4,144,At Risk High-Value
+438,Nikita Bath,Delhi,Delhi,High Value,30,8,239566.2,3,3,4,334,Loyal Customers
+131,Liam Panchal,Bengaluru,Karnataka,High Value,177,9,239162.53,2,4,4,244,At Risk High-Value
+940,Parth Sangha,Visakhapatnam,Andhra Pradesh,High Value,26,24,238175.66,4,5,4,454,Champions
+289,Vaishnavi Behl,Chennai,Tamil Nadu,High Value,399,10,238139.62,1,4,4,144,At Risk High-Value
+759,Mahika Bhat,Bengaluru,Karnataka,High Value,17,13,237408.28,4,5,4,454,Champions
+939,Kashish Kadakia,Bengaluru,Karnataka,High Value,51,5,235271.29,3,2,4,324,Needs Attention
+35,Ryan Pathak,Delhi,Delhi,High Value,259,10,232956.31,1,4,4,144,At Risk High-Value
+827,Oni Rajagopalan,Mumbai,Maharashtra,High Value,2,8,231674.25,5,3,4,534,Loyal Customers
+308,Sanaya Kaur,Visakhapatnam,Andhra Pradesh,High Value,32,9,230520.41,3,4,4,344,Loyal Customers
+452,Harinakshi Sharma,Bengaluru,Karnataka,High Value,6,25,229982.55,5,5,4,554,Champions
+226,Tanvi Suresh,Chennai,Tamil Nadu,High Value,89,14,229808.6,2,5,4,254,At Risk High-Value
+636,Suhani Behl,Bengaluru,Karnataka,High Value,99,9,227923.03,2,4,4,244,At Risk High-Value
+95,Ishani Murthy,Bengaluru,Karnataka,High Value,52,12,227920.17,3,4,4,344,Loyal Customers
+880,Raagini Ganesan,Delhi,Delhi,High Value,26,16,227034.96,4,5,4,454,Champions
+675,Orinder Dhingra,Delhi,Delhi,High Value,254,10,227028.89,1,4,4,144,At Risk High-Value
+690,Kala Warrior,Mumbai,Maharashtra,High Value,130,13,226005.82,2,5,4,254,At Risk High-Value
+449,Tanish Ravel,Ahmedabad,Gujarat,High Value,66,7,225664.52,2,3,4,234,At Risk High-Value
+454,Keya Sarin,Hyderabad,Telangana,High Value,53,11,225087.6,3,4,4,344,Loyal Customers
+748,Girindra Chowdhury,Bengaluru,Karnataka,High Value,41,6,224633.38,3,2,4,324,Needs Attention
+707,Aarush Lal,Kolkata,West Bengal,High Value,59,9,223893.1,2,4,4,244,At Risk High-Value
+348,Anika Patla,Bengaluru,Karnataka,High Value,45,8,223402.3,3,3,4,334,Loyal Customers
+106,Libni D’Alia,Delhi,Delhi,High Value,68,3,222760.14,2,1,4,214,Hibernating / Lost
+764,Mason Puri,Chennai,Tamil Nadu,High Value,61,8,222183.87,2,3,4,234,At Risk High-Value
+179,Harshil Salvi,Mumbai,Maharashtra,High Value,0,6,221887.17,5,2,4,524,Recent Promising
+629,Zayyan Shankar,Delhi,Delhi,High Value,46,10,221539.33,3,4,4,344,Loyal Customers
+401,Laksh Nair,Bengaluru,Karnataka,High Value,121,8,219584.76,2,3,4,234,At Risk High-Value
+805,Adweta Thakkar,Delhi,Delhi,High Value,1,13,217992.19,5,5,4,554,Champions
+249,Xalak Borah,Delhi,Delhi,High Value,3,16,217236.24,5,5,4,554,Champions
+379,Ojas Kohli,Delhi,Delhi,High Value,41,12,217156.13,3,4,4,344,Loyal Customers
+682,Zilmil Kara,Hyderabad,Telangana,High Value,95,8,217154.33,2,3,4,234,At Risk High-Value
+631,Aryan Manda,Bengaluru,Karnataka,High Value,295,14,216898.05,1,5,4,154,At Risk High-Value
+406,Omkaar Setty,Bengaluru,Karnataka,High Value,185,9,216669.37,2,4,4,244,At Risk High-Value
+797,Samuel Devan,Pune,Maharashtra,High Value,23,9,214700.73,4,4,4,444,Champions
+637,Gunbir Patil,Chennai,Tamil Nadu,High Value,121,9,214528.7,2,4,4,244,At Risk High-Value
+483,Megha Ram,Chennai,Tamil Nadu,High Value,57,12,213519.58,2,4,4,244,At Risk High-Value
+639,Yashawini Seshadri,Bengaluru,Karnataka,High Value,44,5,213061.47,3,2,4,324,Needs Attention
+324,Chandresh Sawhney,Delhi,Delhi,High Value,78,8,212998.14,2,3,4,234,At Risk High-Value
+771,Charita Wason,Mumbai,Maharashtra,High Value,16,7,212731.01,4,3,4,434,Loyal Customers
+501,Nicholas Golla,Mumbai,Maharashtra,High Value,119,11,211000.29,2,4,4,244,At Risk High-Value
+99,Daksha Borah,Visakhapatnam,Andhra Pradesh,High Value,106,10,210664.59,2,4,4,244,At Risk High-Value
+356,Sneha Pau,Mumbai,Maharashtra,High Value,326,7,210367.29,1,3,4,134,At Risk High-Value
+420,Liam Kara,Hyderabad,Telangana,High Value,166,1,210143.84,2,1,4,214,Hibernating / Lost
+115,Baljiwan Dixit,Delhi,Delhi,High Value,172,10,209913.94,2,4,4,244,At Risk High-Value
+419,Parth Pillai,Mumbai,Maharashtra,High Value,13,11,209415.53,4,4,4,444,Champions
+127,Irya Sharma,Mumbai,Maharashtra,High Value,234,8,209332.23,1,3,4,134,At Risk High-Value
+558,Kiaan Butala,Bengaluru,Karnataka,High Value,56,11,208733.3,3,4,4,344,Loyal Customers
+527,Siddharth Choudhry,Visakhapatnam,Andhra Pradesh,High Value,30,11,208482.36,4,4,4,444,Champions
+811,Samaksh Sharaf,Mumbai,Maharashtra,High Value,1,25,208386.48,5,5,4,554,Champions
+879,Brijesh Chopra,Mumbai,Maharashtra,High Value,49,12,207690.69,3,4,4,344,Loyal Customers
+10,Liam Dugal,Kolkata,West Bengal,High Value,40,6,206884.11,3,2,4,324,Needs Attention
+541,Lajita Babu,Visakhapatnam,Andhra Pradesh,High Value,132,8,205374.64,2,3,4,234,At Risk High-Value
+697,Ekani Thaman,Hyderabad,Telangana,High Value,12,11,203267.43,5,4,4,544,Champions
+337,Unnati Krishna,Bengaluru,Karnataka,High Value,79,21,203096.79,2,5,4,254,At Risk High-Value
+595,Balhaar Sengupta,Chennai,Tamil Nadu,High Value,42,11,202634.92,3,4,4,344,Loyal Customers
+24,Harinakshi Walla,Chennai,Tamil Nadu,High Value,41,14,201400.56,3,5,4,354,Loyal Customers
+25,Gautami Shere,Bengaluru,Karnataka,High Value,14,10,200808.87,4,4,4,444,Champions
+662,Ishani Roy,Hyderabad,Telangana,High Value,47,11,200216.39,3,4,4,344,Loyal Customers
+840,Chandani Ahluwalia,Bengaluru,Karnataka,High Value,14,12,199896.2,4,4,4,444,Champions
+683,Jackson Ben,Pune,Maharashtra,High Value,20,10,198823.9,4,4,4,444,Champions
+421,Agastya Loke,Hyderabad,Telangana,High Value,130,11,198541.21,2,4,4,244,At Risk High-Value
+1000,Lekha Kale,Mumbai,Maharashtra,High Value,100,5,197565.38,2,2,4,224,Hibernating / Lost
+113,Karan Edwin,Hyderabad,Telangana,High Value,59,8,197486.59,2,3,4,234,At Risk High-Value
+853,Geetika Saran,Mumbai,Maharashtra,High Value,7,8,197341.82,5,3,4,534,Loyal Customers
+102,Jason Pingle,Hyderabad,Telangana,High Value,146,14,196509.92,2,5,4,254,At Risk High-Value
+194,Jonathan Bumb,Visakhapatnam,Andhra Pradesh,High Value,22,10,196338.99,4,4,4,444,Champions
+214,Hema Vig,Hyderabad,Telangana,High Value,24,8,195621.45,4,3,4,434,Loyal Customers
+606,Ganga Garg,Pune,Maharashtra,High Value,9,11,193787.29,5,4,4,544,Champions
+176,Hredhaan Bhatt,Mumbai,Maharashtra,High Value,59,10,193438.84,2,4,4,244,At Risk High-Value
+562,Manbir Mohan,Pune,Maharashtra,High Value,152,6,192700.85,2,2,4,224,Hibernating / Lost
+51,Nikita Khatri,Bengaluru,Karnataka,High Value,52,9,192652.97,3,4,4,344,Loyal Customers
+873,Max Khurana,Bengaluru,Karnataka,High Value,2,11,192395.52,5,4,4,544,Champions
+311,Faqid Tandon,Mumbai,Maharashtra,High Value,5,14,192380.7,5,5,4,554,Champions
+878,Anita Parsa,Bengaluru,Karnataka,High Value,6,9,189385.76,5,4,4,544,Champions
+290,Kiaan Deep,Hyderabad,Telangana,High Value,49,8,189307.34,3,3,4,334,Loyal Customers
+400,Ethan Bhatti,Bengaluru,Karnataka,High Value,74,17,189092.86,2,5,4,254,At Risk High-Value
+570,Bhavna Keer,Bengaluru,Karnataka,High Value,300,9,188092.5,1,4,4,144,At Risk High-Value
+477,Vyanjana Thaker,Chennai,Tamil Nadu,High Value,1,11,187945.4,5,4,4,544,Champions
+695,Chatresh Nayak,Chennai,Tamil Nadu,High Value,5,9,187941.66,5,4,4,544,Champions
+327,Rachita Prasad,Delhi,Delhi,High Value,31,13,187353.22,3,5,4,354,Loyal Customers
+563,Tanay Ganesan,Bengaluru,Karnataka,High Value,311,11,187036.38,1,4,4,144,At Risk High-Value
+702,Gopal Gill,Visakhapatnam,Andhra Pradesh,High Value,326,10,186071.52,1,4,4,144,At Risk High-Value
+588,Ekaraj Khalsa,Bengaluru,Karnataka,High Value,135,7,185295.45,2,3,4,234,At Risk High-Value
+819,Ansh Karpe,Mumbai,Maharashtra,High Value,12,10,185186.75,5,4,4,544,Champions
+513,Lucky Chacko,Ahmedabad,Gujarat,High Value,23,13,184538.78,4,5,4,454,Champions
+935,Ikbal Sandal,Bengaluru,Karnataka,High Value,260,12,184216.57,1,4,4,144,At Risk High-Value
+738,Shivansh Prasad,Vijayawada,Andhra Pradesh,High Value,2,10,183722.95,5,4,4,544,Champions
+836,Neelima Koshy,Hyderabad,Telangana,High Value,29,10,183349.55,4,4,4,444,Champions
+285,Ojasvi D’Alia,Delhi,Delhi,High Value,315,14,182962.35,1,5,4,154,At Risk High-Value
+772,Ati Loyal,Bengaluru,Karnataka,High Value,37,6,182956.8,3,2,4,324,Needs Attention
+499,Anjali Nayar,Bengaluru,Karnataka,High Value,16,12,182679.85,4,4,4,444,Champions
+33,Ekiya Koshy,Bengaluru,Karnataka,High Value,92,9,182606.28,2,4,4,244,At Risk High-Value
+883,Chavvi Kuruvilla,Bengaluru,Karnataka,High Value,10,8,182328.21,5,3,4,534,Loyal Customers
+48,Ridhi Edwin,Vijayawada,Andhra Pradesh,High Value,9,11,182208.73,5,4,4,544,Champions
+155,Mohammed Kar,Mumbai,Maharashtra,High Value,37,11,181709.27,3,4,4,344,Loyal Customers
+664,Yochana Johal,Chennai,Tamil Nadu,High Value,162,9,181195.6,2,4,4,244,At Risk High-Value
+77,Jeet Borra,Delhi,Delhi,High Value,292,7,180812.97,1,3,4,134,At Risk High-Value
+916,Ekta Vaidya,Chennai,Tamil Nadu,High Value,8,11,180794.47,5,4,4,544,Champions
+810,Rushil Brar,Visakhapatnam,Andhra Pradesh,High Value,28,12,179956.95,4,4,4,444,Champions
+313,Noah Chaudhry,Bengaluru,Karnataka,High Value,46,9,179807.13,3,4,4,344,Loyal Customers
+723,Daksh Bhatia,Mumbai,Maharashtra,High Value,10,9,179665.69,5,4,4,544,Champions
+956,Praneel Bhatnagar,Kolkata,West Bengal,High Value,1,7,179161.08,5,3,4,534,Loyal Customers
+833,Ishaan Parekh,Pune,Maharashtra,High Value,11,7,179025.86,5,3,4,534,Loyal Customers
+486,Charvi Raju,Bengaluru,Karnataka,High Value,34,13,178951.27,3,5,4,354,Loyal Customers
+870,Henry Sarma,Vijayawada,Andhra Pradesh,High Value,31,10,178570.73,3,4,4,344,Loyal Customers
+729,Ekaja Varghese,Chennai,Tamil Nadu,High Value,65,10,177588.49,2,4,4,244,At Risk High-Value
+605,Zayan Ganguly,Mumbai,Maharashtra,High Value,12,9,177247.76,5,4,4,544,Champions
+367,Jacob Yogi,Bengaluru,Karnataka,High Value,81,13,177015.77,2,5,4,254,At Risk High-Value
+781,Rachita Morar,Delhi,Delhi,High Value,30,9,177010.09,4,4,4,444,Champions
+236,Nakul Dar,Chennai,Tamil Nadu,High Value,35,6,176560.25,3,2,4,324,Needs Attention
+774,Ikbal Srinivas,Vijayawada,Andhra Pradesh,High Value,5,12,176028.75,5,4,4,544,Champions
+73,Pallavi Chopra,Bengaluru,Karnataka,High Value,288,9,175644.55,1,4,4,144,At Risk High-Value
+410,Vritti Bhavsar,Hyderabad,Telangana,High Value,186,10,175372.41,2,4,4,244,At Risk High-Value
+357,Siya Atwal,Chennai,Tamil Nadu,High Value,17,8,175139.95,4,3,4,434,Loyal Customers
+617,Nathaniel Pai,Vijayawada,Andhra Pradesh,High Value,66,7,175014.15,2,3,4,234,At Risk High-Value
+580,Luke Swaminathan,Mumbai,Maharashtra,High Value,16,14,174934.36,4,5,4,454,Champions
+326,Omaja Bhalla,Hyderabad,Telangana,High Value,311,7,173457.92,1,3,4,134,At Risk High-Value
+561,Dalaja Buch,Hyderabad,Telangana,High Value,53,13,173207.59,3,5,4,354,Loyal Customers
+232,Hemangini Sandal,Delhi,Delhi,High Value,50,11,172904.54,3,4,4,344,Loyal Customers
+841,Vamakshi Parsa,Bengaluru,Karnataka,High Value,1,11,172886.8,5,4,4,544,Champions
+975,Darpan Sami,Hyderabad,Telangana,High Value,6,8,172479.15,5,3,4,534,Loyal Customers
+967,Jalsa Krishna,Hyderabad,Telangana,High Value,25,6,172425.72,4,2,4,424,Recent Promising
+86,Neelima Kalla,Kolkata,West Bengal,High Value,247,8,172320.1,1,3,4,134,At Risk High-Value
+342,Rudra Maharaj,Chennai,Tamil Nadu,High Value,71,9,171540.55,2,4,4,244,At Risk High-Value
+160,Mugdha Kohli,Chennai,Tamil Nadu,High Value,1,12,171480.3,5,4,4,544,Champions
+660,Aditya Sastry,Chennai,Tamil Nadu,High Value,26,14,171394.78,4,5,4,454,Champions
+124,Samesh Kothari,Pune,Maharashtra,High Value,4,9,171254.7,5,4,4,544,Champions
+446,Peter Bora,Mumbai,Maharashtra,High Value,16,7,171066.85,4,3,4,434,Loyal Customers
+901,Tarak Randhawa,Chennai,Tamil Nadu,High Value,39,12,170124.39,3,4,4,344,Loyal Customers
+273,Jeremiah Bal,Chennai,Tamil Nadu,High Value,423,9,170027.53,1,4,4,144,At Risk High-Value
+262,Jack Mani,Pune,Maharashtra,High Value,6,10,169845.78,5,4,4,544,Champions
+739,Udarsh Purohit,Chennai,Tamil Nadu,High Value,29,7,169633.75,4,3,4,434,Loyal Customers
+216,Vidhi Sarin,Delhi,Delhi,High Value,66,11,168402.79,2,4,4,244,At Risk High-Value
+329,Samesh Gole,Bengaluru,Karnataka,High Value,28,8,167825.11,4,3,4,434,Loyal Customers
+247,Atharv Krishnan,Mumbai,Maharashtra,High Value,42,11,167616.73,3,4,4,344,Loyal Customers
+97,Netra Shankar,Bengaluru,Karnataka,High Value,143,9,166811.63,2,4,4,244,At Risk High-Value
+829,Avi Chaudhari,Hyderabad,Telangana,High Value,247,7,166728.2,1,3,4,134,At Risk High-Value
+858,Ekanta Modi,Mumbai,Maharashtra,High Value,5,11,166306.65,5,4,4,544,Champions
+426,Amruta Chand,Chennai,Tamil Nadu,High Value,95,7,166000.2,2,3,4,234,At Risk High-Value
+480,Gabriel Baral,Hyderabad,Telangana,High Value,52,7,165807.03,3,3,4,334,Loyal Customers
+571,Rajeshri Pathak,Pune,Maharashtra,High Value,22,10,165742.86,4,4,4,444,Champions
+166,Nathan Savant,Kolkata,West Bengal,High Value,40,13,165716.84,3,5,4,354,Loyal Customers
+693,Girik Mann,Kolkata,West Bengal,High Value,32,4,165590.66,3,1,4,314,Needs Attention
+14,Victor Yadav,Hyderabad,Telangana,High Value,12,8,165447.24,4,3,4,434,Loyal Customers
+175,Jack Rajagopal,Hyderabad,Telangana,High Value,46,5,164496.03,3,2,4,324,Needs Attention
+519,Kamya Raju,Mumbai,Maharashtra,High Value,24,10,164205.58,4,4,4,444,Champions
+994,Yahvi Bobal,Pune,Maharashtra,High Value,26,8,164151.0,4,3,4,434,Loyal Customers
+674,Darsh Raghavan,Delhi,Delhi,High Value,10,8,164146.72,5,3,4,534,Loyal Customers
+69,Champak Chatterjee,Bengaluru,Karnataka,High Value,0,8,163923.8,5,3,4,534,Loyal Customers
+279,Vrinda Pall,Delhi,Delhi,High Value,2,8,163814.99,5,3,4,534,Loyal Customers
+945,Lila Varkey,Hyderabad,Telangana,High Value,24,7,163235.02,4,3,4,434,Loyal Customers
+866,Jairaj Nanda,Chennai,Tamil Nadu,High Value,10,10,162695.41,5,4,4,544,Champions
+542,Bahadurjit Pai,Kolkata,West Bengal,High Value,123,7,162226.04,2,3,4,234,At Risk High-Value
+793,Patrick Gara,Bengaluru,Karnataka,High Value,0,8,161974.82,5,3,4,534,Loyal Customers
+297,Yashoda Mahajan,Delhi,Delhi,High Value,62,6,161899.89,2,2,4,224,Hibernating / Lost
+982,Nitesh Sarraf,Chennai,Tamil Nadu,High Value,3,6,161878.68,5,2,4,524,Recent Promising
+375,Rachita Bhat,Chennai,Tamil Nadu,High Value,38,9,161452.22,3,4,4,344,Loyal Customers
+812,Jairaj Kara,Chennai,Tamil Nadu,High Value,4,20,160967.57,5,5,4,554,Champions
+539,Advaith Ramakrishnan,Hyderabad,Telangana,High Value,2,9,160760.87,5,4,4,544,Champions
+20,Maya Setty,Visakhapatnam,Andhra Pradesh,High Value,33,15,160748.06,3,5,4,354,Loyal Customers
+828,Balveer Tella,Kolkata,West Bengal,High Value,22,8,160491.41,4,3,3,433,Loyal Customers
+128,Niharika Kari,Bengaluru,Karnataka,High Value,84,7,160055.72,2,3,3,233,At Risk High-Value
+87,Bhavani Murthy,Pune,Maharashtra,High Value,329,9,159364.52,1,4,3,143,At Risk High-Value
+159,Gunbir Rajagopalan,Delhi,Delhi,High Value,17,9,159196.75,4,4,3,443,Loyal Customers
+292,Amrita Khatri,Kolkata,West Bengal,High Value,33,7,158337.69,3,3,3,333,Loyal Customers
+294,Samar Chander,Vijayawada,Andhra Pradesh,High Value,272,1,157601.72,1,1,3,113,Hibernating / Lost
+968,Quincy Gandhi,Vijayawada,Andhra Pradesh,High Value,20,11,157590.36,4,4,3,443,Loyal Customers
+917,Ubika Devi,Delhi,Delhi,High Value,13,8,157312.22,4,3,3,433,Loyal Customers
+207,Matthew Dara,Bengaluru,Karnataka,High Value,38,9,157118.61,3,4,3,343,Loyal Customers
+734,Udyati Padmanabhan,Pune,Maharashtra,High Value,6,10,156387.17,5,4,3,543,Loyal Customers
+457,Indrajit Nath,Kolkata,West Bengal,High Value,54,10,156357.87,3,4,3,343,Loyal Customers
+699,Ganga Gaba,Kolkata,West Bengal,High Value,245,8,156357.11,1,3,3,133,At Risk High-Value
+983,Hredhaan Doshi,Vijayawada,Andhra Pradesh,High Value,32,13,155155.84,3,5,3,353,Loyal Customers
+312,Dev Thakkar,Kolkata,West Bengal,High Value,48,10,155088.19,3,4,3,343,Loyal Customers
+643,Hardik Upadhyay,Mumbai,Maharashtra,High Value,253,6,155007.61,1,2,3,123,Hibernating / Lost
+250,Avi Doshi,Ahmedabad,Gujarat,High Value,81,5,154622.87,2,2,3,223,Hibernating / Lost
+199,Faraj Khare,Pune,Maharashtra,High Value,80,5,154443.15,2,2,3,223,Hibernating / Lost
+123,Amaira Gola,Bengaluru,Karnataka,High Value,325,6,154063.16,1,2,3,123,Hibernating / Lost
+167,Zayyan Sandhu,Kolkata,West Bengal,High Value,5,6,153797.53,5,2,3,523,Recent Promising
+590,Raksha Sibal,Chennai,Tamil Nadu,High Value,49,8,153732.33,3,3,3,333,Loyal Customers
+696,Vasana Viswanathan,Hyderabad,Telangana,High Value,441,9,153114.31,1,4,3,143,At Risk High-Value
+333,Lakshmi Sharaf,Hyderabad,Telangana,High Value,181,8,153044.53,2,3,3,233,At Risk High-Value
+694,Aayush Misra,Hyderabad,Telangana,High Value,4,8,151893.52,5,3,3,533,Loyal Customers
+339,Wyatt Chhabra,Bengaluru,Karnataka,High Value,118,8,151564.41,2,3,3,233,At Risk High-Value
+433,Unnati Sunder,Mumbai,Maharashtra,High Value,29,8,151501.24,4,3,3,433,Loyal Customers
+430,Brijesh Ben,Mumbai,Maharashtra,High Value,25,8,150272.47,4,3,3,433,Loyal Customers
+610,Sathvik Balasubramanian,Ahmedabad,Gujarat,High Value,0,7,149341.46,5,3,3,533,Loyal Customers
+182,Robert Saini,Kolkata,West Bengal,High Value,134,10,148847.45,2,4,3,243,At Risk High-Value
+991,Girindra Ramanathan,Kolkata,West Bengal,High Value,3,4,148218.55,5,1,3,513,Recent Promising
+972,Brinda Deo,Ahmedabad,Gujarat,High Value,21,10,148141.85,4,4,3,443,Loyal Customers
+607,Om Barman,Mumbai,Maharashtra,High Value,71,9,147944.74,2,4,3,243,At Risk High-Value
+36,Ekapad Upadhyay,Hyderabad,Telangana,High Value,46,6,147935.99,3,2,3,323,Needs Attention
+922,Nakul Seshadri,Chennai,Tamil Nadu,High Value,263,5,147924.73,1,2,3,123,Hibernating / Lost
+492,Chakradhar Sampath,Hyderabad,Telangana,High Value,226,7,146872.03,1,3,3,133,At Risk High-Value
+888,Advik Subramanian,Pune,Maharashtra,High Value,33,7,146091.13,3,3,3,333,Loyal Customers
+296,Faraj Tara,Mumbai,Maharashtra,High Value,26,10,145975.84,4,4,3,443,Loyal Customers
+525,Aarnav Buch,Kolkata,West Bengal,High Value,47,12,145912.43,3,4,3,343,Loyal Customers
+392,Pratyush Varghese,Bengaluru,Karnataka,High Value,60,9,145177.51,2,4,3,243,At Risk High-Value
+587,Jasmit Dara,Visakhapatnam,Andhra Pradesh,High Value,12,10,145064.38,5,4,3,543,Loyal Customers
+431,Farhan Bawa,Hyderabad,Telangana,High Value,23,8,145034.01,4,3,3,433,Loyal Customers
+507,Raksha Sastry,Hyderabad,Telangana,High Value,250,10,144399.76,1,4,3,143,At Risk High-Value
+208,Anvi Palan,Ahmedabad,Gujarat,High Value,91,8,144396.31,2,3,3,233,At Risk High-Value
+589,Amara Patel,Ahmedabad,Gujarat,High Value,27,8,143700.43,4,3,3,433,Loyal Customers
+508,Lohit Raja,Mumbai,Maharashtra,High Value,113,8,143323.82,2,3,3,233,At Risk High-Value
+83,Aarav Ramakrishnan,Pune,Maharashtra,High Value,37,9,143209.85,3,3,3,333,Loyal Customers
+117,Ethan Sani,Vijayawada,Andhra Pradesh,High Value,17,9,143181.62,4,3,3,433,Loyal Customers
+752,Arjun Konda,Ahmedabad,Gujarat,High Value,6,7,143008.38,5,3,3,533,Loyal Customers
+57,Irya Muni,Mumbai,Maharashtra,High Value,60,9,141540.8,2,3,3,233,At Risk High-Value
+750,Harshil Bhavsar,Hyderabad,Telangana,High Value,2,12,141484.11,5,4,3,543,Loyal Customers
+380,Ishanvi Biswas,Pune,Maharashtra,High Value,13,11,141432.59,4,4,3,443,Loyal Customers
+266,Falguni Lata,Mumbai,Maharashtra,High Value,104,12,140983.6,2,4,3,243,At Risk High-Value
+658,Sachi Divan,Chennai,Tamil Nadu,High Value,52,12,140877.95,3,4,3,343,Loyal Customers
+931,Maanas Ganguly,Mumbai,Maharashtra,High Value,39,9,140344.53,3,3,3,333,Loyal Customers
+770,Chaaya Sengupta,Hyderabad,Telangana,High Value,28,7,140248.69,4,3,3,433,Loyal Customers
+712,Dhriti Shroff,Delhi,Delhi,High Value,266,6,140211.73,1,2,3,123,Hibernating / Lost
+315,Abhimanyu Dhawan,Pune,Maharashtra,High Value,45,6,140105.13,3,2,3,323,Needs Attention
+857,Guneet Shankar,Bengaluru,Karnataka,High Value,11,9,140015.27,5,3,3,533,Loyal Customers
+782,Pranit Varghese,Vijayawada,Andhra Pradesh,High Value,5,8,139869.31,5,3,3,533,Loyal Customers
+624,Fariq Narang,Delhi,Delhi,High Value,41,12,138979.81,3,4,3,343,Loyal Customers
+633,Aarna Chokshi,Kolkata,West Bengal,High Value,48,12,138650.18,3,4,3,343,Loyal Customers
+744,Manthan Sheth,Chennai,Tamil Nadu,High Value,5,6,138412.09,5,2,3,523,Recent Promising
+323,Teerth Chaudhari,Delhi,Delhi,High Value,79,7,138390.59,2,3,3,233,At Risk High-Value
+307,Ijaya Khare,Kolkata,West Bengal,High Value,3,10,138273.91,5,4,3,543,Loyal Customers
+667,Victor Walia,Chennai,Tamil Nadu,High Value,65,6,138214.3,2,2,3,223,Hibernating / Lost
+537,Bahadurjit Vora,Hyderabad,Telangana,High Value,36,7,137814.18,3,3,3,333,Loyal Customers
+217,Lipika Naidu,Kolkata,West Bengal,High Value,6,8,137778.99,5,3,3,533,Loyal Customers
+358,Diya Sha,Bengaluru,Karnataka,High Value,8,9,137389.63,5,3,3,533,Loyal Customers
+336,Orinder Mistry,Mumbai,Maharashtra,High Value,60,7,137233.35,2,3,3,233,At Risk High-Value
+745,Unnati Wali,Mumbai,Maharashtra,High Value,7,9,137230.51,5,3,3,533,Loyal Customers
+7,Hardik Saini,Bengaluru,Karnataka,High Value,14,7,136843.87,4,3,3,433,Loyal Customers
+390,Ucchal Vora,Pune,Maharashtra,High Value,10,12,136090.36,5,4,3,543,Loyal Customers
+496,Jeevika Devan,Delhi,Delhi,High Value,337,6,135487.58,1,2,3,123,Hibernating / Lost
+549,Harish Barman,Hyderabad,Telangana,High Value,326,8,134907.16,1,3,3,133,At Risk High-Value
+212,Tarak Pathak,Bengaluru,Karnataka,High Value,59,8,134430.9,2,3,3,233,At Risk High-Value
+849,Jairaj Verma,Mumbai,Maharashtra,High Value,3,6,133467.83,5,2,3,523,Recent Promising
+663,Vrishti Bhatia,Mumbai,Maharashtra,High Value,19,13,132738.53,4,5,3,453,Loyal Customers
+463,Harini Dua,Hyderabad,Telangana,High Value,27,7,132692.46,4,3,3,433,Loyal Customers
+941,Ekaraj Jhaveri,Kolkata,West Bengal,High Value,32,6,131759.27,3,2,3,323,Needs Attention
+650,Om Tripathi,Pune,Maharashtra,High Value,220,5,131333.29,1,2,3,123,Hibernating / Lost
+407,Triya Chandran,Bengaluru,Karnataka,High Value,57,9,131040.11,2,3,3,233,At Risk High-Value
+252,Daniel Saha,Delhi,Delhi,High Value,291,6,130771.9,1,2,3,123,Hibernating / Lost
+280,Ojas Nagi,Hyderabad,Telangana,High Value,35,7,130696.03,3,3,3,333,Loyal Customers
+314,Daksha Vora,Kolkata,West Bengal,High Value,286,5,130371.86,1,2,3,123,Hibernating / Lost
+959,Ekantika Mander,Delhi,Delhi,High Value,17,6,130351.8,4,2,3,423,Recent Promising
+689,Mekhala Bhargava,Bengaluru,Karnataka,High Value,34,7,130261.54,3,3,3,333,Loyal Customers
+396,Alexander Bhat,Chennai,Tamil Nadu,High Value,47,8,130126.53,3,3,3,333,Loyal Customers
+976,Waida Bobal,Delhi,Delhi,High Value,30,5,130048.73,4,2,3,423,Recent Promising
+188,Shravya Bala,Chennai,Tamil Nadu,High Value,202,9,129458.13,1,3,3,133,At Risk High-Value
+943,Meera Yohannan,Kolkata,West Bengal,High Value,31,7,129120.07,3,3,3,333,Loyal Customers
+371,Tanvi Mammen,Pune,Maharashtra,High Value,45,9,128794.82,3,3,3,333,Loyal Customers
+742,Shravya Wadhwa,Delhi,Delhi,High Value,48,11,128651.85,3,4,3,343,Loyal Customers
+268,Mitesh Mani,Visakhapatnam,Andhra Pradesh,High Value,330,6,128269.25,1,2,3,123,Hibernating / Lost
+608,Banjeet Bath,Delhi,Delhi,High Value,101,7,128177.2,2,3,3,233,At Risk High-Value
+215,Lopa Yohannan,Pune,Maharashtra,High Value,268,7,128149.18,1,3,3,133,At Risk High-Value
+332,Eshana Kata,Hyderabad,Telangana,High Value,21,10,127863.23,4,4,3,443,Loyal Customers
+705,Champak Goyal,Delhi,Delhi,High Value,88,8,127837.58,2,3,3,233,At Risk High-Value
+575,Rajeshri Rao,Bengaluru,Karnataka,High Value,82,10,127727.91,2,4,3,243,At Risk High-Value
+206,Baljiwan Kibe,Hyderabad,Telangana,High Value,15,10,127613.2,4,4,3,443,Loyal Customers
+947,Manya Date,Kolkata,West Bengal,High Value,13,13,127391.74,4,5,3,453,Loyal Customers
+899,Tanay Shere,Bengaluru,Karnataka,High Value,21,10,127008.36,4,4,3,443,Loyal Customers
+715,Manbir Pillai,Mumbai,Maharashtra,High Value,65,8,126819.72,2,3,3,233,At Risk High-Value
+271,Xiti Sarma,Mumbai,Maharashtra,High Value,150,6,126799.79,2,2,3,223,Hibernating / Lost
+963,Gaurangi Sastry,Bengaluru,Karnataka,High Value,8,8,126649.43,5,3,3,533,Loyal Customers
+18,Ishaan Mann,Bengaluru,Karnataka,High Value,76,11,126433.23,2,4,3,243,At Risk High-Value
+485,Gaurika Bhatti,Chennai,Tamil Nadu,High Value,286,5,125107.44,1,2,3,123,Hibernating / Lost
+264,Kevin Hora,Delhi,Delhi,High Value,88,9,124997.25,2,3,3,233,At Risk High-Value
+893,Priya Soni,Pune,Maharashtra,High Value,3,8,124806.7,5,3,3,533,Loyal Customers
+453,Chanchal Sarkar,Hyderabad,Telangana,High Value,3,10,124442.06,5,4,3,543,Loyal Customers
+521,Nathaniel Chaudhary,Vijayawada,Andhra Pradesh,High Value,54,6,123599.35,3,2,3,323,Needs Attention
+701,Om Merchant,Mumbai,Maharashtra,High Value,96,7,123408.46,2,3,3,233,At Risk High-Value
+574,Balvan Devan,Hyderabad,Telangana,High Value,2,7,123013.44,5,3,3,533,Loyal Customers
+649,Ronith Mistry,Vijayawada,Andhra Pradesh,High Value,30,6,122949.72,4,2,3,423,Recent Promising
+495,Panini Sunder,Chennai,Tamil Nadu,High Value,55,7,122651.99,3,3,3,333,Loyal Customers
+743,Jasmit Aggarwal,Visakhapatnam,Andhra Pradesh,High Value,31,11,122583.29,3,4,3,343,Loyal Customers
+566,Barkha Borde,Ahmedabad,Gujarat,High Value,16,10,121983.88,4,4,3,443,Loyal Customers
+220,Ranveer Nayar,Bengaluru,Karnataka,High Value,7,9,121673.14,5,3,3,533,Loyal Customers
+720,Janani Kota,Mumbai,Maharashtra,High Value,253,7,121667.25,1,3,3,133,At Risk High-Value
+180,Advaith Rai,Mumbai,Maharashtra,High Value,421,6,121660.33,1,2,3,123,Hibernating / Lost
+987,Nakul Dey,Mumbai,Maharashtra,High Value,29,11,120663.53,4,4,3,443,Loyal Customers
+378,Jagvi Bail,Mumbai,Maharashtra,High Value,11,8,120571.61,5,3,3,533,Loyal Customers
+414,Darsh Roy,Vijayawada,Andhra Pradesh,High Value,11,11,120461.12,5,4,3,543,Loyal Customers
+773,Anmol Bora,Hyderabad,Telangana,High Value,0,8,119978.24,5,3,3,533,Loyal Customers
+152,Warjas Gara,Kolkata,West Bengal,High Value,27,7,119542.48,4,3,3,433,Loyal Customers
+291,Urvashi Sundaram,Bengaluru,Karnataka,High Value,157,9,119145.14,2,3,3,233,At Risk High-Value
+926,Yug Rege,Bengaluru,Karnataka,High Value,45,7,118921.85,3,3,3,333,Loyal Customers
+737,Gautam Deshmukh,Vijayawada,Andhra Pradesh,High Value,7,10,118473.96,5,4,3,543,Loyal Customers
+403,Yashawini Sani,Bengaluru,Karnataka,High Value,18,7,118449.72,4,3,3,433,Loyal Customers
+814,Samaksh Raghavan,Bengaluru,Karnataka,High Value,247,10,117862.25,1,4,3,143,At Risk High-Value
+158,Balhaar Shah,Hyderabad,Telangana,High Value,248,8,117639.22,1,3,3,133,At Risk High-Value
+145,Manbir Datta,Chennai,Tamil Nadu,High Value,35,10,117168.56,3,4,3,343,Loyal Customers
+890,Devika Dhar,Hyderabad,Telangana,High Value,30,10,116213.64,4,4,3,443,Loyal Customers
+162,Imaran Goda,Bengaluru,Karnataka,High Value,13,6,115535.11,4,2,3,423,Recent Promising
+826,Jai Ramachandran,Chennai,Tamil Nadu,High Value,58,8,115508.62,2,3,3,233,At Risk High-Value
+301,Bakhshi Majumdar,Ahmedabad,Gujarat,High Value,21,6,115475.63,4,2,3,423,Recent Promising
+272,Anusha Sankaran,Mumbai,Maharashtra,High Value,26,8,115268.71,4,3,3,433,Loyal Customers
+305,Wyatt Pai,Bengaluru,Karnataka,High Value,270,9,114238.13,1,3,3,133,At Risk High-Value
+665,Nicholas Sridhar,Mumbai,Maharashtra,High Value,94,1,114096.41,2,1,3,213,Hibernating / Lost
+219,Keya Shetty,Delhi,Delhi,High Value,31,9,113990.37,3,3,3,333,Loyal Customers
+585,Mohini Mital,Visakhapatnam,Andhra Pradesh,High Value,54,8,113904.95,3,3,3,333,Loyal Customers
+425,Sai Boase,Hyderabad,Telangana,High Value,38,8,113845.64,3,3,3,333,Loyal Customers
+234,Krishna Mohan,Delhi,Delhi,High Value,78,5,113715.64,2,2,3,223,Hibernating / Lost
+856,Krishna Tandon,Vijayawada,Andhra Pradesh,High Value,7,6,113668.43,5,2,3,523,Recent Promising
+915,Devika Goswami,Hyderabad,Telangana,High Value,12,8,113599.79,5,3,3,533,Loyal Customers
+670,Maya Misra,Pune,Maharashtra,High Value,76,6,113587.14,2,2,3,223,Hibernating / Lost
+992,Avni Khatri,Hyderabad,Telangana,High Value,14,7,113350.02,4,3,3,433,Loyal Customers
+277,Timothy Mall,Kolkata,West Bengal,High Value,276,7,112586.22,1,3,3,133,At Risk High-Value
+319,Ranveer Nadig,Hyderabad,Telangana,High Value,153,6,112477.78,2,2,3,223,Hibernating / Lost
+200,Vritti Contractor,Pune,Maharashtra,High Value,364,6,111977.71,1,2,3,123,Hibernating / Lost
+484,Omkaar Ben,Mumbai,Maharashtra,High Value,56,9,111679.69,3,3,3,333,Loyal Customers
+283,Suhani Bansal,Mumbai,Maharashtra,High Value,23,16,111147.05,4,5,3,453,Loyal Customers
+815,Wazir Bhalla,Vijayawada,Andhra Pradesh,High Value,12,7,110840.99,5,3,3,533,Loyal Customers
+149,Henry Sani,Visakhapatnam,Andhra Pradesh,High Value,123,9,110560.09,2,3,3,233,At Risk High-Value
+646,Warjas Venkataraman,Chennai,Tamil Nadu,High Value,28,10,109560.89,4,4,3,443,Loyal Customers
+424,Hemangini Dhar,Bengaluru,Karnataka,High Value,312,5,109142.73,1,2,3,123,Hibernating / Lost
+316,Garima Borde,Hyderabad,Telangana,High Value,17,5,109105.17,4,2,3,423,Recent Promising
+704,Omisha Chadha,Mumbai,Maharashtra,High Value,226,9,108957.42,1,3,3,133,At Risk High-Value
+61,Aishani Karpe,Chennai,Tamil Nadu,High Value,47,10,108640.34,3,4,3,343,Loyal Customers
+445,Jyoti Tella,Bengaluru,Karnataka,High Value,11,6,108276.4,5,2,3,523,Recent Promising
+67,Ekaja Solanki,Mumbai,Maharashtra,High Value,90,7,108195.03,2,3,3,233,At Risk High-Value
+676,Anvi Mani,Visakhapatnam,Andhra Pradesh,High Value,184,7,107283.3,2,3,3,233,At Risk High-Value
+91,Bahadurjit Keer,Bengaluru,Karnataka,High Value,29,6,107275.72,4,2,3,423,Recent Promising
+875,Balhaar Sen,Pune,Maharashtra,High Value,7,9,106975.47,5,3,3,533,Loyal Customers
+343,Aryan Taneja,Mumbai,Maharashtra,High Value,321,7,106949.9,1,3,3,133,At Risk High-Value
+950,Ekta Luthra,Chennai,Tamil Nadu,High Value,15,11,106945.35,4,4,3,443,Loyal Customers
+78,Guneet Bedi,Pune,Maharashtra,High Value,21,9,106314.52,4,3,3,433,Loyal Customers
+168,Vansha Dutt,Bengaluru,Karnataka,High Value,211,9,106200.71,1,3,3,133,At Risk High-Value
+231,Qarin Solanki,Mumbai,Maharashtra,High Value,2,7,105640.52,5,3,3,533,Loyal Customers
+611,Maanav Mittal,Chennai,Tamil Nadu,High Value,226,7,105570.78,1,3,3,133,At Risk High-Value
+192,Vasana Narain,Chennai,Tamil Nadu,High Value,81,11,105386.95,2,4,3,243,At Risk High-Value
+688,Harish Mani,Delhi,Delhi,High Value,327,6,104242.98,1,2,3,123,Hibernating / Lost
+31,Zaid Randhawa,Kolkata,West Bengal,High Value,52,10,103841.79,3,4,3,343,Loyal Customers
+112,Aarav Nath,Visakhapatnam,Andhra Pradesh,High Value,3,9,103430.53,5,3,3,533,Loyal Customers
+26,Krishna Kanda,Kolkata,West Bengal,High Value,341,7,103114.19,1,3,3,133,At Risk High-Value
+505,Jackson Walla,Delhi,Delhi,High Value,7,6,102854.42,5,2,3,523,Recent Promising
+278,Tejas Swamy,Mumbai,Maharashtra,High Value,34,10,102428.46,3,4,3,343,Loyal Customers
+402,Zilmil Menon,Pune,Maharashtra,High Value,319,7,102361.3,1,3,3,133,At Risk High-Value
+924,Xavier Deshpande,Bengaluru,Karnataka,High Value,0,7,102277.43,5,3,3,533,Loyal Customers
+612,Jason Ravi,Bengaluru,Karnataka,High Value,22,6,102202.16,4,2,3,423,Recent Promising
+103,Farhan Sarma,Mumbai,Maharashtra,High Value,19,10,101037.95,4,4,3,443,Loyal Customers
+799,Aayush Kamdar,Mumbai,Maharashtra,High Value,23,8,101026.89,4,3,3,433,Loyal Customers
+287,Avi Guha,Kolkata,West Bengal,High Value,62,6,100928.62,2,2,3,223,Hibernating / Lost
+138,Girish Kumar,Ahmedabad,Gujarat,High Value,21,12,100836.24,4,4,3,443,Loyal Customers
+735,Ayushman Biswas,Kolkata,West Bengal,High Value,2,4,100701.65,5,1,3,513,Recent Promising
+632,Vrinda Mangal,Pune,Maharashtra,High Value,284,10,100323.06,1,4,3,143,At Risk High-Value
+90,Chaitaly Grewal,Chennai,Tamil Nadu,High Value,33,7,100261.46,3,3,3,333,Loyal Customers
+896,Dakshesh Bajaj,Visakhapatnam,Andhra Pradesh,High Value,39,6,100239.53,3,2,3,323,Needs Attention
+322,Maanas Karan,Chennai,Tamil Nadu,High Value,55,8,100205.08,3,3,2,332,Loyal Customers
+517,Agastya Sachdeva,Delhi,Delhi,High Value,26,7,99182.13,4,3,2,432,Loyal Customers
+528,Kashish Mitra,Hyderabad,Telangana,High Value,16,10,99176.54,4,4,2,442,Loyal Customers
+725,Falan Gala,Hyderabad,Telangana,High Value,29,6,99168.04,4,2,2,422,Recent Promising
+969,Rudra Mody,Hyderabad,Telangana,High Value,10,10,98360.39,5,4,2,542,Loyal Customers
+522,Oliver Dhingra,Kolkata,West Bengal,High Value,35,11,97798.28,3,4,2,342,Loyal Customers
+22,Raagini Kadakia,Pune,Maharashtra,High Value,11,8,96942.84,5,3,2,532,Loyal Customers
+350,Sarthak Gill,Mumbai,Maharashtra,High Value,238,7,96346.67,1,3,2,132,Needs Attention
+654,Mitesh Bala,Chennai,Tamil Nadu,High Value,4,5,96322.37,5,2,2,522,Recent Promising
+572,Anamika Dube,Mumbai,Maharashtra,High Value,25,7,95794.22,4,3,2,432,Loyal Customers
+143,Yashica More,Hyderabad,Telangana,High Value,26,10,95748.05,4,4,2,442,Loyal Customers
+369,Ubika Dubey,Bengaluru,Karnataka,High Value,4,7,94980.68,5,3,2,532,Loyal Customers
+763,Turvi Rege,Hyderabad,Telangana,High Value,14,7,94648.52,4,3,2,432,Loyal Customers
+942,Ayushman Panchal,Delhi,Delhi,High Value,9,8,94488.14,5,3,2,532,Loyal Customers
+591,Eiravati Chadha,Chennai,Tamil Nadu,High Value,48,7,94428.58,3,3,2,332,Loyal Customers
+709,Omya Mittal,Hyderabad,Telangana,High Value,158,7,94201.0,2,3,2,232,Needs Attention
+824,Ekbal Rao,Hyderabad,Telangana,High Value,86,4,94186.66,2,1,2,212,Hibernating / Lost
+125,Nathaniel Chokshi,Hyderabad,Telangana,High Value,5,6,93911.55,5,2,2,522,Recent Promising
+623,Rehaan Sahota,Pune,Maharashtra,High Value,2,6,93199.26,5,2,2,522,Recent Promising
+798,Kala Bir,Chennai,Tamil Nadu,High Value,52,6,92832.15,3,2,2,322,Needs Attention
+318,Rushil Buch,Hyderabad,Telangana,High Value,78,6,92756.34,2,2,2,222,Hibernating / Lost
+985,Daksha Dey,Mumbai,Maharashtra,High Value,48,10,92649.38,3,4,2,342,Loyal Customers
+877,Zehaan Sahota,Delhi,Delhi,High Value,11,7,92632.73,5,3,2,532,Loyal Customers
+554,David Pillai,Hyderabad,Telangana,High Value,90,7,92135.02,2,3,2,232,Needs Attention
+63,Bhanumati Karnik,Delhi,Delhi,High Value,43,7,91576.11,3,2,2,322,Needs Attention
+698,Madhavi Hans,Kolkata,West Bengal,High Value,69,5,91563.98,2,2,2,222,Hibernating / Lost
+678,Aahana Srinivas,Ahmedabad,Gujarat,High Value,54,6,91328.43,3,2,2,322,Needs Attention
+493,Radhika Badami,Hyderabad,Telangana,High Value,10,10,91057.1,5,4,2,542,Loyal Customers
+532,Yasti Khurana,Bengaluru,Karnataka,High Value,46,6,91031.81,3,2,2,322,Needs Attention
+385,Harita Choudhary,Kolkata,West Bengal,High Value,5,8,90924.89,5,3,2,532,Loyal Customers
+383,Aadhya Malhotra,Pune,Maharashtra,High Value,62,8,90892.7,2,3,2,232,Needs Attention
+769,Lakshmi Jani,Delhi,Delhi,High Value,15,11,90878.35,4,4,2,442,Loyal Customers
+52,Jai Brar,Delhi,Delhi,High Value,247,10,90759.2,1,4,2,142,Needs Attention
+468,Bahadurjit Singh,Mumbai,Maharashtra,High Value,18,9,90748.37,4,3,2,432,Loyal Customers
+224,Manya Anne,Hyderabad,Telangana,High Value,435,5,89605.56,1,2,2,122,Hibernating / Lost
+586,Owen Pathak,Chennai,Tamil Nadu,High Value,13,6,89320.63,4,2,2,422,Recent Promising
+328,Elijah Konda,Pune,Maharashtra,High Value,76,7,89231.74,2,2,2,222,Hibernating / Lost
+157,Krisha Soman,Vijayawada,Andhra Pradesh,High Value,150,5,88896.59,2,2,2,222,Hibernating / Lost
+514,Madhavi Sengupta,Chennai,Tamil Nadu,High Value,302,4,88239.6,1,1,2,112,Hibernating / Lost
+775,Osha Mitter,Bengaluru,Karnataka,High Value,67,5,88190.34,2,2,2,222,Hibernating / Lost
+691,Gagan Sahni,Chennai,Tamil Nadu,High Value,38,8,88146.84,3,3,2,332,Loyal Customers
+75,Udarsh Dey,Mumbai,Maharashtra,High Value,5,10,87655.17,5,4,2,542,Loyal Customers
+284,Chaitanya Murty,Delhi,Delhi,High Value,55,9,87587.35,3,3,2,332,Loyal Customers
+970,Tanish Chand,Kolkata,West Bengal,High Value,72,5,87508.07,2,2,2,222,Hibernating / Lost
+954,Yagnesh Narang,Bengaluru,Karnataka,High Value,0,8,87432.31,5,3,2,532,Loyal Customers
+270,Tamanna Magar,Delhi,Delhi,High Value,218,6,87130.22,1,2,2,122,Hibernating / Lost
+860,Ranveer Narayan,Vijayawada,Andhra Pradesh,High Value,28,5,87051.71,4,2,2,422,Recent Promising
+865,Madhav Swaminathan,Hyderabad,Telangana,High Value,11,7,87018.33,5,2,2,522,Recent Promising
+256,Bhanumati Chaudhary,Ahmedabad,Gujarat,High Value,102,8,86928.84,2,3,2,232,Needs Attention
+334,Aayush Shroff,Bengaluru,Karnataka,High Value,58,4,86901.49,2,1,2,212,Hibernating / Lost
+198,Krishna Iyengar,Ahmedabad,Gujarat,High Value,67,7,86456.47,2,2,2,222,Hibernating / Lost
+786,Indrajit Dhingra,Bengaluru,Karnataka,High Value,5,6,85841.29,5,2,2,522,Recent Promising
+621,Umang Kota,Visakhapatnam,Andhra Pradesh,High Value,285,3,85653.86,1,1,2,112,Hibernating / Lost
+488,Chaitaly Dhaliwal,Mumbai,Maharashtra,High Value,58,5,85439.99,2,2,2,222,Hibernating / Lost
+464,Baljiwan Goel,Pune,Maharashtra,High Value,39,6,84837.09,3,2,2,322,Needs Attention
+767,Ayush Sachar,Delhi,Delhi,High Value,17,5,84568.43,4,2,2,422,Recent Promising
+173,Madhavi Nayak,Delhi,Delhi,High Value,20,8,84156.41,4,3,2,432,Loyal Customers
+470,Baghyawati Pandey,Bengaluru,Karnataka,High Value,246,10,83909.25,1,4,2,142,Needs Attention
+148,Aadi Modi,Kolkata,West Bengal,High Value,165,6,83741.61,2,2,2,222,Hibernating / Lost
+116,Anita Pingle,Chennai,Tamil Nadu,High Value,27,10,83726.2,4,4,2,442,Loyal Customers
+163,Vedika Bedi,Hyderabad,Telangana,High Value,25,6,83465.63,4,2,2,422,Recent Promising
+460,Indali Palla,Hyderabad,Telangana,High Value,270,7,83282.38,1,2,2,122,Hibernating / Lost
+282,Tripti Tandon,Hyderabad,Telangana,High Value,3,8,82972.53,5,3,2,532,Loyal Customers
+293,Nachiket Atwal,Hyderabad,Telangana,High Value,87,8,82824.59,2,3,2,232,Needs Attention
+436,Pooja Sani,Hyderabad,Telangana,High Value,8,8,82798.44,5,3,2,532,Loyal Customers
+41,Aashi Contractor,Bengaluru,Karnataka,High Value,137,7,82560.29,2,2,2,222,Hibernating / Lost
+800,Vedant Prakash,Chennai,Tamil Nadu,High Value,17,6,82139.74,4,2,2,422,Recent Promising
+93,Anmol Bumb,Bengaluru,Karnataka,High Value,125,7,81375.77,2,2,2,222,Hibernating / Lost
+409,Joshua Prasad,Ahmedabad,Gujarat,High Value,30,7,81153.06,3,2,2,322,Needs Attention
+932,Yachana Vaidya,Kolkata,West Bengal,High Value,38,7,80211.4,3,2,2,322,Needs Attention
+796,Bishakha Bava,Mumbai,Maharashtra,High Value,33,5,79845.1,3,2,2,322,Needs Attention
+76,Gavin Mallick,Mumbai,Maharashtra,High Value,113,7,79670.06,2,2,2,222,Hibernating / Lost
+919,Yagnesh Yogi,Mumbai,Maharashtra,High Value,12,7,79503.76,5,2,2,522,Recent Promising
+442,Nihal Dar,Visakhapatnam,Andhra Pradesh,High Value,214,9,78772.49,1,3,2,132,Needs Attention
+601,Jeevika Pal,Bengaluru,Karnataka,High Value,71,13,78633.2,2,5,2,252,Needs Attention
+39,Devansh Rajan,Delhi,Delhi,High Value,253,6,78368.38,1,2,2,122,Hibernating / Lost
+804,Laksh Wason,Mumbai,Maharashtra,High Value,43,9,78071.15,3,3,2,332,Loyal Customers
+476,Ijaya Nagy,Mumbai,Maharashtra,High Value,27,8,77825.27,4,3,2,432,Loyal Customers
+887,Zashil Dora,Mumbai,Maharashtra,High Value,18,4,77609.2,4,1,2,412,Recent Promising
+716,Janya Kanda,Kolkata,West Bengal,High Value,14,10,77410.34,4,4,2,442,Loyal Customers
+825,Mason Gaba,Chennai,Tamil Nadu,High Value,3,10,77163.13,5,4,2,542,Loyal Customers
+27,Baghyawati Karnik,Kolkata,West Bengal,High Value,52,5,76384.61,3,2,2,322,Needs Attention
+520,Rachit Kapur,Hyderabad,Telangana,High Value,17,6,75818.4,4,2,2,422,Recent Promising
+248,Deepa Bhattacharyya,Hyderabad,Telangana,High Value,102,5,75745.86,2,2,2,222,Hibernating / Lost
+876,Wakeeta Rattan,Mumbai,Maharashtra,High Value,8,7,75683.89,5,2,2,522,Recent Promising
+466,Udarsh Naidu,Delhi,Delhi,High Value,251,6,75590.78,1,2,2,122,Hibernating / Lost
+462,Elijah Kunda,Bengaluru,Karnataka,High Value,282,1,75582.46,1,1,2,112,Hibernating / Lost
+551,Warjas Kulkarni,Delhi,Delhi,High Value,70,6,75475.47,2,2,2,222,Hibernating / Lost
+37,Chandani Batta,Chennai,Tamil Nadu,High Value,403,6,75206.04,1,2,2,122,Hibernating / Lost
+886,Shivani Sheth,Hyderabad,Telangana,High Value,8,8,75181.93,5,3,2,532,Loyal Customers
+516,Indrajit Seshadri,Pune,Maharashtra,High Value,6,6,75041.82,5,2,2,522,Recent Promising
+211,Shivansh Suri,Kolkata,West Bengal,High Value,22,7,74605.56,4,2,2,422,Recent Promising
+765,Warjas Khosla,Pune,Maharashtra,High Value,6,8,74523.16,5,3,2,532,Loyal Customers
+364,Tara Dada,Bengaluru,Karnataka,High Value,65,6,74049.34,2,2,2,222,Hibernating / Lost
+894,Theodore Sethi,Ahmedabad,Gujarat,High Value,6,7,73695.95,5,2,2,522,Recent Promising
+952,Bishakha Chander,Kolkata,West Bengal,High Value,0,10,73395.28,5,4,2,542,Loyal Customers
+197,Bakhshi Baria,Bengaluru,Karnataka,High Value,14,8,73313.96,4,3,2,432,Loyal Customers
+240,Neelima Karan,Bengaluru,Karnataka,High Value,261,9,72976.93,1,3,2,132,Needs Attention
+169,Umang Lad,Chennai,Tamil Nadu,High Value,184,8,72365.8,2,3,2,232,Needs Attention
+700,Kabir Grewal,Visakhapatnam,Andhra Pradesh,High Value,243,1,72312.94,1,1,2,112,Hibernating / Lost
+768,Ekalinga Rama,Delhi,Delhi,High Value,5,8,71878.09,5,3,2,532,Loyal Customers
+54,Edhitha Dave,Mumbai,Maharashtra,High Value,25,11,71640.65,4,4,2,442,Loyal Customers
+186,Samaksh Gandhi,Bengaluru,Karnataka,High Value,244,7,71565.98,1,2,2,122,Hibernating / Lost
+9,Fariq Sami,Bengaluru,Karnataka,High Value,30,4,71472.77,3,1,2,312,Needs Attention
+85,Widisha Dubey,Pune,Maharashtra,High Value,23,7,70258.77,4,2,2,422,Recent Promising
+510,Irya Devi,Mumbai,Maharashtra,High Value,113,8,70130.72,2,3,2,232,Needs Attention
+412,Chanakya Pradhan,Visakhapatnam,Andhra Pradesh,High Value,63,6,69494.63,2,2,2,222,Hibernating / Lost
+450,Turvi Mann,Chennai,Tamil Nadu,High Value,28,5,69046.74,4,2,2,422,Recent Promising
+481,Theodore Sarna,Delhi,Delhi,High Value,82,5,68933.16,2,2,2,222,Hibernating / Lost
+381,Ishita Kalita,Vijayawada,Andhra Pradesh,High Value,115,6,68917.93,2,2,2,222,Hibernating / Lost
+96,Kevin Randhawa,Vijayawada,Andhra Pradesh,High Value,395,9,68444.64,1,3,2,132,Needs Attention
+666,Raghav Murthy,Bengaluru,Karnataka,High Value,2,7,68304.98,5,2,2,522,Recent Promising
+872,Zaid Dewan,Mumbai,Maharashtra,High Value,7,5,68279.67,5,2,2,522,Recent Promising
+672,Wishi Nadig,Pune,Maharashtra,High Value,76,9,68272.41,2,3,2,232,Needs Attention
+263,Vasana Bobal,Delhi,Delhi,High Value,119,7,68181.75,2,2,2,222,Hibernating / Lost
+302,Panini Tripathi,Visakhapatnam,Andhra Pradesh,High Value,144,6,68180.37,2,2,2,222,Hibernating / Lost
+583,Chameli Nagarajan,Hyderabad,Telangana,High Value,13,8,68086.17,4,3,2,432,Loyal Customers
+237,Hiral Handa,Mumbai,Maharashtra,High Value,65,7,68051.39,2,2,2,222,Hibernating / Lost
+351,Ekaja Zacharia,Hyderabad,Telangana,High Value,202,5,67511.12,2,2,2,222,Hibernating / Lost
+718,Rachit Sagar,Mumbai,Maharashtra,High Value,246,7,67038.21,1,2,2,122,Hibernating / Lost
+2,Krisha Kapoor,Hyderabad,Telangana,High Value,152,1,66682.97,2,1,2,212,Hibernating / Lost
+724,Zayyan Jain,Pune,Maharashtra,High Value,22,5,66602.33,4,2,2,422,Recent Promising
+885,Janya Sehgal,Delhi,Delhi,High Value,257,4,66329.99,1,1,2,112,Hibernating / Lost
+110,Ladli Behl,Vijayawada,Andhra Pradesh,High Value,45,6,66040.28,3,2,2,322,Needs Attention
+443,Widisha Sani,Visakhapatnam,Andhra Pradesh,High Value,14,8,65400.82,4,3,2,432,Loyal Customers
+187,Devansh Walla,Chennai,Tamil Nadu,High Value,31,7,65360.1,3,2,2,322,Needs Attention
+161,Aarnav Chhabra,Ahmedabad,Gujarat,High Value,66,7,65225.05,2,2,2,222,Hibernating / Lost
+757,Matthew Dhar,Delhi,Delhi,High Value,32,6,65144.54,3,2,2,322,Needs Attention
+908,Lekha Suri,Visakhapatnam,Andhra Pradesh,High Value,11,6,64958.73,5,2,2,522,Recent Promising
+642,Pallavi Pau,Pune,Maharashtra,High Value,285,5,64751.11,1,2,2,122,Hibernating / Lost
+105,Netra Chawla,Bengaluru,Karnataka,High Value,962,1,64493.66,1,1,2,112,Hibernating / Lost
+135,Darika Saraf,Mumbai,Maharashtra,High Value,70,6,64457.99,2,2,2,222,Hibernating / Lost
+223,Leela Oak,Chennai,Tamil Nadu,High Value,20,7,64046.5,4,2,2,422,Recent Promising
+136,Naksh Sarin,Kolkata,West Bengal,High Value,170,1,63955.01,2,1,2,212,Hibernating / Lost
+238,Warhi Malhotra,Bengaluru,Karnataka,High Value,37,6,63939.44,3,2,2,322,Needs Attention
+962,Victor Babu,Delhi,Delhi,High Value,13,6,63908.54,4,2,2,422,Recent Promising
+469,Max Maharaj,Bengaluru,Karnataka,High Value,64,5,63880.09,2,2,2,222,Hibernating / Lost
+98,Balhaar Andra,Kolkata,West Bengal,High Value,30,5,63867.66,3,2,2,322,Needs Attention
+556,Pallavi Grover,Mumbai,Maharashtra,High Value,19,6,63617.79,4,2,2,422,Recent Promising
+490,Chaman Mukherjee,Ahmedabad,Gujarat,High Value,325,6,63184.71,1,2,2,122,Hibernating / Lost
+925,Sanaya Tiwari,Hyderabad,Telangana,High Value,45,5,63119.11,3,2,2,322,Needs Attention
+817,Yahvi Saraf,Bengaluru,Karnataka,High Value,14,7,62769.47,4,2,2,422,Recent Promising
+687,Wazir Sood,Mumbai,Maharashtra,High Value,17,7,62211.11,4,2,2,422,Recent Promising
+205,Raghav Ranganathan,Hyderabad,Telangana,High Value,49,6,61573.1,3,2,2,322,Needs Attention
+560,Hemangini Memon,Bengaluru,Karnataka,High Value,25,6,61274.25,4,2,2,422,Recent Promising
+365,Aradhana Barad,Kolkata,West Bengal,High Value,245,10,61247.89,1,4,2,142,Needs Attention
+920,Oscar Ganesan,Bengaluru,Karnataka,High Value,13,2,61137.91,4,1,2,412,Recent Promising
+317,Libni Nigam,Hyderabad,Telangana,High Value,67,7,61083.75,2,2,2,222,Hibernating / Lost
+615,Wyatt Shetty,Hyderabad,Telangana,High Value,245,5,60953.12,1,2,2,122,Hibernating / Lost
+418,Warda Kapur,Bengaluru,Karnataka,High Value,112,5,60941.36,2,2,2,222,Hibernating / Lost
+62,Januja Amble,Hyderabad,Telangana,High Value,32,7,60732.02,3,2,2,322,Needs Attention
+58,Rachit Sarma,Ahmedabad,Gujarat,High Value,57,3,60646.6,2,1,2,212,Hibernating / Lost
+177,Tanvi Narayanan,Hyderabad,Telangana,High Value,126,8,60592.89,2,3,2,232,Needs Attention
+736,Azad Mangat,Delhi,Delhi,High Value,15,7,60489.35,4,2,2,422,Recent Promising
+648,Nihal Nagar,Bengaluru,Karnataka,High Value,53,6,60061.36,3,2,2,322,Needs Attention
+783,Vidhi Chaudhari,Delhi,Delhi,High Value,18,5,59655.79,4,2,2,422,Recent Promising
+635,Saksham Pau,Delhi,Delhi,High Value,394,3,58874.01,1,1,2,112,Hibernating / Lost
+382,Omya Divan,Chennai,Tamil Nadu,High Value,350,4,58623.36,1,1,2,112,Hibernating / Lost
+391,Azad Soni,Kolkata,West Bengal,High Value,250,3,58126.23,1,1,2,112,Hibernating / Lost
+156,Ethan Bakshi,Bengaluru,Karnataka,High Value,510,4,57517.46,1,1,2,112,Hibernating / Lost
+303,Aadhya Mandal,Mumbai,Maharashtra,High Value,41,8,57412.05,3,3,2,332,Loyal Customers
+795,Ayushman Viswanathan,Vijayawada,Andhra Pradesh,High Value,14,5,57308.27,4,2,2,422,Recent Promising
+619,Chatresh Nagar,Chennai,Tamil Nadu,High Value,73,5,57264.55,2,2,2,222,Hibernating / Lost
+196,Pushti Kapur,Bengaluru,Karnataka,High Value,22,8,57070.18,4,3,2,432,Loyal Customers
+679,Isha Yohannan,Mumbai,Maharashtra,High Value,316,2,56915.41,1,1,2,112,Hibernating / Lost
+859,Rudra Natarajan,Delhi,Delhi,High Value,12,5,56778.96,5,2,2,522,Recent Promising
+957,Sneha Kamdar,Mumbai,Maharashtra,High Value,45,4,56664.7,3,1,2,312,Needs Attention
+552,Girish Mangal,Visakhapatnam,Andhra Pradesh,High Value,206,4,56554.15,1,1,2,112,Hibernating / Lost
+547,Azad Shankar,Hyderabad,Telangana,High Value,14,5,56243.73,4,2,2,422,Recent Promising
+801,Warhi Sura,Mumbai,Maharashtra,High Value,45,1,55869.07,3,1,2,312,Needs Attention
+65,Yasti Khanna,Delhi,Delhi,High Value,41,7,55688.37,3,2,2,322,Needs Attention
+461,Ethan Keer,Bengaluru,Karnataka,High Value,18,4,55297.43,4,1,2,412,Recent Promising
+884,Yashodhara Venkataraman,Chennai,Tamil Nadu,High Value,3,7,54870.98,5,2,2,522,Recent Promising
+455,Nandini Viswanathan,Delhi,Delhi,High Value,42,6,54410.9,3,2,2,322,Needs Attention
+808,Kavya Handa,Hyderabad,Telangana,High Value,3,6,54304.58,5,2,2,522,Recent Promising
+802,Aarini Wali,Bengaluru,Karnataka,High Value,48,4,54229.58,3,1,2,312,Needs Attention
+255,Tanish Mody,Hyderabad,Telangana,High Value,57,6,54214.16,2,2,2,222,Hibernating / Lost
+107,Faras Magar,Chennai,Tamil Nadu,High Value,255,6,52719.67,1,2,2,122,Hibernating / Lost
+68,Warjas Ray,Pune,Maharashtra,High Value,44,8,52507.14,3,3,2,332,Loyal Customers
+229,Girik Menon,Mumbai,Maharashtra,High Value,82,6,52217.01,2,2,2,222,Hibernating / Lost
+471,Balhaar Mukherjee,Delhi,Delhi,High Value,412,8,52056.53,1,3,2,132,Needs Attention
+376,Lakshit Gupta,Bengaluru,Karnataka,High Value,302,7,51884.03,1,2,2,122,Hibernating / Lost
+16,Nandini Pathak,Mumbai,Maharashtra,High Value,338,9,51445.19,1,3,2,132,Needs Attention
+265,Deepa Kar,Bengaluru,Karnataka,High Value,66,5,51179.95,2,2,2,222,Hibernating / Lost
+600,Gayathri Edwin,Kolkata,West Bengal,High Value,176,3,51156.26,2,1,2,212,Hibernating / Lost
+928,Fiyaz Butala,Mumbai,Maharashtra,High Value,12,6,51073.63,5,2,2,522,Recent Promising
+895,Bhavna Mital,Delhi,Delhi,High Value,5,8,51059.53,5,3,1,531,Loyal Customers
+394,Janya Bassi,Mumbai,Maharashtra,High Value,49,2,50996.32,3,1,1,311,Needs Attention
+225,Ikshita Chada,Hyderabad,Telangana,High Value,71,6,50128.92,2,2,1,221,Hibernating / Lost
+473,Raksha Mangat,Mumbai,Maharashtra,Medium Value,303,7,49692.52,1,2,1,121,Hibernating / Lost
+239,Lohit Chaudhry,Bengaluru,Karnataka,Medium Value,51,9,49638.41,3,3,1,331,Loyal Customers
+28,Diya Rattan,Mumbai,Maharashtra,Medium Value,81,4,49563.85,2,1,1,211,Hibernating / Lost
+559,Balveer Sani,Bengaluru,Karnataka,Medium Value,31,7,48995.23,3,2,1,321,Needs Attention
+259,Harini Borde,Pune,Maharashtra,Medium Value,248,7,48991.9,1,2,1,121,Hibernating / Lost
+604,Nidra Walla,Mumbai,Maharashtra,Medium Value,13,6,48560.63,4,2,1,421,Recent Promising
+141,Bhavya Narayanan,Vijayawada,Andhra Pradesh,Medium Value,78,7,47872.23,2,2,1,221,Hibernating / Lost
+861,Oliver Sani,Visakhapatnam,Andhra Pradesh,Medium Value,29,1,47679.77,4,1,1,411,Recent Promising
+677,Hiral Sathe,Vijayawada,Andhra Pradesh,Medium Value,144,4,47337.77,2,1,1,211,Hibernating / Lost
+415,Siddharth Behl,Mumbai,Maharashtra,Medium Value,361,6,46938.66,1,2,1,121,Hibernating / Lost
+785,Naksh Sachdev,Mumbai,Maharashtra,Medium Value,26,4,46826.93,4,1,1,411,Recent Promising
+535,Turvi Grover,Pune,Maharashtra,Medium Value,40,1,46693.8,3,1,1,311,Needs Attention
+807,Chanakya Viswanathan,Hyderabad,Telangana,Medium Value,175,5,46693.05,2,2,1,221,Hibernating / Lost
+70,Upasna Pandya,Chennai,Tamil Nadu,Medium Value,274,5,44901.68,1,2,1,121,Hibernating / Lost
+122,Finn Goel,Delhi,Delhi,Medium Value,129,5,44863.89,2,2,1,221,Hibernating / Lost
+500,Dominic Puri,Pune,Maharashtra,Medium Value,114,3,44453.24,2,1,1,211,Hibernating / Lost
+209,Tanish Prabhakar,Ahmedabad,Gujarat,Medium Value,243,4,44248.7,1,1,1,111,Hibernating / Lost
+779,Oeshi Mandal,Visakhapatnam,Andhra Pradesh,Medium Value,12,3,43662.49,5,1,1,511,Recent Promising
+990,Nidhi Jha,Bengaluru,Karnataka,Medium Value,67,4,43427.36,2,1,1,211,Hibernating / Lost
+504,Tristan Mane,Pune,Maharashtra,Medium Value,12,6,42953.84,5,2,1,521,Recent Promising
+422,Hemangini Mahajan,Hyderabad,Telangana,Medium Value,95,1,42871.04,2,1,1,211,Hibernating / Lost
+349,Chandani Merchant,Vijayawada,Andhra Pradesh,Medium Value,249,6,42677.02,1,2,1,121,Hibernating / Lost
+806,Tanveer Gola,Pune,Maharashtra,Medium Value,53,1,42189.0,3,1,1,311,Needs Attention
+221,Yachana Nair,Delhi,Delhi,Medium Value,661,2,41947.38,1,1,1,111,Hibernating / Lost
+863,Harish Srinivas,Chennai,Tamil Nadu,Medium Value,31,4,41833.46,3,1,1,311,Needs Attention
+132,Ryan Yadav,Bengaluru,Karnataka,Medium Value,24,6,40531.9,4,2,1,421,Recent Promising
+820,Wazir Madan,Pune,Maharashtra,Medium Value,47,1,40414.98,3,1,1,311,Needs Attention
+641,Chanakya Ramesh,Delhi,Delhi,Medium Value,82,5,39975.35,2,2,1,221,Hibernating / Lost
+338,Matthew Issac,Mumbai,Maharashtra,Medium Value,396,3,39008.08,1,1,1,111,Hibernating / Lost
+235,Jack Dara,Vijayawada,Andhra Pradesh,Medium Value,73,3,37407.5,2,1,1,211,Hibernating / Lost
+114,Unni Andra,Bengaluru,Karnataka,Medium Value,176,7,37355.3,2,2,1,221,Hibernating / Lost
+966,Mahika Chander,Mumbai,Maharashtra,Medium Value,49,5,37237.41,3,2,1,321,Needs Attention
+721,Chaitaly Vora,Mumbai,Maharashtra,Medium Value,18,4,36812.72,4,1,1,411,Recent Promising
+147,Matthew Ravi,Mumbai,Maharashtra,Medium Value,5,7,36746.02,5,2,1,521,Recent Promising
+74,Gopal Gupta,Vijayawada,Andhra Pradesh,Medium Value,224,4,36565.34,1,1,1,111,Hibernating / Lost
+137,Yashodhara D’Alia,Chennai,Tamil Nadu,Medium Value,320,5,36305.13,1,2,1,121,Hibernating / Lost
+281,Damini Dyal,Delhi,Delhi,Medium Value,13,5,36165.39,4,2,1,421,Recent Promising
+655,Warjas Lanka,Mumbai,Maharashtra,Medium Value,60,4,36094.35,2,1,1,211,Hibernating / Lost
+440,Harsh Mitra,Pune,Maharashtra,Medium Value,39,4,35702.22,3,1,1,311,Needs Attention
+458,Brinda Uppal,Kolkata,West Bengal,Medium Value,10,4,35112.35,5,1,1,511,Recent Promising
+544,Anthony Pandey,Mumbai,Maharashtra,Medium Value,34,6,35101.83,3,2,1,321,Needs Attention
+751,Bahadurjit Sekhon,Mumbai,Maharashtra,Medium Value,44,5,34802.75,3,2,1,321,Needs Attention
+92,Darpan Koshy,Delhi,Delhi,Medium Value,85,1,33698.64,2,1,1,211,Hibernating / Lost
+835,Sachi Chada,Hyderabad,Telangana,Medium Value,57,6,33583.07,2,2,1,221,Hibernating / Lost
+374,Chavvi Pillai,Pune,Maharashtra,Medium Value,25,7,33503.62,4,2,1,421,Recent Promising
+59,Upkaar Dara,Mumbai,Maharashtra,Medium Value,619,1,32725.02,1,1,1,111,Hibernating / Lost
+151,Timothy Kala,Bengaluru,Karnataka,Medium Value,787,1,32422.08,1,1,1,111,Hibernating / Lost
+71,Samesh Sibal,Bengaluru,Karnataka,Medium Value,54,4,32151.51,3,1,1,311,Needs Attention
+988,Manya Chad,Mumbai,Maharashtra,Medium Value,49,3,31271.14,3,1,1,311,Needs Attention
+909,Naksh Rama,Delhi,Delhi,Medium Value,45,5,31237.72,3,2,1,321,Needs Attention
+456,Rudra Mukherjee,Ahmedabad,Gujarat,Medium Value,247,4,28092.84,1,1,1,111,Hibernating / Lost
+529,Arunima Khare,Hyderabad,Telangana,Medium Value,44,5,27911.1,3,2,1,321,Needs Attention
+843,Girik Sankar,Mumbai,Maharashtra,Medium Value,54,2,27818.78,3,1,1,311,Needs Attention
+233,Oni Pandey,Hyderabad,Telangana,Medium Value,102,3,27039.51,2,1,1,211,Hibernating / Lost
+42,Kiaan Oak,Hyderabad,Telangana,Medium Value,824,1,27003.2,1,1,1,111,Hibernating / Lost
+428,Vasana Om,Hyderabad,Telangana,Medium Value,180,4,26481.04,2,1,1,211,Hibernating / Lost
+331,Rayaan Khosla,Chennai,Tamil Nadu,Medium Value,259,4,25833.24,1,1,1,111,Hibernating / Lost
+984,Vaishnavi Kalla,Hyderabad,Telangana,Medium Value,2,3,25737.09,5,1,1,511,Recent Promising
+417,Zehaan Kala,Bengaluru,Karnataka,Medium Value,33,1,25375.61,3,1,1,311,Needs Attention
+960,Dhruv Sundaram,Chennai,Tamil Nadu,Medium Value,67,1,25206.75,2,1,1,211,Hibernating / Lost
+111,Siddharth Malhotra,Mumbai,Maharashtra,Medium Value,770,1,24831.73,1,1,1,111,Hibernating / Lost
+546,Wakeeta Gopal,Delhi,Delhi,Medium Value,86,5,24803.85,2,2,1,221,Hibernating / Lost
+913,Chaman Desai,Vijayawada,Andhra Pradesh,Medium Value,218,1,24740.6,1,1,1,111,Hibernating / Lost
+577,Agastya Grewal,Hyderabad,Telangana,Medium Value,35,6,24103.94,3,2,1,321,Needs Attention
+13,Pooja Lalla,Mumbai,Maharashtra,Medium Value,902,1,23821.23,1,1,1,111,Hibernating / Lost
+526,Lavanya Kale,Hyderabad,Telangana,Medium Value,25,5,23289.61,4,2,1,421,Recent Promising
+3,Charan Chahal,Delhi,Delhi,Medium Value,705,1,23096.56,1,1,1,111,Hibernating / Lost
+366,Xiti D’Alia,Bengaluru,Karnataka,Medium Value,241,1,23038.84,1,1,1,111,Hibernating / Lost
+335,Gaurangi Borah,Delhi,Delhi,Medium Value,79,8,22942.41,2,3,1,231,Needs Attention
+567,Samaksh Patla,Kolkata,West Bengal,Medium Value,370,1,22837.58,1,1,1,111,Hibernating / Lost
+652,Abhiram Pillay,Bengaluru,Karnataka,Medium Value,90,5,22769.55,2,1,1,211,Hibernating / Lost
+139,Urmi Agarwal,Hyderabad,Telangana,Medium Value,113,1,21865.32,2,1,1,211,Hibernating / Lost
+673,Owen Mahal,Pune,Maharashtra,Medium Value,594,1,21425.45,1,1,1,111,Hibernating / Lost
+441,Laksh Kumer,Bengaluru,Karnataka,Medium Value,92,1,20783.22,2,1,1,211,Hibernating / Lost
+847,Abeer Manne,Delhi,Delhi,Medium Value,31,1,20760.61,3,1,1,311,Needs Attention
+34,Lekha Sangha,Delhi,Delhi,Medium Value,574,1,20681.45,1,1,1,111,Hibernating / Lost
+645,Anjali Devan,Kolkata,West Bengal,Medium Value,356,1,20373.33,1,1,1,111,Hibernating / Lost
+100,Jalsa Toor,Mumbai,Maharashtra,Medium Value,250,3,19930.92,1,1,1,111,Hibernating / Lost
+40,Vinaya Wadhwa,Mumbai,Maharashtra,Medium Value,126,4,19315.01,2,1,1,211,Hibernating / Lost
+399,Chaitaly Nagy,Pune,Maharashtra,Medium Value,422,1,19271.12,1,1,1,111,Hibernating / Lost
+49,Aadi Naik,Kolkata,West Bengal,Medium Value,527,5,19217.1,1,1,1,111,Hibernating / Lost
+427,Janaki Puri,Hyderabad,Telangana,Medium Value,221,3,19189.38,1,1,1,111,Hibernating / Lost
+6,Yashawini Bala,Kolkata,West Bengal,Medium Value,542,3,19170.1,1,1,1,111,Hibernating / Lost
+94,Yutika Mutti,Delhi,Delhi,Medium Value,22,6,17996.04,4,2,1,421,Recent Promising
+531,Zaid Wason,Hyderabad,Telangana,Medium Value,41,3,16966.73,3,1,1,311,Needs Attention
+362,Nihal Kant,Mumbai,Maharashtra,Medium Value,99,1,16579.14,2,1,1,211,Hibernating / Lost
+964,Aadi Sangha,Pune,Maharashtra,Medium Value,136,1,16202.31,2,1,1,211,Hibernating / Lost
+321,Bakhshi Keer,Hyderabad,Telangana,Medium Value,13,1,16184.68,4,1,1,411,Recent Promising
+523,Anjali Mangat,Visakhapatnam,Andhra Pradesh,Medium Value,32,1,16145.01,3,1,1,311,Needs Attention
+397,Sai Sandhu,Delhi,Delhi,Medium Value,267,1,15958.73,1,1,1,111,Hibernating / Lost
+553,Arunima Narula,Kolkata,West Bengal,Medium Value,160,1,15805.63,2,1,1,211,Hibernating / Lost
+181,Aarush Pandey,Hyderabad,Telangana,Medium Value,423,1,15516.25,1,1,1,111,Hibernating / Lost
+597,Gavin Dayal,Delhi,Delhi,Medium Value,84,1,15113.93,2,1,1,211,Hibernating / Lost
+330,Harita Brar,Hyderabad,Telangana,Low Value,456,3,14610.04,1,1,1,111,Hibernating / Lost
+776,Jagvi Gupta,Delhi,Delhi,Low Value,46,5,14600.64,3,1,1,311,Needs Attention
+732,Rudra Kumar,Pune,Maharashtra,Low Value,69,1,14491.49,2,1,1,211,Hibernating / Lost
+5,Chakradhar Kamdar,Bengaluru,Karnataka,Low Value,154,1,14155.06,2,1,1,211,Hibernating / Lost
+84,Vasana Mangal,Kolkata,West Bengal,Low Value,275,1,13917.05,1,1,1,111,Hibernating / Lost
+790,Jason Tata,Kolkata,West Bengal,Low Value,34,1,13662.69,3,1,1,311,Needs Attention
+618,Dhruv Prabhakar,Pune,Maharashtra,Low Value,168,1,13559.1,2,1,1,211,Hibernating / Lost
+512,Charan Varty,Chennai,Tamil Nadu,Low Value,6,1,13552.02,5,1,1,511,Recent Promising
+411,Chaman Chander,Delhi,Delhi,Low Value,361,1,13359.02,1,1,1,111,Hibernating / Lost
+855,Brinda Patel,Hyderabad,Telangana,Low Value,47,4,13153.17,3,1,1,311,Needs Attention
+614,Gaurangi Sarraf,Bengaluru,Karnataka,Low Value,413,1,12832.48,1,1,1,111,Hibernating / Lost
+245,Lucky Singh,Bengaluru,Karnataka,Low Value,518,1,12793.42,1,1,1,111,Hibernating / Lost
+791,Pahal Kurian,Pune,Maharashtra,Low Value,66,1,12550.72,2,1,1,211,Hibernating / Lost
+56,Siddharth Kakar,Chennai,Tamil Nadu,Low Value,240,1,12549.04,1,1,1,111,Hibernating / Lost
+267,Bimala Bhasin,Delhi,Delhi,Low Value,24,3,12390.38,4,1,1,411,Recent Promising
+384,Eiravati Zachariah,Hyderabad,Telangana,Low Value,119,1,12339.94,2,1,1,211,Hibernating / Lost
+243,Avi Master,Delhi,Delhi,Low Value,476,1,12146.33,1,1,1,111,Hibernating / Lost
+780,Viraj Walla,Bengaluru,Karnataka,Low Value,97,1,11702.74,2,1,1,211,Hibernating / Lost
+355,Faqid Dhaliwal,Mumbai,Maharashtra,Low Value,226,1,11690.35,1,1,1,111,Hibernating / Lost
+778,Harsh Ranganathan,Chennai,Tamil Nadu,Low Value,42,1,11441.07,3,1,1,311,Needs Attention
+80,Fiyaz Ray,Pune,Maharashtra,Low Value,281,1,11398.45,1,1,1,111,Hibernating / Lost
+848,Rishi Chad,Chennai,Tamil Nadu,Low Value,155,1,10727.4,2,1,1,211,Hibernating / Lost
+758,Indrajit Sachdev,Hyderabad,Telangana,Low Value,35,1,10630.29,3,1,1,311,Needs Attention
+603,Guneet Maharaj,Bengaluru,Karnataka,Low Value,185,1,10307.75,2,1,1,211,Hibernating / Lost
+788,Faraj Hayre,Bengaluru,Karnataka,Low Value,24,1,10265.21,4,1,1,411,Recent Promising
+120,Jeet Chauhan,Mumbai,Maharashtra,Low Value,653,1,9366.23,1,1,1,111,Hibernating / Lost
+727,Ishanvi Suresh,Chennai,Tamil Nadu,Low Value,36,1,9305.37,3,1,1,311,Needs Attention
+479,Pavani Chad,Kolkata,West Bengal,Low Value,84,2,9277.86,2,1,1,211,Hibernating / Lost
+203,Deepa Gade,Kolkata,West Bengal,Low Value,988,1,9268.85,1,1,1,111,Hibernating / Lost
+19,Kamala Chaudhuri,Hyderabad,Telangana,Low Value,858,1,9234.84,1,1,1,111,Hibernating / Lost
+47,Zehaan Issac,Bengaluru,Karnataka,Low Value,264,2,9145.27,1,1,1,111,Hibernating / Lost
+320,Yagnesh Banik,Hyderabad,Telangana,Low Value,349,1,9117.45,1,1,1,111,Hibernating / Lost
+929,Amruta Kannan,Chennai,Tamil Nadu,Low Value,38,1,9054.12,3,1,1,311,Needs Attention
+170,Manya Verma,Bengaluru,Karnataka,Low Value,184,1,8824.14,2,1,1,211,Hibernating / Lost
+32,Veer Dhar,Bengaluru,Karnataka,Low Value,427,1,8519.6,1,1,1,111,Hibernating / Lost
+133,Akshay D’Alia,Delhi,Delhi,Low Value,32,2,8417.6,3,1,1,311,Needs Attention
+602,Meghana Brar,Visakhapatnam,Andhra Pradesh,Low Value,647,1,8345.59,1,1,1,111,Hibernating / Lost
+719,Vrishti Yogi,Hyderabad,Telangana,Low Value,14,1,8057.56,4,1,1,411,Recent Promising
+45,Zashil Gokhale,Hyderabad,Telangana,Low Value,481,1,7922.56,1,1,1,111,Hibernating / Lost
+29,Bachittar Kakar,Bengaluru,Karnataka,Low Value,484,1,7834.9,1,1,1,111,Hibernating / Lost
+373,Vamakshi Keer,Pune,Maharashtra,Low Value,770,1,7820.16,1,1,1,111,Hibernating / Lost
+44,Utkarsh Aggarwal,Mumbai,Maharashtra,Low Value,432,1,7786.92,1,1,1,111,Hibernating / Lost
+710,Advay Lal,Chennai,Tamil Nadu,Low Value,54,1,7351.26,3,1,1,311,Needs Attention
+109,Kevin Tiwari,Kolkata,West Bengal,Low Value,654,1,7284.01,1,1,1,111,Hibernating / Lost
+996,Dominic Ram,Kolkata,West Bengal,Low Value,24,1,7279.24,4,1,1,411,Recent Promising
+251,Max Chada,Ahmedabad,Gujarat,Low Value,384,1,6948.67,1,1,1,111,Hibernating / Lost
+550,Nilima Varma,Mumbai,Maharashtra,Low Value,224,1,6494.51,1,1,1,111,Hibernating / Lost
+172,Balvan Mangal,Bengaluru,Karnataka,Low Value,477,1,6190.72,1,1,1,111,Hibernating / Lost
+146,Ucchal Raghavan,Hyderabad,Telangana,Low Value,379,1,5895.9,1,1,1,111,Hibernating / Lost
+599,Yochana Dua,Pune,Maharashtra,Low Value,321,2,5823.69,1,1,1,111,Hibernating / Lost
+973,Upkaar Venkataraman,Visakhapatnam,Andhra Pradesh,Low Value,17,1,5651.59,4,1,1,411,Recent Promising
+274,Jyoti Bail,Ahmedabad,Gujarat,Low Value,88,1,5233.59,2,1,1,211,Hibernating / Lost
+257,Jagvi Lalla,Delhi,Delhi,Low Value,362,1,5188.25,1,1,1,111,Hibernating / Lost
+930,Amol Maharaj,Kolkata,West Bengal,Low Value,16,1,5129.23,4,1,1,411,Recent Promising
+530,Vasudha Bhatnagar,Visakhapatnam,Andhra Pradesh,Low Value,275,1,5106.83,1,1,1,111,Hibernating / Lost
+130,Nitesh Mallick,Pune,Maharashtra,Low Value,422,1,4996.48,1,1,1,111,Hibernating / Lost
+653,Dayamai Saha,Visakhapatnam,Andhra Pradesh,Low Value,369,1,4962.04,1,1,1,111,Hibernating / Lost
+803,Samesh Arora,Chennai,Tamil Nadu,Low Value,84,1,4672.23,2,1,1,211,Hibernating / Lost
+408,Unni Munshi,Hyderabad,Telangana,Low Value,62,1,4621.76,2,1,1,211,Hibernating / Lost
+904,Jalsa Jha,Vijayawada,Andhra Pradesh,Low Value,52,1,4571.85,3,1,1,311,Needs Attention
+573,Reva Prabhu,Delhi,Delhi,Low Value,276,1,4554.0,1,1,1,111,Hibernating / Lost
+354,Pallavi Contractor,Hyderabad,Telangana,Low Value,127,1,4455.3,2,1,1,211,Hibernating / Lost
+275,Krish Baria,Vijayawada,Andhra Pradesh,Low Value,788,1,4405.2,1,1,1,111,Hibernating / Lost
+38,Faraj Dutta,Visakhapatnam,Andhra Pradesh,Low Value,808,1,3947.72,1,1,1,111,Hibernating / Lost
+809,Jonathan Pandya,Delhi,Delhi,Low Value,233,1,3916.45,1,1,1,111,Hibernating / Lost
+361,Jackson Sinha,Bengaluru,Karnataka,Low Value,256,1,3826.0,1,1,1,111,Hibernating / Lost
+934,Qadim Barman,Hyderabad,Telangana,Low Value,60,1,3665.75,2,1,1,211,Hibernating / Lost
+813,Faris Balay,Ahmedabad,Gujarat,Low Value,96,1,3548.95,2,1,1,211,Hibernating / Lost
+12,Ranveer Chatterjee,Hyderabad,Telangana,Low Value,495,1,3127.9,1,1,1,111,Hibernating / Lost
+832,Laban Seshadri,Delhi,Delhi,Low Value,25,1,3060.53,4,1,1,411,Recent Promising
+395,Matthew Shanker,Hyderabad,Telangana,Low Value,32,1,2963.94,3,1,1,311,Needs Attention
+598,Yashasvi Bhakta,Pune,Maharashtra,Low Value,62,1,2870.29,2,1,1,211,Hibernating / Lost
+613,Vasana Bora,Delhi,Delhi,Low Value,421,1,2762.72,1,1,1,111,Hibernating / Lost
+867,Meera Ramaswamy,Pune,Maharashtra,Low Value,89,1,2649.61,2,1,1,211,Hibernating / Lost
+993,Reyansh Chowdhury,Chennai,Tamil Nadu,Low Value,67,1,2571.75,2,1,1,211,Hibernating / Lost
+227,Jai Soni,Chennai,Tamil Nadu,Low Value,300,1,2064.64,1,1,1,111,Hibernating / Lost
+185,Ayush Ramachandran,Mumbai,Maharashtra,Low Value,1067,1,2032.45,1,1,1,111,Hibernating / Lost
+609,Libni Kade,Vijayawada,Andhra Pradesh,Low Value,69,1,2017.06,2,1,1,211,Hibernating / Lost
+730,Vedant Bhardwaj,Hyderabad,Telangana,Low Value,237,1,1980.93,1,1,1,111,Hibernating / Lost
+344,Jyoti Pandey,Delhi,Delhi,Low Value,451,1,1964.33,1,1,1,111,Hibernating / Lost
+81,Vasana Kala,Delhi,Delhi,Low Value,410,1,1877.08,1,1,1,111,Hibernating / Lost
+286,Aadi Shere,Hyderabad,Telangana,Low Value,22,1,1614.54,4,1,1,411,Recent Promising
+4,Udyati Balay,Hyderabad,Telangana,Low Value,1014,1,1581.74,1,1,1,111,Hibernating / Lost
+341,Manbir Merchant,Chennai,Tamil Nadu,Low Value,1012,1,1423.65,1,1,1,111,Hibernating / Lost
+671,Neha Mani,Delhi,Delhi,Low Value,413,1,1364.28,1,1,1,111,Hibernating / Lost
+933,Dakshesh Loyal,Chennai,Tamil Nadu,Low Value,77,1,1137.78,2,1,1,211,Hibernating / Lost
+474,Chakradev Tripathi,Chennai,Tamil Nadu,Low Value,254,1,1135.54,1,1,1,111,Hibernating / Lost
+230,Tanmayi Kohli,Chennai,Tamil Nadu,Low Value,43,1,528.29,3,1,1,311,Needs Attention
+352,Zashil Mahajan,Mumbai,Maharashtra,Low Value,958,1,0.0,1,1,1,111,Hibernating / Lost
+669,Wyatt Handa,Mumbai,Maharashtra,Low Value,816,1,0.0,1,1,1,111,Hibernating / Lost

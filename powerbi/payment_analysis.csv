@@ -1,0 +1,7 @@
+payment_method,total_attempts,successful_payments,failed_payments,pending_payments,failure_rate_pct,total_settled_amount
+UPI,4399,3880.0,455.0,64.0,10.34,69079174.84
+Credit Card,2041,1831.0,193.0,17.0,9.46,32289932.72
+Debit Card,1515,1345.0,145.0,25.0,9.57,24322760.5
+Cash on Delivery,1451,1146.0,151.0,154.0,10.41,19915336.46
+Wallet,623,558.0,57.0,8.0,9.15,10409755.2
+Net Banking,503,449.0,44.0,10.0,8.75,8736562.71

@@ -1,0 +1,1001 @@
+customer_id,customer_name,email,phone,gender,city,state,registration_date,total_orders,gross_merchandise_spend,total_refunds,lifetime_net_spend,avg_order_value,first_order_date,last_order_date,customer_segment
+261,Wahab Manne,wahab.manne261@yahoo.co.in,+91-9714792641,Male,Hyderabad,Telangana,2023-05-25,36,867150.05,14920.19,852229.86,23673.05,2023-07-04,2025-12-18,High Value
+564,Parth Sekhon,parth.sekhon564@icloud.com,+91-9906425007,Male,Chennai,Tamil Nadu,2024-10-15,28,836259.36,369.78,835889.58,29853.2,2024-11-08,2025-12-18,High Value
+153,Brijesh Mander,brijesh.mander153@icloud.com,+91-9397721596,Male,Vijayawada,Andhra Pradesh,2022-08-14,26,837075.53,10436.49,826639.04,31793.81,2023-01-25,2025-12-17,High Value
+53,Xavier Biswas,xavier.biswas53@gmail.com,+91-9380477683,Male,Delhi,Delhi,2022-08-31,41,807301.12,2965.68,804335.44,19617.94,2023-02-19,2025-12-10,High Value
+659,Amol Choudhary,amol.choudhary659@outlook.com,+91-7964926282,Male,Pune,Maharashtra,2024-09-22,32,731067.11,0.0,731067.11,22845.85,2024-10-03,2025-12-30,High Value
+228,Yatan Sem,yatan.sem228@gmail.com,+91-8668503222,Male,Mumbai,Maharashtra,2022-12-05,27,735528.85,4743.84,730785.01,27066.11,2023-02-20,2025-11-02,High Value
+404,Ishwar Kale,ishwar.kale404@gmail.com,+91-6588764892,Other,Mumbai,Maharashtra,2024-12-05,33,708289.91,0.0,708289.91,21463.33,2024-12-09,2025-12-20,High Value
+444,Eiravati Rai,eiravati.rai444@rediffmail.com,+91-8455589390,Female,Bengaluru,Karnataka,2023-09-18,26,668317.08,0.0,668317.08,25704.5,2023-12-20,2025-12-18,High Value
+627,Zaid Morar,zaid.morar627@outlook.com,+91-7487580021,Male,Delhi,Delhi,2024-07-03,24,668495.54,1049.95,667445.59,27810.23,2024-10-07,2025-12-14,High Value
+459,Dakshesh Wali,dakshesh.wali459@gmail.com,+91-6978755907,Male,Mumbai,Maharashtra,2024-12-17,30,657958.65,7770.32,650188.33,21672.94,2024-12-25,2025-12-19,High Value
+903,Pushti Ramachandran,pushti.ramachandran903@rediffmail.com,+91-8694762662,Other,Bengaluru,Karnataka,2025-07-28,34,655161.72,6927.74,648233.98,19065.71,2025-07-30,2025-12-31,High Value
+651,Yash Mistry,yash.mistry651@outlook.com,+91-6989328868,Male,Hyderabad,Telangana,2023-07-13,35,635480.63,5174.46,630306.17,18008.75,2023-10-05,2025-12-31,High Value
+202,Raksha Ganesh,raksha.ganesh202@yahoo.co.in,+91-7828326405,Female,Vijayawada,Andhra Pradesh,2023-03-20,45,624573.79,16831.93,607741.86,13505.37,2023-04-03,2025-12-16,High Value
+393,Darika Seth,darika.seth393@yahoo.co.in,+91-6514341484,Female,Bengaluru,Karnataka,2023-10-24,23,605259.72,4414.87,600844.85,26123.69,2024-01-08,2025-12-08,High Value
+108,Henry Oza,henry.oza108@gmail.com,+91-9563887247,Male,Mumbai,Maharashtra,2023-06-12,31,599719.64,1143.4,598576.24,19308.91,2023-07-29,2025-12-30,High Value
+134,Pranav Lanka,pranav.lanka134@outlook.com,+91-6841218491,Prefer not to say,Mumbai,Maharashtra,2022-10-07,36,598941.43,4234.61,594706.82,16519.63,2023-01-02,2025-11-20,High Value
+842,Dalaja Deo,dalaja.deo842@gmail.com,+91-6147485372,Female,Vijayawada,Andhra Pradesh,2025-01-21,27,597132.42,2633.1,594499.32,22018.49,2025-01-30,2025-12-17,High Value
+140,Guneet Patla,guneet.patla140@yahoo.co.in,+91-8944511703,Male,Ahmedabad,Gujarat,2023-03-04,29,588426.6,157.67,588268.93,20285.14,2023-03-09,2025-11-01,High Value
+46,Chatresh Misra,chatresh.misra46@gmail.com,+91-7725464884,Male,Hyderabad,Telangana,2023-06-23,26,590623.18,2539.05,588084.13,22618.62,2023-07-01,2025-11-15,High Value
+784,Nathaniel Jani,nathaniel.jani784@gmail.com,+91-7758245742,Male,Ahmedabad,Gujarat,2025-01-28,28,584338.29,518.95,583819.34,20850.69,2025-02-01,2025-12-19,High Value
+555,Ryan Sarraf,ryan.sarraf555@gmail.com,+91-8952781636,Male,Delhi,Delhi,2024-03-14,26,583124.03,432.32,582691.71,22411.22,2024-04-12,2025-12-27,High Value
+706,Waida Naik,waida.naik706@outlook.com,+91-8561778017,Female,Chennai,Tamil Nadu,2023-11-26,28,582787.0,5461.47,577325.53,20618.77,2023-12-07,2025-12-07,High Value
+429,Qasim Muni,qasim.muni429@icloud.com,+91-8777267364,Male,Vijayawada,Andhra Pradesh,2023-07-20,37,575754.41,2185.52,573568.89,15501.86,2023-08-19,2025-12-19,High Value
+150,Ekanta Shroff,ekanta.shroff150@outlook.com,+91-7165015165,Prefer not to say,Bengaluru,Karnataka,2022-12-21,20,586354.48,15833.55,570520.93,28526.05,2023-01-05,2025-12-18,High Value
+711,Radha Keer,radha.keer711@outlook.com,+91-9838886075,Female,Hyderabad,Telangana,2024-10-31,25,569811.12,0.0,569811.12,22792.44,2024-11-07,2025-11-24,High Value
+540,Anya Ram,anya.ram540@yahoo.co.in,+91-6355116198,Female,Pune,Maharashtra,2024-12-05,30,584190.75,15190.01,569000.74,18966.69,2025-01-15,2025-12-21,High Value
+845,Agastya Chakraborty,agastya.chakraborty845@outlook.com,+91-8855167444,Male,Kolkata,West Bengal,2025-08-24,19,566224.15,2584.19,563639.96,29665.26,2025-08-28,2025-12-16,High Value
+949,Jatin Ramaswamy,jatin.ramaswamy949@rediffmail.com,+91-7586686097,Male,Pune,Maharashtra,2025-01-15,32,552995.53,0.0,552995.53,17281.11,2025-01-27,2025-12-23,High Value
+487,Jonathan Doctor,jonathan.doctor487@icloud.com,+91-8829835592,Male,Chennai,Tamil Nadu,2024-06-08,30,588366.97,38809.12,549557.85,18318.6,2024-08-05,2025-12-23,High Value
+644,Yamini Baria,yamini.baria644@rediffmail.com,+91-8382372922,Female,Mumbai,Maharashtra,2023-09-20,26,545348.23,0.0,545348.23,20974.93,2023-09-30,2025-12-28,High Value
+766,Netra Dhawan,netra.dhawan766@yahoo.co.in,+91-8688355778,Female,Vijayawada,Andhra Pradesh,2025-03-23,11,537756.79,0.0,537756.79,48886.98,2025-04-02,2025-12-05,High Value
+511,Atharv Srivastava,atharv.srivastava511@gmail.com,+91-7975061242,Male,Bengaluru,Karnataka,2024-06-15,23,537177.54,961.59,536215.95,23313.74,2024-08-08,2025-12-25,High Value
+437,Meghana Sur,meghana.sur437@gmail.com,+91-7759422189,Female,Kolkata,West Bengal,2024-01-23,29,552615.78,18518.28,534097.5,18417.16,2024-05-15,2025-11-29,High Value
+21,Rajata Gaba,rajata.gaba21@icloud.com,+91-8237859287,Female,Delhi,Delhi,2023-05-04,31,531740.7,3250.66,528490.04,17048.07,2023-06-23,2025-12-05,High Value
+565,Patrick Saran,patrick.saran565@gmail.com,+91-8879095530,Male,Visakhapatnam,Andhra Pradesh,2024-11-10,27,562176.73,42147.64,520029.09,19260.34,2024-11-14,2025-11-24,High Value
+626,Zaid Varma,zaid.varma626@gmail.com,+91-8164463569,Male,Kolkata,West Bengal,2024-02-06,23,519112.45,1877.83,517234.62,22488.46,2024-03-09,2025-12-14,High Value
+914,Daniel Khare,daniel.khare914@outlook.com,+91-6575191040,Male,Hyderabad,Telangana,2025-08-24,23,522714.75,7673.89,515040.86,22393.08,2025-08-27,2025-12-25,High Value
+882,Tanveer Cherian,tanveer.cherian882@icloud.com,+91-9378675934,Male,Delhi,Delhi,2025-03-25,30,513144.86,1761.86,511383.0,17046.1,2025-03-26,2025-12-29,High Value
+439,Rudra Bhakta,rudra.bhakta439@icloud.com,+91-7177880216,Male,Chennai,Tamil Nadu,2024-07-17,27,519134.21,9263.73,509870.48,18884.09,2024-12-17,2025-12-15,High Value
+760,Harita Sane,harita.sane760@icloud.com,+91-9911472797,Female,Delhi,Delhi,2025-08-27,26,525921.61,16060.01,509861.6,19610.06,2025-08-28,2025-12-14,High Value
+503,Tripti Patla,tripti.patla503@icloud.com,+91-8549710722,Female,Delhi,Delhi,2023-10-16,32,518898.2,11542.82,507355.38,15854.86,2023-11-12,2025-12-17,High Value
+432,Chaitaly Magar,chaitaly.magar432@yahoo.co.in,+91-8207518427,Female,Chennai,Tamil Nadu,2024-03-10,20,510068.65,2769.82,507298.83,25364.94,2024-03-20,2025-12-01,High Value
+254,Umang Savant,umang.savant254@gmail.com,+91-6500718660,Male,Delhi,Delhi,2022-11-21,19,507882.22,632.42,507249.8,26697.36,2023-05-24,2025-11-25,High Value
+946,Ekansh Sabharwal,ekansh.sabharwal946@gmail.com,+91-8419355409,Male,Kolkata,West Bengal,2025-04-18,26,512366.02,6291.97,506074.05,19464.39,2025-04-23,2025-12-31,High Value
+405,Upkaar Kari,upkaar.kari405@yahoo.co.in,+91-7930355646,Male,Ahmedabad,Gujarat,2023-10-14,25,507234.9,2566.77,504668.13,20186.73,2023-11-13,2025-11-12,High Value
+64,Amol Narayanan,amol.narayanan64@yahoo.co.in,+91-8804436922,Male,Hyderabad,Telangana,2023-05-19,25,547533.17,45038.57,502494.6,20099.78,2023-05-31,2025-12-27,High Value
+818,Noah Chandran,noah.chandran818@gmail.com,+91-6763971973,Male,Bengaluru,Karnataka,2025-01-24,31,506742.9,16043.48,490699.42,15829.01,2025-01-28,2025-12-31,High Value
+921,Maanas Dey,maanas.dey921@gmail.com,+91-7222912620,Male,Bengaluru,Karnataka,2025-06-22,33,502893.87,12287.56,490606.31,14866.86,2025-07-02,2025-12-10,High Value
+958,Jagvi Talwar,jagvi.talwar958@outlook.com,+91-8549179485,Female,Mumbai,Maharashtra,2025-04-03,31,499263.4,10894.82,488368.58,15753.83,2025-04-04,2025-11-15,High Value
+871,Bakhshi Rege,bakhshi.rege871@icloud.com,+91-9815934958,Male,Mumbai,Maharashtra,2025-10-21,23,478757.17,1900.99,476856.18,20732.88,2025-10-22,2025-12-22,High Value
+557,Yuvraj Pillai,yuvraj.pillai557@gmail.com,+91-9911706504,Male,Chennai,Tamil Nadu,2023-08-16,30,484299.96,8570.95,475729.01,15857.63,2023-08-18,2025-12-11,High Value
+628,Advay Chana,advay.chana628@rediffmail.com,+91-9476980538,Male,Delhi,Delhi,2024-01-20,22,472978.92,0.0,472978.92,21499.04,2024-04-10,2025-12-15,High Value
+838,Ranveer Dube,ranveer.dube838@rediffmail.com,+91-6549064417,Male,Pune,Maharashtra,2025-03-29,28,499708.26,29641.15,470067.11,16788.11,2025-04-02,2025-12-28,High Value
+346,Ekapad Chatterjee,ekapad.chatterjee346@yahoo.co.in,+91-6947264726,Male,Hyderabad,Telangana,2023-03-05,32,471384.31,2769.46,468614.85,14644.21,2023-04-24,2025-11-17,High Value
+850,Ranveer Gara,ranveer.gara850@icloud.com,+91-9702109541,Male,Hyderabad,Telangana,2025-04-15,11,459440.58,2385.14,457055.44,41550.49,2025-05-11,2025-11-02,High Value
+733,Ikbal Bora,ikbal.bora733@yahoo.co.in,+91-9845841941,Male,Mumbai,Maharashtra,2025-05-21,26,456594.71,1383.71,455211.0,17508.12,2025-05-26,2025-12-04,High Value
+241,Hemal Mittal,hemal.mittal241@icloud.com,+91-7705180256,Female,Kolkata,West Bengal,2022-06-22,21,456993.86,3184.6,453809.26,21609.96,2023-01-08,2025-11-19,High Value
+434,Timothy Sachdeva,timothy.sachdeva434@icloud.com,+91-7965661638,Male,Ahmedabad,Gujarat,2024-07-02,22,453958.45,1986.58,451971.87,20544.18,2024-07-13,2025-12-19,High Value
+578,Rishi Dalal,rishi.dalal578@outlook.com,+91-8504435133,Male,Mumbai,Maharashtra,2024-07-22,27,443092.42,165.35,442927.07,16404.71,2024-07-23,2025-11-19,High Value
+89,Farhan Bhandari,farhan.bhandari89@icloud.com,+91-7696776072,Male,Delhi,Delhi,2022-06-06,24,445251.06,13598.14,431652.92,17985.54,2023-08-25,2025-11-13,High Value
+821,Baljiwan Mand,baljiwan.mand821@outlook.com,+91-6448144622,Male,Vijayawada,Andhra Pradesh,2025-03-03,29,432859.0,7247.05,425611.95,14676.27,2025-03-04,2025-12-29,High Value
+360,Quincy Chokshi,quincy.chokshi360@rediffmail.com,+91-8973744799,Male,Ahmedabad,Gujarat,2025-11-15,27,428659.09,3203.72,425455.37,15757.61,2025-11-16,2025-12-28,High Value
+1,Dayita Bakshi,dayita.bakshi1@gmail.com,+91-7362950628,Female,Hyderabad,Telangana,2022-09-23,12,425051.93,3389.66,421662.27,35138.52,2023-01-19,2025-12-05,High Value
+923,Avi Parmer,avi.parmer923@rediffmail.com,+91-7714758692,Male,Kolkata,West Bengal,2025-02-20,12,417389.8,0.0,417389.8,34782.48,2025-03-02,2025-11-10,High Value
+999,Adweta Bir,adweta.bir999@outlook.com,+91-6608242781,Female,Delhi,Delhi,2025-03-01,26,417550.06,197.19,417352.87,16052.03,2025-03-08,2025-12-30,High Value
+269,David Sidhu,david.sidhu269@outlook.com,+91-6329766590,Male,Kolkata,West Bengal,2022-09-12,14,416342.07,0.0,416342.07,29738.72,2023-01-16,2025-04-10,High Value
+989,Lucky Bala,lucky.bala989@yahoo.co.in,+91-9902116616,Male,Bengaluru,Karnataka,2025-11-06,30,408252.93,0.0,408252.93,13608.43,2025-11-11,2025-12-31,High Value
+482,Fariq Patla,fariq.patla482@outlook.com,+91-7804503060,Male,Bengaluru,Karnataka,2024-05-01,16,418947.0,12821.72,406125.28,25382.83,2024-05-14,2025-12-27,High Value
+981,Zilmil Anand,zilmil.anand981@icloud.com,+91-8566117682,Female,Mumbai,Maharashtra,2025-11-19,13,404656.48,2776.62,401879.86,30913.84,2025-11-20,2025-12-28,High Value
+568,Fariq Balasubramanian,fariq.balasubramanian568@yahoo.co.in,+91-6397082704,Male,Hyderabad,Telangana,2024-07-03,20,410622.94,8902.42,401720.52,20086.03,2024-07-10,2025-11-04,High Value
+142,Naksh Dash,naksh.dash142@gmail.com,+91-6180852074,Male,Pune,Maharashtra,2022-08-12,30,398511.18,6479.98,392031.2,13067.71,2023-04-25,2025-12-13,High Value
+222,Widisha Kala,widisha.kala222@outlook.com,+91-9880697625,Female,Hyderabad,Telangana,2023-01-04,23,433844.82,42304.23,391540.59,17023.5,2023-01-29,2025-12-24,High Value
+543,Damini Natarajan,damini.natarajan543@outlook.com,+91-8933381221,Female,Bengaluru,Karnataka,2024-01-15,29,397612.21,11210.41,386401.8,13324.2,2024-02-17,2025-12-05,High Value
+242,Edhitha Mahal,edhitha.mahal242@icloud.com,+91-7799145494,Female,Pune,Maharashtra,2022-09-16,26,495704.93,110515.46,385339.47,14820.75,2023-01-13,2025-11-25,High Value
+747,Prisha Dubey,prisha.dubey747@outlook.com,+91-9391518128,Female,Hyderabad,Telangana,2025-07-31,24,395111.37,10792.41,384318.96,16013.29,2025-08-01,2025-12-28,High Value
+755,Zayan Mann,zayan.mann755@yahoo.co.in,+91-7222900917,Male,Visakhapatnam,Andhra Pradesh,2025-01-08,26,439053.56,55569.52,383484.04,14749.39,2025-02-23,2025-12-20,High Value
+830,Vincent Borra,vincent.borra830@rediffmail.com,+91-6289326260,Other,Chennai,Tamil Nadu,2025-03-23,18,389380.67,8026.75,381353.92,21186.33,2025-05-11,2025-12-30,High Value
+253,Isaiah Virk,isaiah.virk253@icloud.com,+91-6920772671,Male,Bengaluru,Karnataka,2023-03-09,21,417334.32,36470.56,380863.76,18136.37,2023-10-15,2025-12-05,High Value
+548,Nandini Jaggi,nandini.jaggi548@rediffmail.com,+91-9475168561,Female,Ahmedabad,Gujarat,2024-02-12,14,382059.51,2742.61,379316.9,27094.06,2024-02-20,2025-12-17,High Value
+977,Rehaan Chakraborty,rehaan.chakraborty977@yahoo.co.in,+91-8927723397,Male,Hyderabad,Telangana,2025-07-24,25,377888.07,0.0,377888.07,15115.52,2025-08-03,2025-12-28,High Value
+413,Ayushman Narayan,ayushman.narayan413@gmail.com,+91-7101569849,Male,Kolkata,West Bengal,2025-07-18,35,376890.36,0.0,376890.36,10768.3,2025-07-31,2025-12-29,High Value
+978,Charan Munshi,charan.munshi978@rediffmail.com,+91-7794891350,Male,Hyderabad,Telangana,2025-03-20,10,381248.95,5026.2,376372.75,37637.28,2025-06-07,2025-12-06,High Value
+728,Udant Bhakta,udant.bhakta728@icloud.com,+91-9362758762,Male,Bengaluru,Karnataka,2025-10-08,26,388997.86,15170.16,373827.7,14377.99,2025-10-12,2025-12-31,High Value
+79,Abhimanyu Chander,abhimanyu.chander79@yahoo.co.in,+91-8121882877,Male,Hyderabad,Telangana,2023-04-15,25,418601.25,46236.26,372364.99,14894.6,2023-05-16,2025-11-09,High Value
+300,Girish Trivedi,girish.trivedi300@icloud.com,+91-7354373770,Male,Ahmedabad,Gujarat,2022-11-02,20,372230.32,3524.28,368706.04,18435.3,2023-02-09,2025-10-01,High Value
+509,Zarna Sahota,zarna.sahota509@outlook.com,+91-7960707259,Female,Mumbai,Maharashtra,2024-05-16,26,369197.49,1667.25,367530.24,14135.78,2024-05-21,2025-11-25,High Value
+502,Fitan Sarma,fitan.sarma502@yahoo.co.in,+91-8846456758,Male,Bengaluru,Karnataka,2023-07-10,27,366784.55,0.0,366784.55,13584.61,2023-09-02,2025-12-09,High Value
+722,Zarna Pathak,zarna.pathak722@gmail.com,+91-9222583664,Female,Chennai,Tamil Nadu,2025-08-19,10,364187.05,0.0,364187.05,36418.71,2025-08-20,2025-11-30,High Value
+754,Ikbal Bhalla,ikbal.bhalla754@yahoo.co.in,+91-7397050178,Male,Bengaluru,Karnataka,2025-09-30,16,365121.64,3542.19,361579.45,22598.72,2025-10-05,2025-12-18,High Value
+518,Rudra Thakkar,rudra.thakkar518@icloud.com,+91-9112503578,Male,Delhi,Delhi,2023-12-08,30,363357.89,4363.12,358994.77,11966.49,2023-12-24,2025-12-30,High Value
+11,Pahal Chaudry,pahal.chaudry11@outlook.com,+91-6387484583,Female,Bengaluru,Karnataka,2022-07-04,23,378746.05,23194.89,355551.16,15458.75,2023-04-28,2025-11-30,High Value
+906,Idika Pau,idika.pau906@yahoo.co.in,+91-9490530625,Female,Mumbai,Maharashtra,2025-04-12,11,355280.25,0.0,355280.25,32298.2,2025-04-19,2025-04-30,High Value
+592,Mohammed Rao,mohammed.rao592@rediffmail.com,+91-7732485566,Male,Mumbai,Maharashtra,2023-10-09,19,365015.83,10329.13,354686.7,18667.72,2023-10-17,2025-12-25,High Value
+191,Sachi Narang,sachi.narang191@rediffmail.com,+91-6931575232,Female,Chennai,Tamil Nadu,2022-11-21,26,358292.13,4004.5,354287.63,13626.45,2023-02-12,2025-12-19,High Value
+657,Wakeeta Garde,wakeeta.garde657@outlook.com,+91-9367063493,Female,Delhi,Delhi,2023-12-09,27,379406.2,26457.85,352948.35,13072.16,2023-12-25,2025-12-14,High Value
+792,Xalak Sharma,xalak.sharma792@yahoo.co.in,+91-8720362276,Female,Hyderabad,Telangana,2025-06-26,23,378143.04,26165.37,351977.67,15303.38,2025-07-13,2025-12-28,High Value
+497,Brinda Merchant,brinda.merchant497@outlook.com,+91-7589547144,Female,Delhi,Delhi,2024-12-14,9,347308.33,0.0,347308.33,38589.81,2025-01-14,2025-12-23,High Value
+839,Nitara Patel,nitara.patel839@icloud.com,+91-8720753175,Female,Kolkata,West Bengal,2025-10-11,10,349051.64,2022.55,347029.09,34702.91,2025-10-18,2025-12-10,High Value
+979,Netra Devan,netra.devan979@outlook.com,+91-8485520835,Female,Kolkata,West Bengal,2025-02-19,30,344822.04,3141.65,341680.39,11389.35,2025-02-21,2025-12-27,High Value
+465,Yatin Shetty,yatin.shetty465@icloud.com,+91-9213424523,Male,Pune,Maharashtra,2023-10-12,15,353884.82,12284.02,341600.8,22773.39,2023-12-15,2025-11-23,High Value
+467,Nakul Dora,nakul.dora467@yahoo.co.in,+91-6141642429,Male,Ahmedabad,Gujarat,2024-08-09,12,349661.06,8208.45,341452.61,28454.38,2024-12-07,2025-04-05,High Value
+183,Imaran Sura,imaran.sura183@yahoo.co.in,+91-8916274954,Male,Chennai,Tamil Nadu,2023-06-24,29,338264.64,0.0,338264.64,11664.3,2023-07-24,2025-12-19,High Value
+881,Anthony Ratta,anthony.ratta881@rediffmail.com,+91-6376930400,Male,Chennai,Tamil Nadu,2025-11-18,28,338164.41,1246.73,336917.68,12032.77,2025-11-19,2025-12-29,High Value
+82,Bhanumati Gala,bhanumati.gala82@rediffmail.com,+91-6867741192,Female,Hyderabad,Telangana,2022-09-10,13,347496.55,11908.87,335587.68,25814.44,2023-01-11,2025-04-16,High Value
+372,Qasim Kalla,qasim.kalla372@outlook.com,+91-7740871060,Male,Bengaluru,Karnataka,2023-03-03,22,339814.95,4560.5,335254.45,15238.84,2023-04-04,2025-11-11,High Value
+129,Arjun Hans,arjun.hans129@gmail.com,+91-6205702499,Prefer not to say,Chennai,Tamil Nadu,2023-06-25,12,334550.34,0.0,334550.34,27879.2,2023-09-10,2025-11-28,High Value
+938,Caleb Sarna,caleb.sarna938@gmail.com,+91-6877640817,Male,Bengaluru,Karnataka,2025-03-13,13,347494.07,13382.8,334111.27,25700.87,2025-04-18,2025-11-29,High Value
+538,Yashica Tripathi,yashica.tripathi538@yahoo.co.in,+91-7833784779,Female,Hyderabad,Telangana,2024-03-13,9,336641.36,2885.77,333755.59,37083.95,2024-09-16,2025-11-05,High Value
+581,Divya Deshmukh,divya.deshmukh581@yahoo.co.in,+91-8300688440,Female,Mumbai,Maharashtra,2023-12-09,28,335270.83,3280.24,331990.59,11856.81,2023-12-10,2025-12-18,High Value
+927,Sarthak Sawhney,sarthak.sawhney927@yahoo.co.in,+91-7954324560,Male,Chennai,Tamil Nadu,2025-02-09,20,335151.78,3223.36,331928.42,16596.42,2025-02-19,2025-12-27,High Value
+995,Abeer Patel,abeer.patel995@yahoo.co.in,+91-8893260250,Male,Vijayawada,Andhra Pradesh,2025-08-16,23,330950.81,0.0,330950.81,14389.17,2025-08-29,2025-12-24,High Value
+937,Umang Lall,umang.lall937@gmail.com,+91-7745962806,Male,Kolkata,West Bengal,2025-06-02,11,330051.46,0.0,330051.46,30004.68,2025-06-22,2025-12-13,High Value
+299,Vasatika Dhillon,vasatika.dhillon299@gmail.com,+91-8641054044,Female,Bengaluru,Karnataka,2022-10-27,16,331218.06,5409.53,325808.53,20363.03,2023-04-06,2025-12-27,High Value
+980,Ekalinga Dhar,ekalinga.dhar980@rediffmail.com,+91-6388277560,Male,Chennai,Tamil Nadu,2025-10-16,15,329855.35,4374.58,325480.77,21698.72,2025-10-28,2025-12-31,High Value
+218,Chameli Mallick,chameli.mallick218@gmail.com,+91-7316456682,Female,Pune,Maharashtra,2022-06-23,11,331521.33,6365.72,325155.61,29559.6,2023-01-01,2025-04-18,High Value
+661,Ubika Doshi,ubika.doshi661@yahoo.co.in,+91-8683708118,Female,Mumbai,Maharashtra,2024-06-21,9,328274.74,3927.87,324346.87,36038.54,2024-08-31,2025-11-19,High Value
+851,Krish Mitra,krish.mitra851@rediffmail.com,+91-8908713884,Male,Mumbai,Maharashtra,2025-04-26,12,371024.92,47296.54,323728.38,26977.37,2025-06-09,2025-12-29,High Value
+347,Anmol More,anmol.more347@icloud.com,+91-6683734594,Male,Pune,Maharashtra,2022-06-19,19,334304.35,11708.57,322595.78,16978.73,2023-03-09,2025-11-04,High Value
+869,Gautam Bala,gautam.bala869@gmail.com,+91-8726454737,Male,Bengaluru,Karnataka,2025-09-27,21,324660.86,5214.26,319446.6,15211.74,2025-10-03,2025-12-27,High Value
+448,Veda Brahmbhatt,veda.brahmbhatt448@yahoo.co.in,+91-8584566178,Female,Pune,Maharashtra,2023-09-14,9,319146.19,0.0,319146.19,35460.69,2024-06-06,2025-11-08,High Value
+204,Chatura Bal,chatura.bal204@rediffmail.com,+91-7695433590,Male,Pune,Maharashtra,2022-07-23,14,318103.52,0.0,318103.52,22721.68,2023-03-23,2025-12-19,High Value
+104,Nidhi Wadhwa,nidhi.wadhwa104@rediffmail.com,+91-9838073939,Female,Visakhapatnam,Andhra Pradesh,2022-09-28,14,318020.7,1640.82,316379.88,22598.56,2023-08-02,2025-11-09,High Value
+948,Jeet Dhingra,jeet.dhingra948@outlook.com,+91-6980727404,Male,Kolkata,West Bengal,2025-02-21,11,352386.87,39974.09,312412.78,28401.16,2025-04-29,2025-11-04,High Value
+892,Harshil Verma,harshil.verma892@yahoo.co.in,+91-8430098648,Male,Bengaluru,Karnataka,2025-03-06,10,311913.42,0.0,311913.42,31191.34,2025-03-16,2025-04-26,High Value
+862,Ekansh Mital,ekansh.mital862@yahoo.co.in,+91-8273145929,Male,Hyderabad,Telangana,2025-05-02,14,313572.03,3151.23,310420.8,22172.91,2025-05-06,2025-12-22,High Value
+593,Samesh Rout,samesh.rout593@gmail.com,+91-7742411514,Male,Bengaluru,Karnataka,2024-08-22,13,313176.71,3486.4,309690.31,23822.33,2024-09-09,2025-11-11,High Value
+388,Ojasvi Babu,ojasvi.babu388@gmail.com,+91-8572553155,Female,Pune,Maharashtra,2024-06-24,20,311643.93,2631.52,309012.41,15450.62,2024-06-30,2025-12-10,High Value
+246,Thomas Oak,thomas.oak246@outlook.com,+91-9442648079,Male,Mumbai,Maharashtra,2022-10-02,27,309097.85,1374.88,307722.97,11397.15,2023-02-03,2025-11-27,High Value
+620,Viraj Das,viraj.das620@yahoo.co.in,+91-6723852830,Male,Mumbai,Maharashtra,2023-10-12,13,307244.8,0.0,307244.8,23634.22,2024-03-23,2025-12-05,High Value
+622,Chanakya Bedi,chanakya.bedi622@yahoo.co.in,+91-6852384450,Male,Mumbai,Maharashtra,2024-07-16,7,306681.02,1822.73,304858.29,43551.18,2024-09-26,2025-12-14,High Value
+640,Logan Dani,logan.dani640@gmail.com,+91-6430570947,Male,Mumbai,Maharashtra,2024-07-09,15,309395.57,4868.19,304527.38,20301.83,2024-08-27,2025-04-23,High Value
+171,Jagdish Maharaj,jagdish.maharaj171@outlook.com,+91-7934120892,Male,Delhi,Delhi,2023-03-18,21,306879.13,3238.77,303640.36,14459.06,2023-03-25,2025-11-28,High Value
+244,Yatan Chauhan,yatan.chauhan244@rediffmail.com,+91-9839393192,Male,Hyderabad,Telangana,2022-07-01,12,303028.21,509.16,302519.05,25209.92,2023-04-23,2025-04-16,High Value
+761,Yachana Batta,yachana.batta761@rediffmail.com,+91-9589179779,Female,Chennai,Tamil Nadu,2025-06-08,19,300766.33,0.0,300766.33,15829.81,2025-06-13,2025-12-14,High Value
+201,Janani Shroff,janani.shroff201@rediffmail.com,+91-8673390109,Female,Bengaluru,Karnataka,2022-10-01,10,303282.18,2948.48,300333.7,30033.37,2023-02-01,2025-10-20,High Value
+363,Bhavika Shetty,bhavika.shetty363@yahoo.co.in,+91-8625749126,Female,Hyderabad,Telangana,2022-10-26,13,321335.62,21154.56,300181.06,23090.85,2023-08-22,2025-08-08,High Value
+472,Varsha Barad,varsha.barad472@rediffmail.com,+91-8938073130,Female,Ahmedabad,Gujarat,2024-12-18,11,298777.2,0.0,298777.2,27161.56,2024-12-21,2025-12-14,High Value
+961,Arjun Batra,arjun.batra961@icloud.com,+91-7178442874,Male,Delhi,Delhi,2025-02-18,21,295787.82,0.0,295787.82,14085.13,2025-03-03,2025-12-26,High Value
+43,Nandini Saran,nandini.saran43@yahoo.co.in,+91-7642678844,Female,Bengaluru,Karnataka,2023-02-06,11,305075.84,9723.4,295352.44,26850.22,2023-05-14,2024-11-19,High Value
+889,Neelima Sagar,neelima.sagar889@icloud.com,+91-9548122132,Female,Ahmedabad,Gujarat,2025-08-24,7,341280.09,46563.28,294716.81,42102.4,2025-08-27,2025-12-23,High Value
+823,Adweta Johal,adweta.johal823@yahoo.co.in,+91-7694217027,Female,Mumbai,Maharashtra,2025-03-26,22,465025.61,170845.59,294180.02,13371.82,2025-04-05,2025-12-05,High Value
+506,Nilima Singh,nilima.singh506@outlook.com,+91-8102939907,Female,Chennai,Tamil Nadu,2023-07-14,17,344992.19,52316.44,292675.75,17216.22,2023-08-12,2025-03-29,High Value
+634,Ekani Lalla,ekani.lalla634@gmail.com,+91-8279218750,Female,Hyderabad,Telangana,2024-08-10,24,294138.88,4668.76,289470.12,12061.26,2024-08-30,2025-11-23,High Value
+837,Benjamin Loyal,benjamin.loyal837@outlook.com,+91-8460660580,Male,Hyderabad,Telangana,2025-03-07,14,289223.13,213.97,289009.16,20643.51,2025-04-04,2025-11-23,High Value
+746,Jyoti Kota,jyoti.kota746@icloud.com,+91-6301196574,Female,Hyderabad,Telangana,2025-11-01,7,288450.26,0.0,288450.26,41207.18,2025-11-12,2025-12-13,High Value
+907,Guneet Shankar,guneet.shankar907@rediffmail.com,+91-6399056778,Male,Delhi,Delhi,2025-10-25,8,288741.33,731.68,288009.65,36001.21,2025-11-02,2025-12-13,High Value
+834,Riya Sankaran,riya.sankaran834@outlook.com,+91-8205295567,Female,Pune,Maharashtra,2025-05-02,18,364272.25,77497.98,286774.27,15931.9,2025-05-17,2025-12-08,High Value
+951,Sarthak Prashad,sarthak.prashad951@yahoo.co.in,+91-8737819952,Male,Pune,Maharashtra,2025-07-30,20,308020.97,21490.59,286530.38,14326.52,2025-08-02,2025-12-23,High Value
+971,Aadi Kala,aadi.kala971@icloud.com,+91-8726579237,Male,Delhi,Delhi,2025-01-03,18,285377.55,0.0,285377.55,15854.31,2025-01-05,2025-04-30,High Value
+17,Gopal Boase,gopal.boase17@outlook.com,+91-8645119047,Male,Ahmedabad,Gujarat,2022-07-25,13,304938.84,20461.73,284477.11,21882.85,2023-11-25,2025-11-16,High Value
+325,Netra Balakrishnan,netra.balakrishnan325@gmail.com,+91-8327007332,Female,Ahmedabad,Gujarat,2023-05-21,13,284167.54,0.0,284167.54,21859.04,2023-08-26,2025-11-12,High Value
+910,Rohan Comar,rohan.comar910@gmail.com,+91-9634868281,Male,Vijayawada,Andhra Pradesh,2025-01-14,9,282993.25,0.0,282993.25,31443.69,2025-01-22,2025-12-13,High Value
+900,Tanmayi Gour,tanmayi.gour900@rediffmail.com,+91-6330074958,Female,Bengaluru,Karnataka,2025-09-21,24,287808.92,5082.35,282726.57,11780.27,2025-10-03,2025-12-30,High Value
+902,Hardik Sengupta,hardik.sengupta902@rediffmail.com,+91-9513155580,Male,Mumbai,Maharashtra,2025-05-26,8,283540.32,964.43,282575.89,35321.99,2025-08-11,2025-12-28,High Value
+625,Naksh Gupta,naksh.gupta625@icloud.com,+91-7943244821,Male,Bengaluru,Karnataka,2024-11-10,9,282417.9,0.0,282417.9,31379.77,2024-11-27,2025-12-16,High Value
+30,Nisha Kala,nisha.kala30@rediffmail.com,+91-9154318806,Female,Vijayawada,Andhra Pradesh,2024-07-21,10,296670.99,15741.78,280929.21,28092.92,2024-08-04,2025-11-19,High Value
+8,Udarsh Mall,udarsh.mall8@gmail.com,+91-6398471886,Male,Chennai,Tamil Nadu,2023-01-19,9,280857.57,0.0,280857.57,31206.4,2023-04-15,2025-12-28,High Value
+986,Rehaan Panchal,rehaan.panchal986@outlook.com,+91-9925328186,Male,Hyderabad,Telangana,2025-09-15,10,279496.87,0.0,279496.87,27949.69,2025-09-24,2025-12-31,High Value
+154,Oliver Chander,oliver.chander154@gmail.com,+91-8115956152,Male,Pune,Maharashtra,2022-12-01,15,277643.41,0.0,277643.41,18509.56,2023-01-01,2025-02-11,High Value
+478,Bhavani Seshadri,bhavani.seshadri478@gmail.com,+91-6242071170,Female,Chennai,Tamil Nadu,2023-12-25,14,280299.6,4164.64,276134.96,19723.93,2023-12-27,2025-12-25,High Value
+165,Ekalinga Shetty,ekalinga.shetty165@rediffmail.com,+91-9408839723,Male,Mumbai,Maharashtra,2025-05-18,11,285295.1,9971.6,275323.5,25029.41,2025-06-06,2025-12-26,High Value
+630,Hritik Pandit,hritik.pandit630@icloud.com,+91-7597950004,Male,Kolkata,West Bengal,2023-11-26,13,276501.93,1900.34,274601.59,21123.2,2024-05-16,2025-11-05,High Value
+692,Andrew Ranganathan,andrew.ranganathan692@gmail.com,+91-8314410364,Male,Hyderabad,Telangana,2024-07-17,23,313610.02,40201.94,273408.08,11887.31,2024-08-02,2025-12-04,High Value
+584,Prisha Bhattacharyya,prisha.bhattacharyya584@gmail.com,+91-8160035062,Female,Bengaluru,Karnataka,2023-12-18,15,272708.22,632.74,272075.48,18138.37,2024-01-15,2025-11-22,High Value
+387,Praneel Khanna,praneel.khanna387@outlook.com,+91-8510943598,Male,Chennai,Tamil Nadu,2023-11-14,11,271475.3,0.0,271475.3,24679.57,2024-01-10,2025-11-09,High Value
+685,Chandresh Devan,chandresh.devan685@yahoo.co.in,+91-8154245232,Male,Vijayawada,Andhra Pradesh,2024-08-06,11,271388.65,0.0,271388.65,24671.7,2024-08-14,2025-04-26,High Value
+101,Ekaja Palla,ekaja.palla101@rediffmail.com,+91-7710561240,Female,Hyderabad,Telangana,2023-04-14,20,270291.61,0.0,270291.61,13514.58,2023-05-11,2025-12-30,High Value
+703,Samaksh Sane,samaksh.sane703@rediffmail.com,+91-8194269176,Male,Delhi,Delhi,2024-07-26,20,275980.96,5878.94,270102.02,13505.1,2024-08-11,2025-12-19,High Value
+717,Waida Dua,waida.dua717@rediffmail.com,+91-9698826833,Female,Delhi,Delhi,2024-07-31,13,277924.82,8068.58,269856.24,20758.17,2024-09-16,2025-11-30,High Value
+905,Azad Chaudry,azad.chaudry905@icloud.com,+91-9228009184,Male,Mumbai,Maharashtra,2025-03-15,7,269779.4,0.0,269779.4,38539.91,2025-04-11,2025-12-25,High Value
+974,Aayush Anand,aayush.anand974@gmail.com,+91-6991956502,Male,Mumbai,Maharashtra,2025-09-03,14,269744.24,0.0,269744.24,19267.45,2025-09-10,2025-12-19,High Value
+753,Sai Sarna,sai.sarna753@icloud.com,+91-7124137992,Male,Pune,Maharashtra,2025-10-23,17,269122.39,0.0,269122.39,15830.73,2025-10-27,2025-12-29,High Value
+731,Vedhika Morar,vedhika.morar731@icloud.com,+91-8588915267,Female,Mumbai,Maharashtra,2025-10-24,18,280903.37,11926.96,268976.41,14943.13,2025-10-26,2025-12-30,High Value
+174,Banjeet Devi,banjeet.devi174@icloud.com,+91-6665791188,Male,Bengaluru,Karnataka,2023-05-08,9,269374.03,474.96,268899.07,29877.67,2025-01-28,2025-11-30,High Value
+545,Omkaar Gill,omkaar.gill545@outlook.com,+91-9454939091,Male,Chennai,Tamil Nadu,2024-10-20,13,271901.59,3145.37,268756.22,20673.56,2024-10-26,2025-12-17,High Value
+189,Tanish Deshmukh,tanish.deshmukh189@gmail.com,+91-6211134294,Male,Vijayawada,Andhra Pradesh,2022-11-23,10,267732.17,0.0,267732.17,26773.22,2023-08-24,2025-07-08,High Value
+50,Aditya Choudhury,aditya.choudhury50@yahoo.co.in,+91-9510751046,Male,Kolkata,West Bengal,2022-06-20,15,311033.41,43936.57,267096.84,17806.46,2023-01-06,2025-10-31,High Value
+576,Liam Krish,liam.krish576@yahoo.co.in,+91-9817888322,Male,Delhi,Delhi,2024-01-28,10,267696.11,807.41,266888.7,26688.87,2024-05-24,2025-11-22,High Value
+389,Libni Ben,libni.ben389@icloud.com,+91-6333264702,Female,Ahmedabad,Gujarat,2023-09-27,12,266399.34,1948.62,264450.72,22037.56,2024-01-04,2025-03-13,High Value
+435,Hritik Vala,hritik.vala435@icloud.com,+91-8704633564,Male,Kolkata,West Bengal,2024-01-09,8,263462.81,0.0,263462.81,32932.85,2024-03-20,2025-11-28,High Value
+451,Tanmayi Bail,tanmayi.bail451@rediffmail.com,+91-8157505040,Female,Mumbai,Maharashtra,2023-10-12,8,261787.91,0.0,261787.91,32723.49,2023-10-22,2025-11-27,High Value
+616,Onkar Dhawan,onkar.dhawan616@rediffmail.com,+91-9920600973,Male,Kolkata,West Bengal,2023-08-13,6,261492.88,0.0,261492.88,43582.15,2023-09-13,2025-04-10,High Value
+846,Girik Nair,girik.nair846@rediffmail.com,+91-8854985336,Other,Bengaluru,Karnataka,2025-07-27,8,259954.45,0.0,259954.45,32494.31,2025-08-02,2025-12-14,High Value
+787,Kalpit Sahni,kalpit.sahni787@gmail.com,+91-7968545231,Male,Hyderabad,Telangana,2025-11-16,12,257616.35,0.0,257616.35,21468.03,2025-11-17,2025-12-26,High Value
+534,Patrick Khosla,patrick.khosla534@icloud.com,+91-8315703009,Male,Chennai,Tamil Nadu,2024-01-31,19,257529.07,0.0,257529.07,13554.16,2024-05-08,2025-12-26,High Value
+515,Falak Sarkar,falak.sarkar515@yahoo.co.in,+91-6624117847,Female,Ahmedabad,Gujarat,2023-10-24,9,259569.23,2219.93,257349.3,28594.37,2023-11-01,2025-02-21,High Value
+874,Faraj Sampath,faraj.sampath874@rediffmail.com,+91-8997123679,Male,Delhi,Delhi,2025-10-28,13,255179.26,0.0,255179.26,19629.17,2025-11-13,2025-12-28,High Value
+118,Anvi Morar,anvi.morar118@yahoo.co.in,+91-6869446962,Female,Delhi,Delhi,2022-10-28,6,254069.06,0.0,254069.06,42344.84,2023-01-15,2024-12-29,High Value
+668,Raagini Lalla,raagini.lalla668@gmail.com,+91-7336999287,Female,Hyderabad,Telangana,2023-09-11,18,254570.03,651.74,253918.29,14106.57,2023-11-19,2025-12-03,High Value
+726,Yoshita Sathe,yoshita.sathe726@outlook.com,+91-9592463803,Female,Kolkata,West Bengal,2025-09-12,9,252897.8,0.0,252897.8,28099.76,2025-09-21,2025-12-24,High Value
+498,Yashica Zacharia,yashica.zacharia498@yahoo.co.in,+91-7626325353,Female,Pune,Maharashtra,2024-07-02,23,252755.82,451.68,252304.14,10969.75,2024-07-05,2025-12-06,High Value
+370,Chandran Suri,chandran.suri370@gmail.com,+91-8325354965,Male,Delhi,Delhi,2023-06-13,12,256811.77,4584.25,252227.52,21018.96,2023-08-14,2025-12-11,High Value
+184,Laban Sarin,laban.sarin184@icloud.com,+91-6831361497,Male,Chennai,Tamil Nadu,2023-03-17,11,252065.27,0.0,252065.27,22915.02,2023-06-02,2025-08-15,High Value
+340,Rayaan Parmer,rayaan.parmer340@rediffmail.com,+91-7765926290,Male,Kolkata,West Bengal,2022-12-12,9,251045.35,0.0,251045.35,27893.93,2023-04-12,2025-08-03,High Value
+72,Chavvi Bhat,chavvi.bhat72@gmail.com,+91-6612153089,Female,Visakhapatnam,Andhra Pradesh,2022-06-04,9,259520.75,8529.87,250990.88,27887.88,2023-07-01,2025-04-29,High Value
+794,Wishi Gour,wishi.gour794@rediffmail.com,+91-6609586681,Female,Hyderabad,Telangana,2025-05-15,14,256820.48,7438.9,249381.58,17812.97,2025-05-20,2025-12-07,High Value
+656,Jhalak Behl,jhalak.behl656@rediffmail.com,+91-8109588354,Female,Delhi,Delhi,2023-08-13,27,250219.78,3428.0,246791.78,9140.44,2023-10-26,2025-11-23,High Value
+489,Nilima Ramanathan,nilima.ramanathan489@rediffmail.com,+91-9781178315,Female,Delhi,Delhi,2023-09-11,12,258848.79,12909.21,245939.58,20494.97,2024-01-04,2025-04-18,High Value
+912,Harini Mishra,harini.mishra912@yahoo.co.in,+91-7810917196,Female,Delhi,Delhi,2025-09-12,19,245847.04,0.0,245847.04,12939.32,2025-09-25,2025-12-29,High Value
+741,Priya Dani,priya.dani741@icloud.com,+91-9993399121,Female,Bengaluru,Karnataka,2025-03-31,8,248103.62,2992.83,245110.79,30638.85,2025-04-06,2025-11-02,High Value
+276,Wahab Venkataraman,wahab.venkataraman276@outlook.com,+91-9459748735,Male,Mumbai,Maharashtra,2024-04-14,7,244930.58,0.0,244930.58,34990.08,2024-05-25,2025-10-03,High Value
+23,Kiaan Bora,kiaan.bora23@icloud.com,+91-6229927269,Male,Bengaluru,Karnataka,2022-10-05,14,252219.46,8381.88,243837.58,17416.97,2023-03-12,2025-11-22,High Value
+579,Kalpit Sehgal,kalpit.sehgal579@outlook.com,+91-6339336253,Male,Mumbai,Maharashtra,2024-12-10,9,250311.26,7845.31,242465.95,26940.66,2025-01-10,2025-11-30,High Value
+756,Nathaniel Nagi,nathaniel.nagi756@outlook.com,+91-7391039983,Male,Visakhapatnam,Andhra Pradesh,2025-03-14,12,248416.42,6117.43,242348.99,20195.75,2025-03-30,2025-12-20,High Value
+119,Anmol Parmar,anmol.parmar119@rediffmail.com,+91-8590470737,Male,Hyderabad,Telangana,2023-03-10,17,241401.38,0.0,241401.38,14200.08,2023-08-02,2025-12-02,High Value
+638,Mitali Borah,mitali.borah638@rediffmail.com,+91-7688996003,Female,Hyderabad,Telangana,2024-09-28,27,244438.98,3224.09,241214.89,8933.88,2024-10-15,2025-12-26,High Value
+298,Warhi Sodhi,warhi.sodhi298@gmail.com,+91-8895149930,Female,Mumbai,Maharashtra,2022-06-23,22,242566.63,1542.6,241024.03,10955.64,2023-06-07,2025-12-21,High Value
+178,Viraj Sagar,viraj.sagar178@outlook.com,+91-6715683222,Male,Chennai,Tamil Nadu,2022-12-25,13,241336.89,403.98,240932.91,18533.3,2023-04-19,2025-04-26,High Value
+936,Jatin Mishra,jatin.mishra936@outlook.com,+91-8791805218,Male,Vijayawada,Andhra Pradesh,2025-01-22,10,242345.3,1729.75,240615.55,24061.56,2025-02-06,2025-11-30,High Value
+569,Theodore Banerjee,theodore.banerjee569@rediffmail.com,+91-7931899691,Male,Delhi,Delhi,2024-05-08,9,244452.39,4070.34,240382.05,26709.12,2024-12-13,2025-12-22,High Value
+144,Samarth Narain,samarth.narain144@outlook.com,+91-6983063850,Male,Visakhapatnam,Andhra Pradesh,2023-04-23,10,240314.79,0.0,240314.79,24031.48,2023-05-11,2025-01-13,High Value
+438,Nikita Bath,nikita.bath438@outlook.com,+91-9123528797,Female,Delhi,Delhi,2023-11-29,8,239566.2,0.0,239566.2,29945.78,2024-01-12,2025-12-01,High Value
+131,Liam Panchal,liam.panchal131@yahoo.co.in,+91-6707660630,Male,Bengaluru,Karnataka,2023-08-08,9,241919.71,2907.18,239162.53,26573.61,2023-11-13,2025-07-07,High Value
+940,Parth Sangha,parth.sangha940@icloud.com,+91-6965265838,Male,Visakhapatnam,Andhra Pradesh,2025-05-01,24,245189.53,7013.87,238175.66,9923.99,2025-05-19,2025-12-05,High Value
+289,Vaishnavi Behl,vaishnavi.behl289@rediffmail.com,+91-9700003920,Female,Chennai,Tamil Nadu,2023-01-23,10,241627.83,3488.21,238139.62,23813.96,2023-02-02,2024-11-27,High Value
+759,Mahika Bhat,mahika.bhat759@icloud.com,+91-6761763552,Female,Bengaluru,Karnataka,2025-07-02,13,237408.28,0.0,237408.28,18262.18,2025-07-04,2025-12-14,High Value
+939,Kashish Kadakia,kashish.kadakia939@icloud.com,+91-7633060309,Female,Bengaluru,Karnataka,2025-02-16,5,235271.29,0.0,235271.29,47054.26,2025-03-05,2025-11-10,High Value
+35,Ryan Pathak,ryan.pathak35@icloud.com,+91-9299528037,Male,Delhi,Delhi,2022-07-06,10,233748.77,792.46,232956.31,23295.63,2023-01-29,2025-04-16,High Value
+827,Oni Rajagopalan,oni.rajagopalan827@icloud.com,+91-9773441905,Female,Mumbai,Maharashtra,2025-06-04,8,232306.99,632.74,231674.25,28959.28,2025-07-03,2025-12-29,High Value
+308,Sanaya Kaur,sanaya.kaur308@rediffmail.com,+91-8457517705,Female,Visakhapatnam,Andhra Pradesh,2022-11-03,9,232500.6,1980.19,230520.41,25613.38,2023-02-21,2025-11-29,High Value
+452,Harinakshi Sharma,harinakshi.sharma452@icloud.com,+91-7809311588,Female,Bengaluru,Karnataka,2024-04-14,25,231496.59,1514.04,229982.55,9199.3,2024-04-25,2025-12-25,High Value
+226,Tanvi Suresh,tanvi.suresh226@yahoo.co.in,+91-9253308283,Female,Chennai,Tamil Nadu,2023-04-08,14,237638.23,7829.63,229808.6,16414.9,2023-06-01,2025-10-03,High Value
+636,Suhani Behl,suhani.behl636@gmail.com,+91-6432184213,Female,Bengaluru,Karnataka,2024-02-20,9,230538.43,2615.4,227923.03,25324.78,2024-03-31,2025-09-23,High Value
+95,Ishani Murthy,ishani.murthy95@outlook.com,+91-9994027897,Female,Bengaluru,Karnataka,2022-09-08,12,228881.76,961.59,227920.17,18993.35,2023-06-30,2025-11-09,High Value
+880,Raagini Ganesan,raagini.ganesan880@gmail.com,+91-9921110081,Female,Delhi,Delhi,2025-05-22,16,232795.92,5760.96,227034.96,14189.69,2025-05-29,2025-12-05,High Value
+675,Orinder Dhingra,orinder.dhingra675@rediffmail.com,+91-7753278884,Male,Delhi,Delhi,2024-03-03,10,228131.53,1102.64,227028.89,22702.89,2024-03-30,2025-04-21,High Value
+690,Kala Warrior,kala.warrior690@gmail.com,+91-9821283444,Female,Mumbai,Maharashtra,2024-08-27,13,226005.82,0.0,226005.82,17385.06,2024-09-17,2025-08-23,High Value
+449,Tanish Ravel,tanish.ravel449@gmail.com,+91-9467013765,Male,Ahmedabad,Gujarat,2023-12-26,7,225664.52,0.0,225664.52,32237.79,2024-04-04,2025-10-26,High Value
+454,Keya Sarin,keya.sarin454@icloud.com,+91-6314399191,Female,Hyderabad,Telangana,2023-10-08,11,233746.99,8659.39,225087.6,20462.51,2024-01-16,2025-11-08,High Value
+748,Girindra Chowdhury,girindra.chowdhury748@outlook.com,+91-8663822282,Male,Bengaluru,Karnataka,2025-06-04,6,224633.38,0.0,224633.38,37438.9,2025-06-26,2025-11-20,High Value
+707,Aarush Lal,aarush.lal707@icloud.com,+91-9297713683,Male,Kolkata,West Bengal,2024-05-21,9,240737.85,16844.75,223893.1,24877.01,2024-09-14,2025-11-02,High Value
+348,Anika Patla,anika.patla348@icloud.com,+91-9217434526,Female,Bengaluru,Karnataka,2023-06-29,8,241907.15,18504.85,223402.3,27925.29,2023-09-23,2025-11-16,High Value
+106,Libni D’Alia,libni.dalia106@gmail.com,+91-9278158234,Female,Delhi,Delhi,2022-11-05,3,222760.14,0.0,222760.14,74253.38,2024-05-30,2025-10-24,High Value
+764,Mason Puri,mason.puri764@yahoo.co.in,+91-7924570922,Male,Chennai,Tamil Nadu,2025-06-28,8,222183.87,0.0,222183.87,27772.98,2025-07-19,2025-10-31,High Value
+179,Harshil Salvi,harshil.salvi179@outlook.com,+91-8960413104,Male,Mumbai,Maharashtra,2023-04-13,6,224123.4,2236.23,221887.17,36981.2,2023-08-27,2025-12-31,High Value
+629,Zayyan Shankar,zayyan.shankar629@outlook.com,+91-7449063037,Male,Delhi,Delhi,2024-12-04,10,222124.72,585.39,221539.33,22153.93,2024-12-08,2025-11-15,High Value
+401,Laksh Nair,laksh.nair401@gmail.com,+91-8853229478,Male,Bengaluru,Karnataka,2023-07-12,8,219584.76,0.0,219584.76,27448.1,2023-12-20,2025-09-01,High Value
+805,Adweta Thakkar,adweta.thakkar805@outlook.com,+91-8573063629,Female,Delhi,Delhi,2025-10-28,13,253008.57,35016.38,217992.19,16768.63,2025-10-31,2025-12-30,High Value
+249,Xalak Borah,xalak.borah249@rediffmail.com,+91-9196689473,Female,Delhi,Delhi,2022-12-19,16,217236.24,0.0,217236.24,13577.27,2023-05-02,2025-12-28,High Value
+379,Ojas Kohli,ojas.kohli379@outlook.com,+91-7462661837,Male,Delhi,Delhi,2023-03-08,12,220658.69,3502.56,217156.13,18096.34,2023-08-17,2025-11-20,High Value
+682,Zilmil Kara,zilmil.kara682@gmail.com,+91-7140127441,Female,Hyderabad,Telangana,2024-07-25,8,217154.33,0.0,217154.33,27144.29,2024-07-29,2025-09-27,High Value
+631,Aryan Manda,aryan.manda631@icloud.com,+91-6176605123,Male,Bengaluru,Karnataka,2023-09-20,14,218765.57,1917.52,216898.05,15492.72,2023-11-22,2025-03-11,High Value
+406,Omkaar Setty,omkaar.setty406@icloud.com,+91-9147285340,Male,Bengaluru,Karnataka,2023-07-13,9,216669.37,0.0,216669.37,24074.37,2023-10-17,2025-06-29,High Value
+797,Samuel Devan,samuel.devan797@icloud.com,+91-6595111580,Male,Pune,Maharashtra,2025-05-04,9,225890.88,11190.15,214700.73,23855.64,2025-06-08,2025-12-08,High Value
+637,Gunbir Patil,gunbir.patil637@icloud.com,+91-8130678197,Male,Chennai,Tamil Nadu,2023-08-05,9,214828.07,299.37,214528.7,23836.52,2024-09-25,2025-09-01,High Value
+483,Megha Ram,megha.ram483@icloud.com,+91-6809239039,Female,Chennai,Tamil Nadu,2024-05-23,12,213519.58,0.0,213519.58,17793.3,2024-08-01,2025-11-04,High Value
+639,Yashawini Seshadri,yashawini.seshadri639@rediffmail.com,+91-6662060684,Female,Bengaluru,Karnataka,2024-12-28,5,213061.47,0.0,213061.47,42612.29,2025-03-21,2025-11-17,High Value
+324,Chandresh Sawhney,chandresh.sawhney324@rediffmail.com,+91-6792463878,Male,Delhi,Delhi,2022-11-17,8,249890.26,36892.12,212998.14,26624.77,2023-06-22,2025-10-14,High Value
+771,Charita Wason,charita.wason771@gmail.com,+91-8809615999,Female,Mumbai,Maharashtra,2025-03-18,7,212731.01,0.0,212731.01,30390.14,2025-05-17,2025-12-15,High Value
+501,Nicholas Golla,nicholas.golla501@gmail.com,+91-9151791998,Prefer not to say,Mumbai,Maharashtra,2023-10-27,11,211000.29,0.0,211000.29,19181.84,2024-01-07,2025-09-03,High Value
+99,Daksha Borah,daksha.borah99@gmail.com,+91-8260199682,Female,Visakhapatnam,Andhra Pradesh,2023-03-16,10,211146.89,482.3,210664.59,21066.46,2023-03-22,2025-09-16,High Value
+356,Sneha Pau,sneha.pau356@yahoo.co.in,+91-8787708952,Female,Mumbai,Maharashtra,2023-05-03,7,210367.29,0.0,210367.29,30052.47,2023-12-28,2025-02-08,High Value
+420,Liam Kara,liam.kara420@outlook.com,+91-9330876810,Male,Hyderabad,Telangana,2024-05-31,1,210143.84,0.0,210143.84,210143.84,2025-07-18,2025-07-18,High Value
+115,Baljiwan Dixit,baljiwan.dixit115@rediffmail.com,+91-9318568997,Male,Delhi,Delhi,2022-10-15,10,212578.91,2664.97,209913.94,20991.39,2023-01-28,2025-07-12,High Value
+419,Parth Pillai,parth.pillai419@outlook.com,+91-8585242269,Male,Mumbai,Maharashtra,2024-05-11,11,211611.76,2196.23,209415.53,19037.78,2024-06-26,2025-12-18,High Value
+127,Irya Sharma,irya.sharma127@gmail.com,+91-7824085842,Female,Mumbai,Maharashtra,2023-03-01,8,209332.23,0.0,209332.23,26166.53,2023-05-31,2025-05-11,High Value
+558,Kiaan Butala,kiaan.butala558@outlook.com,+91-7751295118,Male,Bengaluru,Karnataka,2023-09-27,11,209106.66,373.36,208733.3,18975.75,2023-09-28,2025-11-05,High Value
+527,Siddharth Choudhry,siddharth.choudhry527@outlook.com,+91-8301373196,Male,Visakhapatnam,Andhra Pradesh,2023-11-01,11,208482.36,0.0,208482.36,18952.94,2023-11-23,2025-12-01,High Value
+811,Samaksh Sharaf,samaksh.sharaf811@icloud.com,+91-7458028166,Male,Mumbai,Maharashtra,2025-06-05,25,222786.44,14399.96,208386.48,8335.46,2025-06-23,2025-12-30,High Value
+879,Brijesh Chopra,brijesh.chopra879@rediffmail.com,+91-9802026333,Male,Mumbai,Maharashtra,2025-05-28,12,207690.69,0.0,207690.69,17307.56,2025-06-22,2025-11-12,High Value
+10,Liam Dugal,liam.dugal10@outlook.com,+91-8835098955,Male,Kolkata,West Bengal,2022-11-14,6,208556.82,1672.71,206884.11,34480.69,2023-04-27,2025-11-21,High Value
+541,Lajita Babu,lajita.babu541@gmail.com,+91-6516133637,Female,Visakhapatnam,Andhra Pradesh,2024-08-30,8,205374.64,0.0,205374.64,25671.83,2024-09-25,2025-08-21,High Value
+697,Ekani Thaman,ekani.thaman697@gmail.com,+91-6803040905,Female,Hyderabad,Telangana,2023-07-09,11,203267.43,0.0,203267.43,18478.86,2023-10-16,2025-12-19,High Value
+337,Unnati Krishna,unnati.krishna337@yahoo.co.in,+91-8835852444,Female,Bengaluru,Karnataka,2022-12-12,21,209656.58,6559.79,203096.79,9671.28,2023-02-08,2025-10-13,High Value
+595,Balhaar Sengupta,balhaar.sengupta595@outlook.com,+91-9266192234,Male,Chennai,Tamil Nadu,2024-09-09,11,203206.95,572.03,202634.92,18421.36,2024-10-20,2025-11-19,High Value
+24,Harinakshi Walla,harinakshi.walla24@icloud.com,+91-8107721109,Female,Chennai,Tamil Nadu,2022-07-07,14,201400.56,0.0,201400.56,14385.75,2023-04-23,2025-11-20,High Value
+25,Gautami Shere,gautami.shere25@outlook.com,+91-9652070932,Female,Bengaluru,Karnataka,2022-09-30,10,200808.87,0.0,200808.87,20080.89,2023-10-16,2025-12-17,High Value
+662,Ishani Roy,ishani.roy662@icloud.com,+91-8173955669,Female,Hyderabad,Telangana,2024-12-25,11,202124.33,1907.94,200216.39,18201.49,2025-01-21,2025-11-14,High Value
+840,Chandani Ahluwalia,chandani.ahluwalia840@yahoo.co.in,+91-6998710123,Female,Bengaluru,Karnataka,2025-08-25,12,199896.2,0.0,199896.2,16658.02,2025-08-27,2025-12-17,High Value
+683,Jackson Ben,jackson.ben683@rediffmail.com,+91-6229429404,Male,Pune,Maharashtra,2024-02-18,10,198823.9,0.0,198823.9,19882.39,2024-06-14,2025-12-11,High Value
+421,Agastya Loke,agastya.loke421@gmail.com,+91-7379351967,Male,Hyderabad,Telangana,2023-12-26,11,200363.94,1822.73,198541.21,18049.2,2024-01-05,2025-08-23,High Value
+1000,Lekha Kale,lekha.kale1000@gmail.com,+91-8409249220,Female,Mumbai,Maharashtra,2025-04-09,5,199785.31,2219.93,197565.38,39513.08,2025-04-11,2025-09-22,High Value
+113,Karan Edwin,karan.edwin113@gmail.com,+91-7371011200,Male,Hyderabad,Telangana,2022-11-13,8,199625.47,2138.88,197486.59,24685.82,2024-07-16,2025-11-02,High Value
+853,Geetika Saran,geetika.saran853@rediffmail.com,+91-7585308092,Female,Mumbai,Maharashtra,2025-11-14,8,202102.25,4760.43,197341.82,24667.73,2025-11-22,2025-12-24,High Value
+102,Jason Pingle,jason.pingle102@yahoo.co.in,+91-7809129316,Male,Hyderabad,Telangana,2022-07-12,14,202969.13,6459.21,196509.92,14036.42,2023-01-26,2025-08-07,High Value
+194,Jonathan Bumb,jonathan.bumb194@rediffmail.com,+91-8738920648,Male,Visakhapatnam,Andhra Pradesh,2023-05-29,10,196338.99,0.0,196338.99,19633.9,2024-02-24,2025-12-09,High Value
+214,Hema Vig,hema.vig214@icloud.com,+91-9519246503,Female,Hyderabad,Telangana,2024-03-19,8,195621.45,0.0,195621.45,24452.68,2024-04-04,2025-12-07,High Value
+606,Ganga Garg,ganga.garg606@gmail.com,+91-9690120616,Female,Pune,Maharashtra,2024-11-15,11,193787.29,0.0,193787.29,17617.03,2025-01-12,2025-12-22,High Value
+176,Hredhaan Bhatt,hredhaan.bhatt176@rediffmail.com,+91-6288650860,Male,Mumbai,Maharashtra,2022-08-06,10,196419.31,2980.47,193438.84,19343.88,2023-05-20,2025-11-02,High Value
+562,Manbir Mohan,manbir.mohan562@icloud.com,+91-9427159637,Male,Pune,Maharashtra,2024-02-01,6,193354.09,653.24,192700.85,32116.81,2024-02-16,2025-08-01,High Value
+51,Nikita Khatri,nikita.khatri51@outlook.com,+91-7981044229,Female,Bengaluru,Karnataka,2022-09-25,9,192652.97,0.0,192652.97,21405.89,2023-08-20,2025-11-09,High Value
+873,Max Khurana,max.khurana873@rediffmail.com,+91-6962950738,Male,Bengaluru,Karnataka,2025-08-15,11,192395.52,0.0,192395.52,17490.5,2025-08-20,2025-12-29,High Value
+311,Faqid Tandon,faqid.tandon311@rediffmail.com,+91-6205879779,Male,Mumbai,Maharashtra,2023-06-05,14,193768.2,1387.5,192380.7,13741.48,2023-06-10,2025-12-26,High Value
+878,Anita Parsa,anita.parsa878@outlook.com,+91-6700523461,Female,Bengaluru,Karnataka,2025-08-26,9,189385.76,0.0,189385.76,21042.86,2025-09-27,2025-12-25,High Value
+290,Kiaan Deep,kiaan.deep290@gmail.com,+91-8720956992,Male,Hyderabad,Telangana,2022-07-08,8,189307.34,0.0,189307.34,23663.42,2024-01-26,2025-11-12,High Value
+400,Ethan Bhatti,ethan.bhatti400@rediffmail.com,+91-9586804311,Male,Bengaluru,Karnataka,2023-08-26,17,193383.98,4291.12,189092.86,11123.11,2023-09-01,2025-10-18,High Value
+570,Bhavna Keer,bhavna.keer570@outlook.com,+91-8678336713,Female,Bengaluru,Karnataka,2024-02-15,9,192181.25,4088.75,188092.5,20899.17,2024-02-22,2025-03-06,High Value
+477,Vyanjana Thaker,vyanjana.thaker477@yahoo.co.in,+91-8795118868,Female,Chennai,Tamil Nadu,2024-02-16,11,256537.82,68592.42,187945.4,17085.95,2024-08-11,2025-12-30,High Value
+695,Chatresh Nayak,chatresh.nayak695@icloud.com,+91-7689269569,Male,Chennai,Tamil Nadu,2024-11-06,9,189520.88,1579.22,187941.66,20882.41,2024-11-16,2025-12-26,High Value
+327,Rachita Prasad,rachita.prasad327@rediffmail.com,+91-9421346113,Female,Delhi,Delhi,2022-08-23,13,200473.22,13120.0,187353.22,14411.79,2023-06-13,2025-11-30,High Value
+563,Tanay Ganesan,tanay.ganesan563@icloud.com,+91-8272823429,Male,Bengaluru,Karnataka,2024-01-05,11,187719.94,683.56,187036.38,17003.31,2024-01-18,2025-02-23,High Value
+702,Gopal Gill,gopal.gill702@gmail.com,+91-7515721250,Male,Visakhapatnam,Andhra Pradesh,2023-07-31,10,201899.76,15828.24,186071.52,18607.15,2023-11-01,2025-02-08,High Value
+588,Ekaraj Khalsa,ekaraj.khalsa588@rediffmail.com,+91-8216576275,Male,Bengaluru,Karnataka,2023-07-17,7,185295.45,0.0,185295.45,26470.78,2024-05-30,2025-08-18,High Value
+819,Ansh Karpe,ansh.karpe819@gmail.com,+91-7981262028,Male,Mumbai,Maharashtra,2025-02-19,10,185186.75,0.0,185186.75,18518.68,2025-03-20,2025-12-19,High Value
+513,Lucky Chacko,lucky.chacko513@gmail.com,+91-8211361103,Male,Ahmedabad,Gujarat,2024-08-30,13,184538.78,0.0,184538.78,14195.29,2024-10-09,2025-12-08,High Value
+935,Ikbal Sandal,ikbal.sandal935@icloud.com,+91-6553139585,Male,Bengaluru,Karnataka,2025-01-19,12,184599.88,383.31,184216.57,15351.38,2025-01-20,2025-04-15,High Value
+738,Shivansh Prasad,shivansh.prasad738@gmail.com,+91-8958525681,Male,Vijayawada,Andhra Pradesh,2025-11-12,10,183722.95,0.0,183722.95,18372.3,2025-11-15,2025-12-29,High Value
+836,Neelima Koshy,neelima.koshy836@rediffmail.com,+91-8515892751,Female,Hyderabad,Telangana,2025-07-11,10,184043.92,694.37,183349.55,18334.96,2025-07-20,2025-12-02,High Value
+285,Ojasvi D’Alia,ojasvi.dalia285@yahoo.co.in,+91-8830511568,Female,Delhi,Delhi,2023-06-22,14,202294.71,19332.36,182962.35,13068.74,2023-09-01,2025-02-19,High Value
+772,Ati Loyal,ati.loyal772@yahoo.co.in,+91-8831773074,Female,Bengaluru,Karnataka,2025-06-12,6,182956.8,0.0,182956.8,30492.8,2025-08-08,2025-11-24,High Value
+499,Anjali Nayar,anjali.nayar499@gmail.com,+91-8340863230,Female,Bengaluru,Karnataka,2023-11-12,12,185524.76,2844.91,182679.85,15223.32,2024-01-30,2025-12-15,High Value
+33,Ekiya Koshy,ekiya.koshy33@rediffmail.com,+91-8303901283,Female,Bengaluru,Karnataka,2022-10-30,9,190499.23,7892.95,182606.28,20289.59,2024-04-10,2025-09-30,High Value
+883,Chavvi Kuruvilla,chavvi.kuruvilla883@yahoo.co.in,+91-7275351550,Female,Bengaluru,Karnataka,2025-01-28,8,182328.21,0.0,182328.21,22791.03,2025-02-03,2025-12-21,High Value
+48,Ridhi Edwin,ridhi.edwin48@rediffmail.com,+91-8354194771,Female,Vijayawada,Andhra Pradesh,2022-08-23,11,206808.22,24599.49,182208.73,16564.43,2023-03-17,2025-12-22,High Value
+155,Mohammed Kar,mohammed.kar155@outlook.com,+91-9236105947,Male,Mumbai,Maharashtra,2023-06-15,11,186457.97,4748.7,181709.27,16519.02,2023-07-14,2025-11-24,High Value
+664,Yochana Johal,yochana.johal664@outlook.com,+91-8444342661,Female,Chennai,Tamil Nadu,2023-09-03,9,183089.55,1893.95,181195.6,20132.84,2023-10-15,2025-07-22,High Value
+77,Jeet Borra,jeet.borra77@rediffmail.com,+91-7996478772,Male,Delhi,Delhi,2022-07-12,7,180812.97,0.0,180812.97,25830.42,2023-02-05,2025-03-14,High Value
+916,Ekta Vaidya,ekta.vaidya916@icloud.com,+91-6808753985,Female,Chennai,Tamil Nadu,2025-10-11,11,183500.57,2706.1,180794.47,16435.86,2025-10-14,2025-12-23,High Value
+810,Rushil Brar,rushil.brar810@gmail.com,+91-8103551249,Male,Visakhapatnam,Andhra Pradesh,2025-07-16,12,185485.01,5528.06,179956.95,14996.41,2025-08-15,2025-12-03,High Value
+313,Noah Chaudhry,noah.chaudhry313@icloud.com,+91-6416960306,Male,Bengaluru,Karnataka,2022-08-18,9,252228.11,72420.98,179807.13,19978.57,2025-01-27,2025-11-15,High Value
+723,Daksh Bhatia,daksh.bhatia723@icloud.com,+91-8506603082,Male,Mumbai,Maharashtra,2025-10-09,9,179665.69,0.0,179665.69,19962.85,2025-10-16,2025-12-21,High Value
+956,Praneel Bhatnagar,praneel.bhatnagar956@icloud.com,+91-6930388241,Male,Kolkata,West Bengal,2025-08-21,7,182558.51,3397.43,179161.08,25594.44,2025-09-07,2025-12-30,High Value
+833,Ishaan Parekh,ishaan.parekh833@rediffmail.com,+91-7549968984,Male,Pune,Maharashtra,2025-04-12,7,187743.56,8717.7,179025.86,25575.12,2025-05-17,2025-12-20,High Value
+486,Charvi Raju,charvi.raju486@outlook.com,+91-7282521788,Female,Bengaluru,Karnataka,2024-01-02,13,180612.05,1660.78,178951.27,13765.48,2024-02-23,2025-11-27,High Value
+870,Henry Sarma,henry.sarma870@gmail.com,+91-6826991279,Male,Vijayawada,Andhra Pradesh,2025-02-14,10,181547.61,2976.88,178570.73,17857.07,2025-03-15,2025-11-30,High Value
+729,Ekaja Varghese,ekaja.varghese729@gmail.com,+91-8259188853,Female,Chennai,Tamil Nadu,2025-01-29,10,177988.89,400.4,177588.49,17758.85,2025-02-17,2025-10-27,High Value
+605,Zayan Ganguly,zayan.ganguly605@outlook.com,+91-6479167941,Male,Mumbai,Maharashtra,2024-08-08,9,177738.03,490.27,177247.76,19694.2,2024-09-25,2025-12-19,High Value
+367,Jacob Yogi,jacob.yogi367@rediffmail.com,+91-9714947037,Male,Bengaluru,Karnataka,2022-07-29,13,180172.04,3156.27,177015.77,13616.6,2023-04-13,2025-10-11,High Value
+781,Rachita Morar,rachita.morar781@yahoo.co.in,+91-7541133739,Female,Delhi,Delhi,2025-10-07,9,177010.09,0.0,177010.09,19667.79,2025-10-16,2025-12-01,High Value
+236,Nakul Dar,nakul.dar236@rediffmail.com,+91-9234568604,Male,Chennai,Tamil Nadu,2022-11-10,6,176560.25,0.0,176560.25,29426.71,2024-05-17,2025-11-26,High Value
+774,Ikbal Srinivas,ikbal.srinivas774@outlook.com,+91-9496450063,Male,Vijayawada,Andhra Pradesh,2025-10-09,12,179219.96,3191.21,176028.75,14669.06,2025-10-20,2025-12-26,High Value
+73,Pallavi Chopra,pallavi.chopra73@rediffmail.com,+91-8624232414,Female,Bengaluru,Karnataka,2022-09-21,9,186167.46,10522.91,175644.55,19516.06,2023-04-12,2025-03-18,High Value
+410,Vritti Bhavsar,vritti.bhavsar410@outlook.com,+91-9693877361,Female,Hyderabad,Telangana,2024-10-10,10,180127.37,4754.96,175372.41,17537.24,2024-10-16,2025-06-28,High Value
+357,Siya Atwal,siya.atwal357@rediffmail.com,+91-6517509245,Female,Chennai,Tamil Nadu,2022-06-03,8,175139.95,0.0,175139.95,21892.49,2023-02-12,2025-12-14,High Value
+617,Nathaniel Pai,nathaniel.pai617@icloud.com,+91-7626998235,Male,Vijayawada,Andhra Pradesh,2024-01-04,7,175014.15,0.0,175014.15,25002.02,2024-01-19,2025-10-26,High Value
+580,Luke Swaminathan,luke.swaminathan580@rediffmail.com,+91-9638843355,Male,Mumbai,Maharashtra,2023-11-20,14,198217.15,23282.79,174934.36,12495.31,2023-11-24,2025-12-15,High Value
+326,Omaja Bhalla,omaja.bhalla326@outlook.com,+91-9292580427,Female,Hyderabad,Telangana,2022-11-09,7,174091.78,633.86,173457.92,24779.7,2023-07-07,2025-02-23,High Value
+561,Dalaja Buch,dalaja.buch561@outlook.com,+91-9694342064,Female,Hyderabad,Telangana,2023-11-22,13,175888.3,2680.71,173207.59,13323.66,2024-02-27,2025-11-08,High Value
+232,Hemangini Sandal,hemangini.sandal232@outlook.com,+91-7861863296,Other,Delhi,Delhi,2022-07-04,11,172904.54,0.0,172904.54,15718.59,2023-03-10,2025-11-11,High Value
+841,Vamakshi Parsa,vamakshi.parsa841@yahoo.co.in,+91-7566271010,Female,Bengaluru,Karnataka,2025-10-24,11,172886.8,0.0,172886.8,15716.98,2025-10-26,2025-12-30,High Value
+975,Darpan Sami,darpan.sami975@gmail.com,+91-6448875327,Male,Hyderabad,Telangana,2025-10-19,8,172479.15,0.0,172479.15,21559.89,2025-10-31,2025-12-25,High Value
+967,Jalsa Krishna,jalsa.krishna967@yahoo.co.in,+91-6157146895,Prefer not to say,Hyderabad,Telangana,2025-04-07,6,172425.72,0.0,172425.72,28737.62,2025-07-05,2025-12-06,High Value
+86,Neelima Kalla,neelima.kalla86@icloud.com,+91-6599154414,Female,Kolkata,West Bengal,2023-01-10,8,172830.43,510.33,172320.1,21540.01,2023-06-03,2025-04-28,High Value
+342,Rudra Maharaj,rudra.maharaj342@rediffmail.com,+91-7412940071,Male,Chennai,Tamil Nadu,2023-06-12,9,171540.55,0.0,171540.55,19060.06,2023-11-03,2025-10-21,High Value
+160,Mugdha Kohli,mugdha.kohli160@icloud.com,+91-7587173220,Prefer not to say,Chennai,Tamil Nadu,2023-02-14,12,173576.93,2096.63,171480.3,14290.03,2023-02-23,2025-12-30,High Value
+660,Aditya Sastry,aditya.sastry660@yahoo.co.in,+91-7142400500,Male,Chennai,Tamil Nadu,2024-11-08,14,172698.8,1304.02,171394.78,12242.48,2024-11-11,2025-12-05,High Value
+124,Samesh Kothari,samesh.kothari124@rediffmail.com,+91-6514548900,Male,Pune,Maharashtra,2023-05-06,9,177069.06,5814.36,171254.7,19028.3,2023-06-08,2025-12-27,High Value
+446,Peter Bora,peter.bora446@gmail.com,+91-9151697938,Male,Mumbai,Maharashtra,2024-07-30,7,172744.81,1677.96,171066.85,24438.12,2024-11-07,2025-12-15,High Value
+901,Tarak Randhawa,tarak.randhawa901@gmail.com,+91-8632378393,Male,Chennai,Tamil Nadu,2025-07-04,12,171521.39,1397.0,170124.39,14177.03,2025-07-05,2025-11-22,High Value
+273,Jeremiah Bal,jeremiah.bal273@yahoo.co.in,+91-7444851196,Male,Chennai,Tamil Nadu,2022-10-25,9,171182.01,1154.48,170027.53,18891.95,2023-01-04,2024-11-03,High Value
+262,Jack Mani,jack.mani262@rediffmail.com,+91-8540639384,Male,Pune,Maharashtra,2023-02-12,10,176474.95,6629.17,169845.78,16984.58,2023-06-01,2025-12-25,High Value
+739,Udarsh Purohit,udarsh.purohit739@yahoo.co.in,+91-9787858676,Male,Chennai,Tamil Nadu,2025-04-14,7,170045.69,411.94,169633.75,24233.39,2025-06-18,2025-12-02,High Value
+216,Vidhi Sarin,vidhi.sarin216@outlook.com,+91-8147605080,Female,Delhi,Delhi,2022-11-28,11,168402.79,0.0,168402.79,15309.34,2023-02-04,2025-10-26,High Value
+329,Samesh Gole,samesh.gole329@outlook.com,+91-9204889313,Male,Bengaluru,Karnataka,2023-01-10,8,199650.05,31824.94,167825.11,20978.14,2023-10-08,2025-12-03,High Value
+247,Atharv Krishnan,atharv.krishnan247@gmail.com,+91-7512477736,Male,Mumbai,Maharashtra,2023-04-12,11,167616.73,0.0,167616.73,15237.88,2023-08-11,2025-11-19,High Value
+97,Netra Shankar,netra.shankar97@rediffmail.com,+91-9113169872,Female,Bengaluru,Karnataka,2023-03-21,9,174234.52,7422.89,166811.63,18534.63,2024-01-22,2025-08-10,High Value
+829,Avi Chaudhari,avi.chaudhari829@yahoo.co.in,+91-7156982428,Male,Hyderabad,Telangana,2025-04-10,7,166728.2,0.0,166728.2,23818.31,2025-04-11,2025-04-28,High Value
+858,Ekanta Modi,ekanta.modi858@icloud.com,+91-7542050628,Female,Mumbai,Maharashtra,2025-10-24,11,166306.65,0.0,166306.65,15118.79,2025-10-25,2025-12-26,High Value
+426,Amruta Chand,amruta.chand426@rediffmail.com,+91-6131656371,Female,Chennai,Tamil Nadu,2024-07-26,7,166000.2,0.0,166000.2,23714.31,2024-08-26,2025-09-27,High Value
+480,Gabriel Baral,gabriel.baral480@icloud.com,+91-6727588309,Male,Hyderabad,Telangana,2023-10-13,7,165807.03,0.0,165807.03,23686.72,2023-11-24,2025-11-09,High Value
+571,Rajeshri Pathak,rajeshri.pathak571@gmail.com,+91-9972568129,Female,Pune,Maharashtra,2024-08-18,10,174983.79,9240.93,165742.86,16574.29,2024-10-29,2025-12-09,High Value
+166,Nathan Savant,nathan.savant166@rediffmail.com,+91-8216198604,Male,Kolkata,West Bengal,2022-11-27,13,169812.58,4095.74,165716.84,12747.45,2023-04-28,2025-11-21,High Value
+693,Girik Mann,girik.mann693@gmail.com,+91-8766796289,Male,Kolkata,West Bengal,2023-11-29,4,165590.66,0.0,165590.66,41397.67,2024-01-25,2025-11-29,High Value
+14,Victor Yadav,victor.yadav14@gmail.com,+91-9264112119,Male,Hyderabad,Telangana,2023-04-18,8,174168.78,8721.54,165447.24,20680.91,2023-09-03,2025-12-19,High Value
+175,Jack Rajagopal,jack.rajagopal175@yahoo.co.in,+91-7326810757,Male,Hyderabad,Telangana,2023-06-28,5,164496.03,0.0,164496.03,32899.21,2023-07-01,2025-11-15,High Value
+519,Kamya Raju,kamya.raju519@gmail.com,+91-6444277942,Female,Mumbai,Maharashtra,2024-03-03,10,164205.58,0.0,164205.58,16420.56,2024-06-04,2025-12-07,High Value
+994,Yahvi Bobal,yahvi.bobal994@icloud.com,+91-8192442244,Female,Pune,Maharashtra,2025-06-04,8,164151.0,0.0,164151.0,20518.88,2025-06-05,2025-12-05,High Value
+674,Darsh Raghavan,darsh.raghavan674@yahoo.co.in,+91-6478305093,Male,Delhi,Delhi,2024-05-18,8,173531.0,9384.28,164146.72,20518.34,2024-12-11,2025-12-21,High Value
+69,Champak Chatterjee,champak.chatterjee69@rediffmail.com,+91-9866162966,Male,Bengaluru,Karnataka,2024-10-17,8,163923.8,0.0,163923.8,20490.48,2024-10-25,2025-12-31,High Value
+279,Vrinda Pall,vrinda.pall279@yahoo.co.in,+91-6987973565,Female,Delhi,Delhi,2023-01-05,8,167537.26,3722.27,163814.99,20476.87,2023-03-20,2025-12-29,High Value
+945,Lila Varkey,lila.varkey945@gmail.com,+91-8575026390,Female,Hyderabad,Telangana,2025-07-18,7,163235.02,0.0,163235.02,23319.29,2025-07-21,2025-12-07,High Value
+866,Jairaj Nanda,jairaj.nanda866@outlook.com,+91-6411199562,Male,Chennai,Tamil Nadu,2025-10-21,10,163390.39,694.98,162695.41,16269.54,2025-10-25,2025-12-21,High Value
+542,Bahadurjit Pai,bahadurjit.pai542@outlook.com,+91-8766323040,Male,Kolkata,West Bengal,2024-09-26,7,164279.27,2053.23,162226.04,23175.15,2024-10-30,2025-08-30,High Value
+793,Patrick Gara,patrick.gara793@yahoo.co.in,+91-6528148969,Male,Bengaluru,Karnataka,2025-09-01,8,161974.82,0.0,161974.82,20246.85,2025-09-19,2025-12-31,High Value
+297,Yashoda Mahajan,yashoda.mahajan297@yahoo.co.in,+91-8172253060,Female,Delhi,Delhi,2022-07-22,6,165250.69,3350.8,161899.89,26983.32,2023-09-10,2025-10-30,High Value
+982,Nitesh Sarraf,nitesh.sarraf982@yahoo.co.in,+91-8631848216,Other,Chennai,Tamil Nadu,2025-09-27,6,161878.68,0.0,161878.68,26979.78,2025-10-19,2025-12-28,High Value
+375,Rachita Bhat,rachita.bhat375@rediffmail.com,+91-6252655630,Female,Chennai,Tamil Nadu,2023-03-23,9,186833.36,25381.14,161452.22,17939.14,2023-08-09,2025-11-23,High Value
+812,Jairaj Kara,jairaj.kara812@outlook.com,+91-9593533996,Male,Chennai,Tamil Nadu,2025-05-29,20,208902.22,47934.65,160967.57,8048.38,2025-07-12,2025-12-27,High Value
+539,Advaith Ramakrishnan,advaith.ramakrishnan539@icloud.com,+91-9485132332,Male,Hyderabad,Telangana,2024-10-06,9,168978.88,8218.01,160760.87,17862.32,2024-10-16,2025-12-29,High Value
+20,Maya Setty,maya.setty20@yahoo.co.in,+91-9358633898,Female,Visakhapatnam,Andhra Pradesh,2023-05-28,15,160748.06,0.0,160748.06,10716.54,2023-12-07,2025-11-28,High Value
+828,Balveer Tella,balveer.tella828@icloud.com,+91-9764561301,Male,Kolkata,West Bengal,2025-07-05,8,165706.19,5214.78,160491.41,20061.43,2025-08-25,2025-12-09,High Value
+128,Niharika Kari,niharika.kari128@rediffmail.com,+91-9762992051,Female,Bengaluru,Karnataka,2022-07-06,7,167278.6,7222.88,160055.72,22865.1,2023-02-10,2025-10-08,High Value
+87,Bhavani Murthy,bhavani.murthy87@gmail.com,+91-7584044963,Female,Pune,Maharashtra,2022-10-03,9,166824.62,7460.1,159364.52,17707.17,2023-03-25,2025-02-05,High Value
+159,Gunbir Rajagopalan,gunbir.rajagopalan159@yahoo.co.in,+91-7770355806,Male,Delhi,Delhi,2023-04-21,9,159444.36,247.61,159196.75,17688.53,2023-07-30,2025-12-14,High Value
+292,Amrita Khatri,amrita.khatri292@rediffmail.com,+91-7510684364,Female,Kolkata,West Bengal,2023-01-16,7,163037.23,4699.54,158337.69,22619.67,2023-03-17,2025-11-28,High Value
+294,Samar Chander,samar.chander294@yahoo.co.in,+91-9911941471,Male,Vijayawada,Andhra Pradesh,2022-06-12,1,157601.72,0.0,157601.72,157601.72,2025-04-03,2025-04-03,High Value
+968,Quincy Gandhi,quincy.gandhi968@yahoo.co.in,+91-6568613005,Male,Vijayawada,Andhra Pradesh,2025-03-01,11,158686.99,1096.63,157590.36,14326.4,2025-03-19,2025-12-11,High Value
+917,Ubika Devi,ubika.devi917@yahoo.co.in,+91-9520246255,Female,Delhi,Delhi,2025-05-15,8,157312.22,0.0,157312.22,19664.03,2025-08-06,2025-12-18,High Value
+207,Matthew Dara,matthew.dara207@gmail.com,+91-7341096660,Male,Bengaluru,Karnataka,2022-06-15,9,159459.16,2340.55,157118.61,17457.62,2023-01-07,2025-11-23,High Value
+734,Udyati Padmanabhan,udyati.padmanabhan734@icloud.com,+91-9217362383,Female,Pune,Maharashtra,2025-10-20,10,156387.17,0.0,156387.17,15638.72,2025-10-23,2025-12-25,High Value
+457,Indrajit Nath,indrajit.nath457@rediffmail.com,+91-6382824466,Male,Kolkata,West Bengal,2024-02-17,10,157329.84,971.97,156357.87,15635.79,2024-03-01,2025-11-07,High Value
+699,Ganga Gaba,ganga.gaba699@icloud.com,+91-9438718269,Other,Kolkata,West Bengal,2024-11-08,8,159393.87,3036.76,156357.11,19544.64,2024-11-10,2025-04-30,High Value
+983,Hredhaan Doshi,hredhaan.doshi983@gmail.com,+91-6422544807,Male,Vijayawada,Andhra Pradesh,2025-03-18,13,187602.53,32446.69,155155.84,11935.06,2025-05-06,2025-11-29,High Value
+312,Dev Thakkar,dev.thakkar312@outlook.com,+91-6149086585,Male,Kolkata,West Bengal,2023-03-16,10,155558.45,470.26,155088.19,15508.82,2023-06-02,2025-11-13,High Value
+643,Hardik Upadhyay,hardik.upadhyay643@outlook.com,+91-8542098017,Male,Mumbai,Maharashtra,2024-09-20,6,165885.51,10877.9,155007.61,25834.6,2024-10-27,2025-04-22,High Value
+250,Avi Doshi,avi.doshi250@gmail.com,+91-7631388604,Male,Ahmedabad,Gujarat,2023-04-02,5,154622.87,0.0,154622.87,30924.57,2024-01-29,2025-10-11,High Value
+199,Faraj Khare,faraj.khare199@yahoo.co.in,+91-8992649957,Male,Pune,Maharashtra,2023-05-21,5,154443.15,0.0,154443.15,30888.63,2023-09-28,2025-10-12,High Value
+123,Amaira Gola,amaira.gola123@yahoo.co.in,+91-8713963047,Female,Bengaluru,Karnataka,2022-12-14,6,177397.59,23384.43,154063.16,25677.19,2023-12-09,2025-02-09,High Value
+167,Zayyan Sandhu,zayyan.sandhu167@yahoo.co.in,+91-6702332331,Male,Kolkata,West Bengal,2023-06-28,6,153797.53,0.0,153797.53,25632.92,2024-12-07,2025-12-26,High Value
+590,Raksha Sibal,raksha.sibal590@icloud.com,+91-9200061963,Female,Chennai,Tamil Nadu,2024-11-05,8,153732.33,0.0,153732.33,19216.54,2024-12-08,2025-11-12,High Value
+696,Vasana Viswanathan,vasana.viswanathan696@rediffmail.com,+91-9374294163,Female,Hyderabad,Telangana,2023-12-22,9,153114.31,0.0,153114.31,17012.7,2023-12-26,2024-10-16,High Value
+333,Lakshmi Sharaf,lakshmi.sharaf333@yahoo.co.in,+91-6440030663,Female,Hyderabad,Telangana,2022-12-02,8,153044.53,0.0,153044.53,19130.57,2023-05-12,2025-07-03,High Value
+694,Aayush Misra,aayush.misra694@gmail.com,+91-7583249931,Male,Hyderabad,Telangana,2024-10-25,8,158083.86,6190.34,151893.52,18986.69,2024-10-28,2025-12-27,High Value
+339,Wyatt Chhabra,wyatt.chhabra339@yahoo.co.in,+91-6737594763,Male,Bengaluru,Karnataka,2023-04-12,8,151564.41,0.0,151564.41,18945.55,2023-05-26,2025-09-04,High Value
+433,Unnati Sunder,unnati.sunder433@gmail.com,+91-8718144695,Female,Mumbai,Maharashtra,2024-08-01,8,155303.22,3801.98,151501.24,18937.66,2024-11-14,2025-12-02,High Value
+430,Brijesh Ben,brijesh.ben430@rediffmail.com,+91-7707363258,Male,Mumbai,Maharashtra,2024-11-26,8,156830.92,6558.45,150272.47,18784.06,2024-12-10,2025-12-06,High Value
+610,Sathvik Balasubramanian,sathvik.balasubramanian610@outlook.com,+91-6831856709,Male,Ahmedabad,Gujarat,2024-10-14,7,149341.46,0.0,149341.46,21334.49,2024-12-05,2025-12-31,High Value
+182,Robert Saini,robert.saini182@outlook.com,+91-7881017363,Male,Kolkata,West Bengal,2023-04-27,10,151334.35,2486.9,148847.45,14884.75,2023-06-09,2025-08-19,High Value
+991,Girindra Ramanathan,girindra.ramanathan991@icloud.com,+91-6425129005,Male,Kolkata,West Bengal,2025-11-13,4,148619.15,400.6,148218.55,37054.64,2025-11-14,2025-12-28,High Value
+972,Brinda Deo,brinda.deo972@yahoo.co.in,+91-6826824988,Female,Ahmedabad,Gujarat,2025-02-18,10,149544.51,1402.66,148141.85,14814.19,2025-03-16,2025-12-10,High Value
+607,Om Barman,om.barman607@outlook.com,+91-8751077748,Male,Mumbai,Maharashtra,2024-01-16,9,147944.74,0.0,147944.74,16438.3,2024-07-25,2025-10-21,High Value
+36,Ekapad Upadhyay,ekapad.upadhyay36@icloud.com,+91-8721609600,Male,Hyderabad,Telangana,2023-04-01,6,148985.94,1049.95,147935.99,24656.0,2023-05-10,2025-11-15,High Value
+922,Nakul Seshadri,nakul.seshadri922@rediffmail.com,+91-6386279849,Male,Chennai,Tamil Nadu,2025-01-11,5,147924.73,0.0,147924.73,29584.95,2025-01-12,2025-04-12,High Value
+492,Chakradhar Sampath,chakradhar.sampath492@yahoo.co.in,+91-7781288086,Male,Hyderabad,Telangana,2023-08-29,7,148773.02,1900.99,146872.03,20981.72,2023-10-02,2025-05-19,High Value
+888,Advik Subramanian,advik.subramanian888@yahoo.co.in,+91-8992895309,Male,Pune,Maharashtra,2025-04-07,7,146091.13,0.0,146091.13,20870.16,2025-04-13,2025-11-28,High Value
+296,Faraj Tara,faraj.tara296@gmail.com,+91-9969170578,Male,Mumbai,Maharashtra,2023-05-05,10,145975.84,0.0,145975.84,14597.58,2023-11-26,2025-12-05,High Value
+525,Aarnav Buch,aarnav.buch525@yahoo.co.in,+91-9466529415,Male,Kolkata,West Bengal,2024-06-28,12,152206.03,6293.6,145912.43,12159.37,2024-08-07,2025-11-14,High Value
+392,Pratyush Varghese,pratyush.varghese392@icloud.com,+91-8902990996,Male,Bengaluru,Karnataka,2024-08-05,9,145745.28,567.77,145177.51,16130.83,2025-03-15,2025-11-01,High Value
+587,Jasmit Dara,jasmit.dara587@icloud.com,+91-7280089806,Female,Visakhapatnam,Andhra Pradesh,2024-06-15,10,145652.28,587.9,145064.38,14506.44,2024-07-26,2025-12-19,High Value
+431,Farhan Bawa,farhan.bawa431@yahoo.co.in,+91-9970471079,Male,Hyderabad,Telangana,2025-10-24,8,145034.01,0.0,145034.01,18129.25,2025-11-02,2025-12-08,High Value
+507,Raksha Sastry,raksha.sastry507@rediffmail.com,+91-8196725534,Female,Hyderabad,Telangana,2024-12-05,10,144399.76,0.0,144399.76,14439.98,2024-12-12,2025-04-25,High Value
+208,Anvi Palan,anvi.palan208@yahoo.co.in,+91-8141127742,Female,Ahmedabad,Gujarat,2022-10-25,8,144894.81,498.5,144396.31,18049.54,2023-04-30,2025-10-01,High Value
+589,Amara Patel,amara.patel589@yahoo.co.in,+91-9290505619,Female,Ahmedabad,Gujarat,2024-10-30,8,143700.43,0.0,143700.43,17962.55,2024-11-11,2025-12-04,High Value
+508,Lohit Raja,lohit.raja508@yahoo.co.in,+91-6417851397,Male,Mumbai,Maharashtra,2024-03-27,8,143323.82,0.0,143323.82,17915.48,2024-09-12,2025-09-09,High Value
+83,Aarav Ramakrishnan,aarav.ramakrishnan83@outlook.com,+91-9954942461,Male,Pune,Maharashtra,2023-03-17,9,143209.85,0.0,143209.85,15912.21,2023-06-04,2025-11-24,High Value
+117,Ethan Sani,ethan.sani117@gmail.com,+91-6200082623,Male,Vijayawada,Andhra Pradesh,2022-09-24,9,143181.62,0.0,143181.62,15909.07,2023-01-13,2025-12-14,High Value
+752,Arjun Konda,arjun.konda752@outlook.com,+91-9837716816,Male,Ahmedabad,Gujarat,2025-11-01,7,143008.38,0.0,143008.38,20429.77,2025-11-09,2025-12-25,High Value
+57,Irya Muni,irya.muni57@outlook.com,+91-7816070802,Female,Mumbai,Maharashtra,2022-12-27,9,141540.8,0.0,141540.8,15726.76,2023-05-02,2025-11-01,High Value
+750,Harshil Bhavsar,harshil.bhavsar750@rediffmail.com,+91-7932722445,Male,Hyderabad,Telangana,2025-06-17,12,141484.11,0.0,141484.11,11790.34,2025-06-29,2025-12-29,High Value
+380,Ishanvi Biswas,ishanvi.biswas380@gmail.com,+91-9206917560,Female,Pune,Maharashtra,2023-04-17,11,149233.46,7800.87,141432.59,12857.51,2023-08-25,2025-12-18,High Value
+266,Falguni Lata,falguni.lata266@yahoo.co.in,+91-6440419907,Female,Mumbai,Maharashtra,2023-02-01,12,140983.6,0.0,140983.6,11748.63,2023-02-27,2025-09-18,High Value
+658,Sachi Divan,sachi.divan658@gmail.com,+91-9481734198,Female,Chennai,Tamil Nadu,2023-12-05,12,140877.95,0.0,140877.95,11739.83,2024-03-19,2025-11-09,High Value
+931,Maanas Ganguly,maanas.ganguly931@icloud.com,+91-9660782698,Male,Mumbai,Maharashtra,2025-04-13,9,143637.71,3293.18,140344.53,15593.84,2025-04-26,2025-11-22,High Value
+770,Chaaya Sengupta,chaaya.sengupta770@rediffmail.com,+91-7630745374,Female,Hyderabad,Telangana,2025-02-01,7,140248.69,0.0,140248.69,20035.53,2025-06-05,2025-12-03,High Value
+712,Dhriti Shroff,dhriti.shroff712@outlook.com,+91-8516032315,Female,Delhi,Delhi,2024-11-15,6,141651.54,1439.81,140211.73,23368.62,2024-11-18,2025-04-09,High Value
+315,Abhimanyu Dhawan,abhimanyu.dhawan315@yahoo.co.in,+91-7281747678,Male,Pune,Maharashtra,2022-08-11,6,140105.13,0.0,140105.13,23350.86,2023-05-03,2025-11-16,High Value
+857,Guneet Shankar,guneet.shankar857@rediffmail.com,+91-6892109271,Male,Bengaluru,Karnataka,2025-01-11,9,140015.27,0.0,140015.27,15557.25,2025-01-24,2025-12-20,High Value
+782,Pranit Varghese,pranit.varghese782@outlook.com,+91-9723058861,Male,Vijayawada,Andhra Pradesh,2025-09-04,8,139869.31,0.0,139869.31,17483.66,2025-09-13,2025-12-26,High Value
+624,Fariq Narang,fariq.narang624@rediffmail.com,+91-8256598517,Male,Delhi,Delhi,2023-12-01,12,146601.38,7721.57,138979.81,11581.65,2023-12-20,2025-11-20,High Value
+633,Aarna Chokshi,aarna.chokshi633@rediffmail.com,+91-6279656450,Female,Kolkata,West Bengal,2024-01-05,12,138650.18,0.0,138650.18,11554.18,2024-01-29,2025-11-13,High Value
+744,Manthan Sheth,manthan.sheth744@outlook.com,+91-9323620127,Male,Chennai,Tamil Nadu,2025-11-17,6,140200.21,1788.12,138412.09,23068.68,2025-11-22,2025-12-26,High Value
+323,Teerth Chaudhari,teerth.chaudhari323@rediffmail.com,+91-6504982743,Male,Delhi,Delhi,2023-06-17,7,138390.59,0.0,138390.59,19770.08,2023-10-26,2025-10-13,High Value
+307,Ijaya Khare,ijaya.khare307@icloud.com,+91-9178151583,Female,Kolkata,West Bengal,2022-09-05,10,138273.91,0.0,138273.91,13827.39,2023-05-16,2025-12-28,High Value
+667,Victor Walia,victor.walia667@gmail.com,+91-9713119661,Male,Chennai,Tamil Nadu,2024-08-01,6,138214.3,0.0,138214.3,23035.72,2025-01-31,2025-10-27,High Value
+537,Bahadurjit Vora,bahadurjit.vora537@gmail.com,+91-9508956386,Male,Hyderabad,Telangana,2023-11-26,7,137814.18,0.0,137814.18,19687.74,2024-06-30,2025-11-25,High Value
+217,Lipika Naidu,lipika.naidu217@rediffmail.com,+91-6778321204,Female,Kolkata,West Bengal,2022-09-02,8,139661.88,1882.89,137778.99,17222.37,2023-07-09,2025-12-25,High Value
+358,Diya Sha,diya.sha358@gmail.com,+91-9958459117,Female,Bengaluru,Karnataka,2023-03-02,9,141617.7,4228.07,137389.63,15265.51,2023-08-22,2025-12-23,High Value
+336,Orinder Mistry,orinder.mistry336@rediffmail.com,+91-9413368711,Male,Mumbai,Maharashtra,2023-06-18,7,137801.12,567.77,137233.35,19604.76,2023-10-15,2025-11-01,High Value
+745,Unnati Wali,unnati.wali745@gmail.com,+91-8401141657,Female,Mumbai,Maharashtra,2025-01-16,9,137230.51,0.0,137230.51,15247.83,2025-06-08,2025-12-24,High Value
+7,Hardik Saini,hardik.saini7@yahoo.co.in,+91-9149203558,Male,Bengaluru,Karnataka,2023-05-05,7,139063.8,2219.93,136843.87,19549.12,2023-06-17,2025-12-17,High Value
+390,Ucchal Vora,ucchal.vora390@rediffmail.com,+91-7561052655,Female,Pune,Maharashtra,2024-05-18,12,136529.11,438.75,136090.36,11340.86,2024-07-09,2025-12-21,High Value
+496,Jeevika Devan,jeevika.devan496@outlook.com,+91-8210282113,Female,Delhi,Delhi,2024-07-27,6,135487.58,0.0,135487.58,22581.26,2024-08-04,2025-01-28,High Value
+549,Harish Barman,harish.barman549@yahoo.co.in,+91-6702728525,Male,Hyderabad,Telangana,2023-07-10,8,136025.21,1118.05,134907.16,16863.4,2023-07-22,2025-02-08,High Value
+212,Tarak Pathak,tarak.pathak212@icloud.com,+91-8871531100,Male,Bengaluru,Karnataka,2023-04-01,8,135832.44,1401.54,134430.9,16803.86,2023-04-24,2025-11-02,High Value
+849,Jairaj Verma,jairaj.verma849@outlook.com,+91-9219149420,Male,Mumbai,Maharashtra,2025-07-16,6,137411.45,3943.62,133467.83,22244.64,2025-09-02,2025-12-28,High Value
+663,Vrishti Bhatia,vrishti.bhatia663@rediffmail.com,+91-9933135507,Female,Mumbai,Maharashtra,2024-11-30,13,134070.9,1332.37,132738.53,10210.66,2024-12-19,2025-12-12,High Value
+463,Harini Dua,harini.dua463@outlook.com,+91-7880720904,Female,Hyderabad,Telangana,2024-08-08,7,132692.46,0.0,132692.46,18956.07,2024-12-26,2025-12-04,High Value
+941,Ekaraj Jhaveri,ekaraj.jhaveri941@outlook.com,+91-6538489918,Male,Kolkata,West Bengal,2025-05-11,6,131759.27,0.0,131759.27,21959.88,2025-06-13,2025-11-29,High Value
+650,Om Tripathi,om.tripathi650@gmail.com,+91-8160170716,Male,Pune,Maharashtra,2024-03-29,5,131333.29,0.0,131333.29,26266.66,2024-10-09,2025-05-25,High Value
+407,Triya Chandran,triya.chandran407@yahoo.co.in,+91-9693634042,Female,Bengaluru,Karnataka,2024-09-02,9,131040.11,0.0,131040.11,14560.01,2024-11-16,2025-11-04,High Value
+252,Daniel Saha,daniel.saha252@gmail.com,+91-6154930149,Male,Delhi,Delhi,2023-03-19,6,130771.9,0.0,130771.9,21795.32,2023-11-18,2025-03-15,High Value
+280,Ojas Nagi,ojas.nagi280@yahoo.co.in,+91-6447464644,Male,Hyderabad,Telangana,2025-07-21,7,130696.03,0.0,130696.03,18670.86,2025-09-04,2025-11-26,High Value
+314,Daksha Vora,daksha.vora314@rediffmail.com,+91-7376302498,Female,Kolkata,West Bengal,2023-06-26,5,130371.86,0.0,130371.86,26074.37,2024-02-22,2025-03-20,High Value
+959,Ekantika Mander,ekantika.mander959@yahoo.co.in,+91-6366629382,Other,Delhi,Delhi,2025-07-09,6,133847.95,3496.15,130351.8,21725.3,2025-08-02,2025-12-14,High Value
+689,Mekhala Bhargava,mekhala.bhargava689@icloud.com,+91-8360183853,Female,Bengaluru,Karnataka,2023-09-12,7,137375.35,7113.81,130261.54,18608.79,2023-12-03,2025-11-27,High Value
+396,Alexander Bhat,alexander.bhat396@gmail.com,+91-6643968992,Male,Chennai,Tamil Nadu,2024-04-19,8,159479.37,29352.84,130126.53,16265.82,2024-05-08,2025-11-14,High Value
+976,Waida Bobal,waida.bobal976@outlook.com,+91-9898649166,Female,Delhi,Delhi,2025-02-06,5,130360.75,312.02,130048.73,26009.75,2025-08-10,2025-12-01,High Value
+188,Shravya Bala,shravya.bala188@gmail.com,+91-6969533218,Female,Chennai,Tamil Nadu,2023-03-20,9,129458.13,0.0,129458.13,14384.24,2024-02-06,2025-06-12,High Value
+943,Meera Yohannan,meera.yohannan943@yahoo.co.in,+91-7610265498,Female,Kolkata,West Bengal,2025-07-08,7,129628.82,508.75,129120.07,18445.72,2025-07-20,2025-11-30,High Value
+371,Tanvi Mammen,tanvi.mammen371@rediffmail.com,+91-8761587312,Female,Pune,Maharashtra,2022-08-11,9,131185.18,2390.36,128794.82,14310.54,2023-04-20,2025-11-16,High Value
+742,Shravya Wadhwa,shravya.wadhwa742@rediffmail.com,+91-9793263796,Female,Delhi,Delhi,2025-03-11,11,141317.53,12665.68,128651.85,11695.62,2025-05-13,2025-11-13,High Value
+268,Mitesh Mani,mitesh.mani268@yahoo.co.in,+91-7145168545,Male,Visakhapatnam,Andhra Pradesh,2022-10-26,6,130108.29,1989.04,128269.25,21378.21,2023-02-17,2025-02-04,High Value
+608,Banjeet Bath,banjeet.bath608@rediffmail.com,+91-9699825163,Male,Delhi,Delhi,2023-10-20,7,137462.73,9285.53,128177.2,18311.03,2024-04-17,2025-09-21,High Value
+215,Lopa Yohannan,lopa.yohannan215@outlook.com,+91-9470228863,Female,Pune,Maharashtra,2022-10-02,7,128149.18,0.0,128149.18,18307.03,2023-07-29,2025-04-07,High Value
+332,Eshana Kata,eshana.kata332@outlook.com,+91-8865694462,Female,Hyderabad,Telangana,2022-07-08,10,142812.7,14949.47,127863.23,12786.32,2023-05-14,2025-12-10,High Value
+705,Champak Goyal,champak.goyal705@icloud.com,+91-8322003929,Male,Delhi,Delhi,2023-11-19,8,134598.87,6811.29,127837.58,15979.7,2024-01-19,2025-10-04,High Value
+575,Rajeshri Rao,rajeshri.rao575@yahoo.co.in,+91-6485253781,Female,Bengaluru,Karnataka,2023-08-11,10,148715.95,20988.04,127727.91,12772.79,2023-09-03,2025-10-10,High Value
+206,Baljiwan Kibe,baljiwan.kibe206@rediffmail.com,+91-7128636900,Male,Hyderabad,Telangana,2022-12-30,10,127613.2,0.0,127613.2,12761.32,2023-01-26,2025-12-16,High Value
+947,Manya Date,manya.date947@rediffmail.com,+91-9394244475,Female,Kolkata,West Bengal,2025-02-11,13,131697.89,4306.15,127391.74,9799.36,2025-03-21,2025-12-18,High Value
+899,Tanay Shere,tanay.shere899@yahoo.co.in,+91-6493486679,Male,Bengaluru,Karnataka,2025-10-29,10,168128.12,41119.76,127008.36,12700.84,2025-11-05,2025-12-10,High Value
+715,Manbir Pillai,manbir.pillai715@gmail.com,+91-6873309842,Male,Mumbai,Maharashtra,2024-05-16,8,126819.72,0.0,126819.72,15852.47,2024-08-18,2025-10-27,High Value
+271,Xiti Sarma,xiti.sarma271@yahoo.co.in,+91-8156361897,Female,Mumbai,Maharashtra,2022-07-22,6,130003.51,3203.72,126799.79,21133.3,2023-05-08,2025-08-03,High Value
+963,Gaurangi Sastry,gaurangi.sastry963@yahoo.co.in,+91-9723293073,Female,Bengaluru,Karnataka,2025-04-02,8,131753.15,5103.72,126649.43,15831.18,2025-05-23,2025-12-23,High Value
+18,Ishaan Mann,ishaan.mann18@yahoo.co.in,+91-8501486939,Male,Bengaluru,Karnataka,2023-06-26,11,131763.17,5329.94,126433.23,11493.93,2023-09-06,2025-10-16,High Value
+485,Gaurika Bhatti,gaurika.bhatti485@yahoo.co.in,+91-7880126986,Prefer not to say,Chennai,Tamil Nadu,2024-02-13,5,125107.44,0.0,125107.44,25021.49,2024-07-06,2025-03-20,High Value
+264,Kevin Hora,kevin.hora264@yahoo.co.in,+91-6672440825,Male,Delhi,Delhi,2022-11-23,9,124997.25,0.0,124997.25,13888.58,2023-08-06,2025-10-04,High Value
+893,Priya Soni,priya.soni893@gmail.com,+91-9120193226,Female,Pune,Maharashtra,2025-09-05,8,124806.7,0.0,124806.7,15600.84,2025-09-14,2025-12-28,High Value
+453,Chanchal Sarkar,chanchal.sarkar453@rediffmail.com,+91-8158524142,Female,Hyderabad,Telangana,2024-07-04,10,131515.93,7073.87,124442.06,12444.21,2024-10-11,2025-12-28,High Value
+521,Nathaniel Chaudhary,nathaniel.chaudhary521@rediffmail.com,+91-6439368482,Male,Vijayawada,Andhra Pradesh,2024-05-05,6,123599.35,0.0,123599.35,20599.89,2024-10-18,2025-11-07,High Value
+701,Om Merchant,om.merchant701@yahoo.co.in,+91-9472352086,Male,Mumbai,Maharashtra,2024-06-25,7,123408.46,0.0,123408.46,17629.78,2024-11-15,2025-09-26,High Value
+574,Balvan Devan,balvan.devan574@yahoo.co.in,+91-8913043828,Male,Hyderabad,Telangana,2024-12-08,7,123013.44,0.0,123013.44,17573.35,2025-01-15,2025-12-29,High Value
+649,Ronith Mistry,ronith.mistry649@rediffmail.com,+91-7943666157,Male,Vijayawada,Andhra Pradesh,2024-11-22,6,122949.72,0.0,122949.72,20491.62,2024-12-16,2025-12-01,High Value
+495,Panini Sunder,panini.sunder495@icloud.com,+91-8119237294,Female,Chennai,Tamil Nadu,2023-07-05,7,124126.98,1474.99,122651.99,17521.71,2023-08-05,2025-11-06,High Value
+743,Jasmit Aggarwal,jasmit.aggarwal743@outlook.com,+91-6941801815,Female,Visakhapatnam,Andhra Pradesh,2025-07-31,11,124071.15,1487.86,122583.29,11143.94,2025-08-10,2025-11-30,High Value
+566,Barkha Borde,barkha.borde566@gmail.com,+91-7765200007,Female,Ahmedabad,Gujarat,2025-08-16,10,121983.88,0.0,121983.88,12198.39,2025-08-23,2025-12-15,High Value
+220,Ranveer Nayar,ranveer.nayar220@outlook.com,+91-9804086195,Male,Bengaluru,Karnataka,2022-11-17,9,121673.14,0.0,121673.14,13519.24,2023-03-13,2025-12-24,High Value
+720,Janani Kota,janani.kota720@icloud.com,+91-8522052175,Female,Mumbai,Maharashtra,2024-08-27,7,121667.25,0.0,121667.25,17381.04,2024-09-11,2025-04-22,High Value
+180,Advaith Rai,advaith.rai180@gmail.com,+91-8567804106,Male,Mumbai,Maharashtra,2023-03-29,6,121660.33,0.0,121660.33,20276.72,2023-05-17,2024-11-05,High Value
+987,Nakul Dey,nakul.dey987@yahoo.co.in,+91-6148596177,Male,Mumbai,Maharashtra,2025-02-12,11,123275.43,2611.9,120663.53,10969.41,2025-02-20,2025-12-02,High Value
+378,Jagvi Bail,jagvi.bail378@rediffmail.com,+91-7168000803,Female,Mumbai,Maharashtra,2023-03-01,8,120571.61,0.0,120571.61,15071.45,2023-09-30,2025-12-20,High Value
+414,Darsh Roy,darsh.roy414@yahoo.co.in,+91-6628311983,Male,Vijayawada,Andhra Pradesh,2023-08-31,11,153882.6,33421.48,120461.12,10951.01,2023-12-11,2025-12-20,High Value
+773,Anmol Bora,anmol.bora773@rediffmail.com,+91-7195871622,Male,Hyderabad,Telangana,2025-10-26,8,119978.24,0.0,119978.24,14997.28,2025-11-01,2025-12-31,High Value
+152,Warjas Gara,warjas.gara152@icloud.com,+91-8729624046,Male,Kolkata,West Bengal,2024-10-13,7,123636.18,4093.7,119542.48,17077.5,2024-11-09,2025-12-04,High Value
+291,Urvashi Sundaram,urvashi.sundaram291@gmail.com,+91-9606882594,Female,Bengaluru,Karnataka,2022-06-17,9,126091.29,6946.15,119145.14,13238.35,2023-09-01,2025-07-27,High Value
+926,Yug Rege,yug.rege926@gmail.com,+91-9735509839,Male,Bengaluru,Karnataka,2025-06-22,7,118921.85,0.0,118921.85,16988.84,2025-07-03,2025-11-16,High Value
+737,Gautam Deshmukh,gautam.deshmukh737@yahoo.co.in,+91-8860839571,Male,Vijayawada,Andhra Pradesh,2025-05-29,10,138999.6,20525.64,118473.96,11847.4,2025-06-30,2025-12-24,High Value
+403,Yashawini Sani,yashawini.sani403@gmail.com,+91-7966625455,Female,Bengaluru,Karnataka,2024-09-12,7,118449.72,0.0,118449.72,16921.39,2024-11-19,2025-12-13,High Value
+814,Samaksh Raghavan,samaksh.raghavan814@rediffmail.com,+91-8250262600,Male,Bengaluru,Karnataka,2025-01-19,10,122622.68,4760.43,117862.25,11786.23,2025-02-10,2025-04-28,High Value
+158,Balhaar Shah,balhaar.shah158@gmail.com,+91-6864935082,Male,Hyderabad,Telangana,2023-01-14,8,122105.5,4466.28,117639.22,14704.9,2023-04-25,2025-04-27,High Value
+145,Manbir Datta,manbir.datta145@icloud.com,+91-7755070775,Male,Chennai,Tamil Nadu,2022-09-22,10,117168.56,0.0,117168.56,11716.86,2023-01-31,2025-11-26,High Value
+890,Devika Dhar,devika.dhar890@rediffmail.com,+91-7434549462,Female,Hyderabad,Telangana,2025-07-05,10,116213.64,0.0,116213.64,11621.36,2025-10-01,2025-12-01,High Value
+162,Imaran Goda,imaran.goda162@rediffmail.com,+91-9435596237,Male,Bengaluru,Karnataka,2023-01-05,6,123857.15,8322.04,115535.11,19255.85,2024-09-24,2025-12-18,High Value
+826,Jai Ramachandran,jai.ramachandran826@rediffmail.com,+91-6356896763,Male,Chennai,Tamil Nadu,2025-03-31,8,115508.62,0.0,115508.62,14438.58,2025-06-28,2025-11-03,High Value
+301,Bakhshi Majumdar,bakhshi.majumdar301@outlook.com,+91-9697771523,Male,Ahmedabad,Gujarat,2023-03-30,6,115475.63,0.0,115475.63,19245.94,2023-12-06,2025-12-10,High Value
+272,Anusha Sankaran,anusha.sankaran272@yahoo.co.in,+91-9690936560,Female,Mumbai,Maharashtra,2022-08-20,8,115268.71,0.0,115268.71,14408.59,2023-11-10,2025-12-05,High Value
+305,Wyatt Pai,wyatt.pai305@rediffmail.com,+91-8517061783,Male,Bengaluru,Karnataka,2022-10-03,9,115576.65,1338.52,114238.13,12693.13,2023-02-05,2025-04-05,High Value
+665,Nicholas Sridhar,nicholas.sridhar665@rediffmail.com,+91-8758245879,Male,Mumbai,Maharashtra,2024-04-15,1,114096.41,0.0,114096.41,114096.41,2025-09-28,2025-09-28,High Value
+219,Keya Shetty,keya.shetty219@icloud.com,+91-6975535611,Female,Delhi,Delhi,2023-03-06,9,113990.37,0.0,113990.37,12665.6,2023-09-02,2025-11-30,High Value
+585,Mohini Mital,mohini.mital585@icloud.com,+91-9872608028,Female,Visakhapatnam,Andhra Pradesh,2024-04-16,8,113904.95,0.0,113904.95,14238.12,2024-05-23,2025-11-07,High Value
+425,Sai Boase,sai.boase425@outlook.com,+91-9145844821,Male,Hyderabad,Telangana,2024-10-15,8,140105.49,26259.85,113845.64,14230.71,2024-12-25,2025-11-23,High Value
+234,Krishna Mohan,krishna.mohan234@rediffmail.com,+91-9487509692,Male,Delhi,Delhi,2023-03-11,5,113715.64,0.0,113715.64,22743.13,2023-10-13,2025-10-14,High Value
+856,Krishna Tandon,krishna.tandon856@icloud.com,+91-9414788293,Female,Vijayawada,Andhra Pradesh,2025-08-02,6,113668.43,0.0,113668.43,18944.74,2025-08-06,2025-12-24,High Value
+915,Devika Goswami,devika.goswami915@outlook.com,+91-8627722211,Female,Hyderabad,Telangana,2025-08-09,8,113599.79,0.0,113599.79,14199.97,2025-08-19,2025-12-19,High Value
+670,Maya Misra,maya.misra670@gmail.com,+91-7668031793,Female,Pune,Maharashtra,2023-08-11,6,113587.14,0.0,113587.14,18931.19,2025-01-15,2025-10-16,High Value
+992,Avni Khatri,avni.khatri992@rediffmail.com,+91-7194097510,Female,Hyderabad,Telangana,2025-03-06,7,126700.38,13350.36,113350.02,16192.86,2025-05-11,2025-12-17,High Value
+277,Timothy Mall,timothy.mall277@yahoo.co.in,+91-6392956587,Male,Kolkata,West Bengal,2022-09-07,7,112586.22,0.0,112586.22,16083.75,2023-05-21,2025-03-30,High Value
+319,Ranveer Nadig,ranveer.nadig319@icloud.com,+91-7675244407,Male,Hyderabad,Telangana,2023-01-01,6,112477.78,0.0,112477.78,18746.3,2023-01-28,2025-07-31,High Value
+200,Vritti Contractor,vritti.contractor200@gmail.com,+91-6491163514,Female,Pune,Maharashtra,2023-05-13,6,111977.71,0.0,111977.71,18662.95,2023-05-31,2025-01-01,High Value
+484,Omkaar Ben,omkaar.ben484@outlook.com,+91-7549431487,Male,Mumbai,Maharashtra,2024-08-18,9,111679.69,0.0,111679.69,12408.85,2025-01-20,2025-11-05,High Value
+283,Suhani Bansal,suhani.bansal283@outlook.com,+91-9785811060,Female,Mumbai,Maharashtra,2022-10-30,16,118224.57,7077.52,111147.05,6946.69,2023-04-26,2025-12-08,High Value
+815,Wazir Bhalla,wazir.bhalla815@gmail.com,+91-7636531772,Male,Vijayawada,Andhra Pradesh,2025-10-01,7,110944.41,103.42,110840.99,15834.43,2025-10-08,2025-12-19,High Value
+149,Henry Sani,henry.sani149@outlook.com,+91-8576078963,Male,Visakhapatnam,Andhra Pradesh,2023-01-14,9,110560.09,0.0,110560.09,12284.45,2023-08-12,2025-08-30,High Value
+646,Warjas Venkataraman,warjas.venkataraman646@yahoo.co.in,+91-7218494225,Male,Chennai,Tamil Nadu,2024-10-09,10,116241.12,6680.23,109560.89,10956.09,2024-10-11,2025-12-03,High Value
+424,Hemangini Dhar,hemangini.dhar424@outlook.com,+91-9123407763,Female,Bengaluru,Karnataka,2023-09-05,5,110895.62,1752.89,109142.73,21828.55,2024-06-02,2025-02-22,High Value
+316,Garima Borde,garima.borde316@gmail.com,+91-9179811669,Female,Hyderabad,Telangana,2023-05-09,5,109105.17,0.0,109105.17,21821.03,2023-10-20,2025-12-14,High Value
+704,Omisha Chadha,omisha.chadha704@yahoo.co.in,+91-6358085454,Female,Mumbai,Maharashtra,2023-12-04,9,113522.26,4564.84,108957.42,12106.38,2024-01-02,2025-05-19,High Value
+61,Aishani Karpe,aishani.karpe61@gmail.com,+91-7653462378,Female,Chennai,Tamil Nadu,2023-05-06,10,108640.34,0.0,108640.34,10864.03,2024-01-09,2025-11-14,High Value
+445,Jyoti Tella,jyoti.tella445@gmail.com,+91-7579565240,Female,Bengaluru,Karnataka,2023-07-12,6,108276.4,0.0,108276.4,18046.07,2023-09-24,2025-12-20,High Value
+67,Ekaja Solanki,ekaja.solanki67@rediffmail.com,+91-6991816852,Female,Mumbai,Maharashtra,2023-03-08,7,108195.03,0.0,108195.03,15456.43,2023-07-27,2025-10-02,High Value
+676,Anvi Mani,anvi.mani676@outlook.com,+91-7585764529,Female,Visakhapatnam,Andhra Pradesh,2024-10-01,7,108437.78,1154.48,107283.3,15326.19,2024-10-11,2025-06-30,High Value
+91,Bahadurjit Keer,bahadurjit.keer91@outlook.com,+91-8534222401,Male,Bengaluru,Karnataka,2023-05-21,6,114488.87,7213.15,107275.72,17879.29,2023-09-25,2025-12-02,High Value
+875,Balhaar Sen,balhaar.sen875@icloud.com,+91-7170991275,Male,Pune,Maharashtra,2025-10-30,9,109174.12,2198.65,106975.47,11886.16,2025-11-04,2025-12-24,High Value
+343,Aryan Taneja,aryan.taneja343@rediffmail.com,+91-7976704309,Male,Mumbai,Maharashtra,2022-12-19,7,118702.43,11752.53,106949.9,15278.56,2023-12-22,2025-02-13,High Value
+950,Ekta Luthra,ekta.luthra950@yahoo.co.in,+91-9530207385,Female,Chennai,Tamil Nadu,2025-04-13,11,111024.79,4079.44,106945.35,9722.3,2025-05-18,2025-12-16,High Value
+78,Guneet Bedi,guneet.bedi78@outlook.com,+91-8798086909,Prefer not to say,Pune,Maharashtra,2024-04-28,9,106314.52,0.0,106314.52,11812.72,2024-05-11,2025-12-10,High Value
+168,Vansha Dutt,vansha.dutt168@icloud.com,+91-7131088245,Female,Bengaluru,Karnataka,2022-09-01,9,106200.71,0.0,106200.71,11800.08,2023-08-08,2025-06-03,High Value
+231,Qarin Solanki,qarin.solanki231@gmail.com,+91-6285388355,Male,Mumbai,Maharashtra,2023-06-01,7,108305.49,2664.97,105640.52,15091.5,2023-08-26,2025-12-29,High Value
+611,Maanav Mittal,maanav.mittal611@gmail.com,+91-6780389168,Male,Chennai,Tamil Nadu,2024-02-11,7,105570.78,0.0,105570.78,15081.54,2024-06-01,2025-05-19,High Value
+192,Vasana Narain,vasana.narain192@gmail.com,+91-7201474984,Female,Chennai,Tamil Nadu,2023-03-13,11,106083.86,696.91,105386.95,9580.63,2024-05-16,2025-10-11,High Value
+688,Harish Mani,harish.mani688@yahoo.co.in,+91-6700539700,Male,Delhi,Delhi,2024-01-19,6,104242.98,0.0,104242.98,17373.83,2024-07-14,2025-02-07,High Value
+31,Zaid Randhawa,zaid.randhawa31@rediffmail.com,+91-6616854671,Male,Kolkata,West Bengal,2023-09-11,10,115473.37,11631.58,103841.79,10384.18,2023-10-09,2025-11-09,High Value
+112,Aarav Nath,aarav.nath112@rediffmail.com,+91-6409471503,Male,Visakhapatnam,Andhra Pradesh,2023-05-06,9,103430.53,0.0,103430.53,11492.28,2023-12-21,2025-12-28,High Value
+26,Krishna Kanda,krishna.kanda26@icloud.com,+91-6360916298,Male,Kolkata,West Bengal,2023-01-29,7,103114.19,0.0,103114.19,14730.6,2024-04-29,2025-01-24,High Value
+505,Jackson Walla,jackson.walla505@rediffmail.com,+91-7272199842,Male,Delhi,Delhi,2023-08-10,6,102854.42,0.0,102854.42,17142.4,2023-11-05,2025-12-24,High Value
+278,Tejas Swamy,tejas.swamy278@outlook.com,+91-8115122787,Male,Mumbai,Maharashtra,2023-06-13,10,106621.72,4193.26,102428.46,10242.85,2023-07-10,2025-11-27,High Value
+402,Zilmil Menon,zilmil.menon402@outlook.com,+91-8499291766,Female,Pune,Maharashtra,2023-11-07,7,102361.3,0.0,102361.3,14623.04,2023-12-01,2025-02-15,High Value
+924,Xavier Deshpande,xavier.deshpande924@rediffmail.com,+91-7278914614,Male,Bengaluru,Karnataka,2025-11-11,7,102277.43,0.0,102277.43,14611.06,2025-11-25,2025-12-31,High Value
+612,Jason Ravi,jason.ravi612@outlook.com,+91-9852498189,Male,Bengaluru,Karnataka,2024-03-26,6,102202.16,0.0,102202.16,17033.69,2024-03-28,2025-12-09,High Value
+103,Farhan Sarma,farhan.sarma103@rediffmail.com,+91-6840206617,Male,Mumbai,Maharashtra,2023-04-01,10,101037.95,0.0,101037.95,10103.8,2023-07-11,2025-12-12,High Value
+799,Aayush Kamdar,aayush.kamdar799@icloud.com,+91-9836049538,Male,Mumbai,Maharashtra,2025-08-17,8,103226.7,2199.81,101026.89,12628.36,2025-08-25,2025-12-08,High Value
+287,Avi Guha,avi.guha287@icloud.com,+91-8276670424,Male,Kolkata,West Bengal,2022-11-15,6,102211.03,1282.41,100928.62,16821.44,2023-10-16,2025-10-30,High Value
+138,Girish Kumar,girish.kumar138@outlook.com,+91-8774576271,Male,Ahmedabad,Gujarat,2022-07-20,12,172111.6,71275.36,100836.24,8403.02,2023-01-29,2025-12-10,High Value
+735,Ayushman Biswas,ayushman.biswas735@icloud.com,+91-7558545314,Male,Kolkata,West Bengal,2025-11-08,4,100701.65,0.0,100701.65,25175.41,2025-11-27,2025-12-29,High Value
+632,Vrinda Mangal,vrinda.mangal632@outlook.com,+91-6391250425,Female,Pune,Maharashtra,2024-09-28,10,100323.06,0.0,100323.06,10032.31,2024-10-14,2025-03-22,High Value
+90,Chaitaly Grewal,chaitaly.grewal90@rediffmail.com,+91-8841536135,Female,Chennai,Tamil Nadu,2023-01-30,7,102023.32,1761.86,100261.46,14323.07,2023-10-15,2025-11-28,High Value
+896,Dakshesh Bajaj,dakshesh.bajaj896@gmail.com,+91-8901224008,Male,Visakhapatnam,Andhra Pradesh,2025-05-23,6,100239.53,0.0,100239.53,16706.59,2025-07-08,2025-11-22,High Value
+322,Maanas Karan,maanas.karan322@yahoo.co.in,+91-7834484102,Male,Chennai,Tamil Nadu,2022-07-12,8,105070.96,4865.88,100205.08,12525.64,2023-05-04,2025-11-06,High Value
+517,Agastya Sachdeva,agastya.sachdeva517@outlook.com,+91-9564766900,Male,Delhi,Delhi,2024-03-11,7,101014.39,1832.26,99182.13,14168.88,2024-04-08,2025-12-05,High Value
+528,Kashish Mitra,kashish.mitra528@yahoo.co.in,+91-7215712585,Female,Hyderabad,Telangana,2024-08-28,10,99176.54,0.0,99176.54,9917.65,2024-10-22,2025-12-15,High Value
+725,Falan Gala,falan.gala725@rediffmail.com,+91-7772648626,Male,Hyderabad,Telangana,2025-04-03,6,99168.04,0.0,99168.04,16528.01,2025-04-19,2025-12-02,High Value
+969,Rudra Mody,rudra.mody969@icloud.com,+91-6591515743,Male,Hyderabad,Telangana,2025-09-10,10,98360.39,0.0,98360.39,9836.04,2025-09-14,2025-12-21,High Value
+522,Oliver Dhingra,oliver.dhingra522@rediffmail.com,+91-9698214865,Male,Kolkata,West Bengal,2023-07-01,11,97798.28,0.0,97798.28,8890.75,2023-09-24,2025-11-26,High Value
+22,Raagini Kadakia,raagini.kadakia22@icloud.com,+91-6327416584,Female,Pune,Maharashtra,2025-07-22,8,96942.84,0.0,96942.84,12117.86,2025-08-19,2025-12-20,High Value
+350,Sarthak Gill,sarthak.gill350@yahoo.co.in,+91-8578651079,Male,Mumbai,Maharashtra,2022-12-09,7,97187.42,840.75,96346.67,13763.81,2023-01-08,2025-05-07,High Value
+654,Mitesh Bala,mitesh.bala654@icloud.com,+91-9371992483,Male,Chennai,Tamil Nadu,2024-11-04,5,96322.37,0.0,96322.37,19264.47,2024-12-10,2025-12-27,High Value
+572,Anamika Dube,anamika.dube572@icloud.com,+91-6802128517,Female,Mumbai,Maharashtra,2023-11-30,7,108119.94,12325.72,95794.22,13684.89,2023-12-12,2025-12-06,High Value
+143,Yashica More,yashica.more143@rediffmail.com,+91-7196961971,Female,Hyderabad,Telangana,2025-05-01,10,96271.93,523.88,95748.05,9574.81,2025-05-30,2025-12-05,High Value
+369,Ubika Dubey,ubika.dubey369@yahoo.co.in,+91-7134607126,Female,Bengaluru,Karnataka,2023-01-17,7,95230.68,250.0,94980.68,13568.67,2023-07-05,2025-12-27,High Value
+763,Turvi Rege,turvi.rege763@outlook.com,+91-7586708987,Female,Hyderabad,Telangana,2025-09-07,7,100227.95,5579.43,94648.52,13521.22,2025-09-12,2025-12-17,High Value
+942,Ayushman Panchal,ayushman.panchal942@gmail.com,+91-7685989264,Male,Delhi,Delhi,2025-08-05,8,94488.14,0.0,94488.14,11811.02,2025-08-21,2025-12-22,High Value
+591,Eiravati Chadha,eiravati.chadha591@rediffmail.com,+91-6497689759,Female,Chennai,Tamil Nadu,2023-08-14,7,98595.2,4166.62,94428.58,13489.8,2023-10-25,2025-11-13,High Value
+709,Omya Mittal,omya.mittal709@outlook.com,+91-8936560721,Female,Hyderabad,Telangana,2024-01-09,7,94201.0,0.0,94201.0,13457.29,2024-01-28,2025-07-26,High Value
+824,Ekbal Rao,ekbal.rao824@icloud.com,+91-6935007826,Male,Hyderabad,Telangana,2025-03-22,4,94708.7,522.04,94186.66,23546.67,2025-04-25,2025-10-06,High Value
+125,Nathaniel Chokshi,nathaniel.chokshi125@yahoo.co.in,+91-7207765664,Other,Hyderabad,Telangana,2023-01-12,6,93911.55,0.0,93911.55,15651.93,2024-01-20,2025-12-26,High Value
+623,Rehaan Sahota,rehaan.sahota623@yahoo.co.in,+91-8974230575,Male,Pune,Maharashtra,2023-10-11,6,93199.26,0.0,93199.26,15533.21,2023-11-12,2025-12-29,High Value
+798,Kala Bir,kala.bir798@yahoo.co.in,+91-7687994511,Female,Chennai,Tamil Nadu,2025-01-06,6,92832.15,0.0,92832.15,15472.03,2025-01-12,2025-11-09,High Value
+318,Rushil Buch,rushil.buch318@icloud.com,+91-6807901168,Male,Hyderabad,Telangana,2023-02-05,6,92756.34,0.0,92756.34,15459.39,2023-03-27,2025-10-14,High Value
+985,Daksha Dey,daksha.dey985@icloud.com,+91-6543476209,Female,Mumbai,Maharashtra,2025-02-18,10,94691.76,2042.38,92649.38,9264.94,2025-04-06,2025-11-13,High Value
+877,Zehaan Sahota,zehaan.sahota877@yahoo.co.in,+91-6410808710,Male,Delhi,Delhi,2025-10-11,7,92632.73,0.0,92632.73,13233.25,2025-11-03,2025-12-20,High Value
+554,David Pillai,david.pillai554@rediffmail.com,+91-9901967913,Male,Hyderabad,Telangana,2023-12-05,7,92135.02,0.0,92135.02,13162.15,2023-12-25,2025-10-02,High Value
+63,Bhanumati Karnik,bhanumati.karnik63@gmail.com,+91-6545002643,Female,Delhi,Delhi,2023-04-19,7,94424.21,2848.1,91576.11,13082.3,2023-05-29,2025-11-18,High Value
+698,Madhavi Hans,madhavi.hans698@outlook.com,+91-9120485196,Female,Kolkata,West Bengal,2024-04-25,5,91563.98,0.0,91563.98,18312.8,2025-02-04,2025-10-23,High Value
+678,Aahana Srinivas,aahana.srinivas678@yahoo.co.in,+91-7123301671,Prefer not to say,Ahmedabad,Gujarat,2024-04-08,6,91328.43,0.0,91328.43,15221.41,2024-06-08,2025-11-07,High Value
+493,Radhika Badami,radhika.badami493@icloud.com,+91-8625679392,Female,Hyderabad,Telangana,2023-09-29,10,91057.1,0.0,91057.1,9105.71,2023-12-06,2025-12-21,High Value
+532,Yasti Khurana,yasti.khurana532@icloud.com,+91-6549537843,Female,Bengaluru,Karnataka,2024-03-11,6,91031.81,0.0,91031.81,15171.97,2024-06-19,2025-11-15,High Value
+385,Harita Choudhary,harita.choudhary385@gmail.com,+91-9846891707,Female,Kolkata,West Bengal,2024-12-17,8,92094.68,1169.79,90924.89,11365.61,2025-02-23,2025-12-26,High Value
+383,Aadhya Malhotra,aadhya.malhotra383@yahoo.co.in,+91-9525568516,Female,Pune,Maharashtra,2024-05-08,8,91948.54,1055.84,90892.7,11361.59,2024-06-10,2025-10-30,High Value
+769,Lakshmi Jani,lakshmi.jani769@yahoo.co.in,+91-7535717670,Female,Delhi,Delhi,2025-02-05,11,90878.35,0.0,90878.35,8261.67,2025-02-09,2025-12-16,High Value
+52,Jai Brar,jai.brar52@gmail.com,+91-7477040284,Male,Delhi,Delhi,2023-04-25,10,90759.2,0.0,90759.2,9075.92,2023-08-21,2025-04-28,High Value
+468,Bahadurjit Singh,bahadurjit.singh468@rediffmail.com,+91-7499905152,Male,Mumbai,Maharashtra,2023-07-21,9,90748.37,0.0,90748.37,10083.15,2023-07-23,2025-12-13,High Value
+224,Manya Anne,manya.anne224@yahoo.co.in,+91-6477470703,Female,Hyderabad,Telangana,2023-01-15,5,90102.35,496.79,89605.56,17921.11,2023-05-08,2024-10-22,High Value
+586,Owen Pathak,owen.pathak586@rediffmail.com,+91-8335540097,Prefer not to say,Chennai,Tamil Nadu,2024-08-24,6,89320.63,0.0,89320.63,14886.77,2024-08-26,2025-12-18,High Value
+328,Elijah Konda,elijah.konda328@icloud.com,+91-7512151733,Male,Pune,Maharashtra,2023-06-22,7,89554.99,323.25,89231.74,12747.39,2023-07-08,2025-10-16,High Value
+157,Krisha Soman,krisha.soman157@icloud.com,+91-7591819409,Female,Vijayawada,Andhra Pradesh,2023-04-26,5,89283.38,386.79,88896.59,17779.32,2023-07-25,2025-08-03,High Value
+514,Madhavi Sengupta,madhavi.sengupta514@yahoo.co.in,+91-6936621291,Female,Chennai,Tamil Nadu,2024-07-02,4,88239.6,0.0,88239.6,22059.9,2024-08-04,2025-03-04,High Value
+775,Osha Mitter,osha.mitter775@outlook.com,+91-9403019866,Female,Bengaluru,Karnataka,2025-01-16,5,88321.86,131.52,88190.34,17638.07,2025-03-17,2025-10-25,High Value
+691,Gagan Sahni,gagan.sahni691@gmail.com,+91-7281736451,Male,Chennai,Tamil Nadu,2024-06-23,8,88146.84,0.0,88146.84,11018.36,2024-11-12,2025-11-23,High Value
+75,Udarsh Dey,udarsh.dey75@icloud.com,+91-9190137896,Male,Mumbai,Maharashtra,2023-04-26,10,96769.7,9114.53,87655.17,8765.52,2023-09-18,2025-12-26,High Value
+284,Chaitanya Murty,chaitanya.murty284@rediffmail.com,+91-7546510829,Male,Delhi,Delhi,2023-05-26,9,88409.9,822.55,87587.35,9731.93,2023-12-18,2025-11-06,High Value
+970,Tanish Chand,tanish.chand970@gmail.com,+91-8405067716,Male,Kolkata,West Bengal,2025-04-03,5,87508.07,0.0,87508.07,17501.61,2025-04-26,2025-10-20,High Value
+954,Yagnesh Narang,yagnesh.narang954@gmail.com,+91-8195537862,Male,Bengaluru,Karnataka,2025-08-25,8,87432.31,0.0,87432.31,10929.04,2025-08-31,2025-12-31,High Value
+270,Tamanna Magar,tamanna.magar270@yahoo.co.in,+91-9761078179,Female,Delhi,Delhi,2023-06-15,6,122868.86,35938.64,87130.22,14521.7,2023-06-24,2025-05-27,High Value
+860,Ranveer Narayan,ranveer.narayan860@outlook.com,+91-8619952085,Male,Vijayawada,Andhra Pradesh,2025-07-10,5,87051.71,0.0,87051.71,17410.34,2025-08-15,2025-12-03,High Value
+865,Madhav Swaminathan,madhav.swaminathan865@yahoo.co.in,+91-6443831389,Male,Hyderabad,Telangana,2025-03-21,7,87018.33,0.0,87018.33,12431.19,2025-05-24,2025-12-20,High Value
+256,Bhanumati Chaudhary,bhanumati.chaudhary256@icloud.com,+91-6259923818,Female,Ahmedabad,Gujarat,2023-04-07,8,86928.84,0.0,86928.84,10866.11,2024-04-06,2025-09-20,High Value
+334,Aayush Shroff,aayush.shroff334@outlook.com,+91-9242278314,Male,Bengaluru,Karnataka,2022-07-15,4,86901.49,0.0,86901.49,21725.37,2023-07-26,2025-11-03,High Value
+198,Krishna Iyengar,krishna.iyengar198@icloud.com,+91-9810741110,Female,Ahmedabad,Gujarat,2022-11-20,7,86456.47,0.0,86456.47,12350.92,2023-03-17,2025-10-25,High Value
+786,Indrajit Dhingra,indrajit.dhingra786@icloud.com,+91-7880579928,Male,Bengaluru,Karnataka,2025-10-16,6,85841.29,0.0,85841.29,14306.88,2025-11-02,2025-12-26,High Value
+621,Umang Kota,umang.kota621@outlook.com,+91-8389274886,Male,Visakhapatnam,Andhra Pradesh,2024-10-25,3,85653.86,0.0,85653.86,28551.29,2024-11-22,2025-03-21,High Value
+488,Chaitaly Dhaliwal,chaitaly.dhaliwal488@outlook.com,+91-6946205663,Female,Mumbai,Maharashtra,2024-06-04,5,85439.99,0.0,85439.99,17088.0,2024-08-26,2025-11-03,High Value
+464,Baljiwan Goel,baljiwan.goel464@outlook.com,+91-6113275526,Male,Pune,Maharashtra,2024-12-17,6,84837.09,0.0,84837.09,14139.52,2025-01-11,2025-11-22,High Value
+767,Ayush Sachar,ayush.sachar767@icloud.com,+91-6942150718,Male,Delhi,Delhi,2025-08-11,5,84568.43,0.0,84568.43,16913.69,2025-10-05,2025-12-14,High Value
+173,Madhavi Nayak,madhavi.nayak173@rediffmail.com,+91-7331465414,Female,Delhi,Delhi,2023-06-22,8,84156.41,0.0,84156.41,10519.55,2023-09-26,2025-12-11,High Value
+470,Baghyawati Pandey,baghyawati.pandey470@outlook.com,+91-6749591392,Female,Bengaluru,Karnataka,2023-09-30,10,93569.47,9660.22,83909.25,8390.93,2023-10-16,2025-04-29,High Value
+148,Aadi Modi,aadi.modi148@yahoo.co.in,+91-6803217037,Male,Kolkata,West Bengal,2022-07-21,6,83741.61,0.0,83741.61,13956.94,2023-08-05,2025-07-19,High Value
+116,Anita Pingle,anita.pingle116@rediffmail.com,+91-9130998324,Female,Chennai,Tamil Nadu,2023-04-19,10,85093.32,1367.12,83726.2,8372.62,2023-10-22,2025-12-04,High Value
+163,Vedika Bedi,vedika.bedi163@rediffmail.com,+91-9197951867,Female,Hyderabad,Telangana,2022-07-14,6,83465.63,0.0,83465.63,13910.94,2023-01-12,2025-12-06,High Value
+460,Indali Palla,indali.palla460@icloud.com,+91-8611382735,Female,Hyderabad,Telangana,2024-05-02,7,83282.38,0.0,83282.38,11897.48,2024-07-15,2025-04-05,High Value
+282,Tripti Tandon,tripti.tandon282@gmail.com,+91-9599714064,Female,Hyderabad,Telangana,2022-11-05,8,82972.53,0.0,82972.53,10371.57,2023-04-05,2025-12-28,High Value
+293,Nachiket Atwal,nachiket.atwal293@icloud.com,+91-8801726890,Male,Hyderabad,Telangana,2022-11-26,8,84291.89,1567.3,82824.59,10353.07,2023-01-14,2025-10-05,High Value
+436,Pooja Sani,pooja.sani436@yahoo.co.in,+91-6140763261,Female,Hyderabad,Telangana,2023-10-01,8,82798.44,0.0,82798.44,10349.81,2024-01-02,2025-12-23,High Value
+41,Aashi Contractor,aashi.contractor41@icloud.com,+91-9817112652,Female,Bengaluru,Karnataka,2023-03-11,7,82560.29,0.0,82560.29,11794.33,2024-04-07,2025-08-16,High Value
+800,Vedant Prakash,vedant.prakash800@gmail.com,+91-9161076482,Male,Chennai,Tamil Nadu,2025-11-01,6,82139.74,0.0,82139.74,13689.96,2025-11-07,2025-12-14,High Value
+93,Anmol Bumb,anmol.bumb93@outlook.com,+91-8229553265,Male,Bengaluru,Karnataka,2023-06-05,7,81375.77,0.0,81375.77,11625.11,2023-07-06,2025-08-28,High Value
+409,Joshua Prasad,joshua.prasad409@icloud.com,+91-9530489781,Male,Ahmedabad,Gujarat,2023-09-09,7,81153.06,0.0,81153.06,11593.29,2023-12-17,2025-12-01,High Value
+932,Yachana Vaidya,yachana.vaidya932@outlook.com,+91-6540513606,Female,Kolkata,West Bengal,2025-06-13,7,80211.4,0.0,80211.4,11458.77,2025-07-04,2025-11-23,High Value
+796,Bishakha Bava,bishakha.bava796@outlook.com,+91-6755503884,Female,Mumbai,Maharashtra,2025-05-20,5,79845.1,0.0,79845.1,15969.02,2025-05-30,2025-11-28,High Value
+76,Gavin Mallick,gavin.mallick76@rediffmail.com,+91-7327268503,Male,Mumbai,Maharashtra,2023-01-19,7,80976.54,1306.48,79670.06,11381.44,2023-07-03,2025-09-09,High Value
+919,Yagnesh Yogi,yagnesh.yogi919@icloud.com,+91-9921620818,Male,Mumbai,Maharashtra,2025-11-17,7,94172.89,14669.13,79503.76,11357.68,2025-11-26,2025-12-19,High Value
+442,Nihal Dar,nihal.dar442@outlook.com,+91-8290812817,Male,Visakhapatnam,Andhra Pradesh,2023-07-02,9,80400.01,1627.52,78772.49,8752.5,2023-11-08,2025-05-31,High Value
+601,Jeevika Pal,jeevika.pal601@rediffmail.com,+91-9168805869,Female,Bengaluru,Karnataka,2024-03-26,13,78633.2,0.0,78633.2,6048.71,2024-04-21,2025-10-21,High Value
+39,Devansh Rajan,devansh.rajan39@gmail.com,+91-9677280546,Prefer not to say,Delhi,Delhi,2022-09-18,6,78368.38,0.0,78368.38,13061.4,2023-09-29,2025-04-22,High Value
+804,Laksh Wason,laksh.wason804@yahoo.co.in,+91-9397735164,Male,Mumbai,Maharashtra,2025-02-01,9,78227.89,156.74,78071.15,8674.57,2025-03-01,2025-11-18,High Value
+476,Ijaya Nagy,ijaya.nagy476@outlook.com,+91-9406090918,Female,Mumbai,Maharashtra,2023-07-29,8,78599.28,774.01,77825.27,9728.16,2023-09-03,2025-12-04,High Value
+887,Zashil Dora,zashil.dora887@yahoo.co.in,+91-7500520940,Male,Mumbai,Maharashtra,2025-09-06,4,77609.2,0.0,77609.2,19402.3,2025-09-08,2025-12-13,High Value
+716,Janya Kanda,janya.kanda716@gmail.com,+91-9584912105,Female,Kolkata,West Bengal,2024-10-10,10,78311.29,900.95,77410.34,7741.03,2024-10-19,2025-12-17,High Value
+825,Mason Gaba,mason.gaba825@gmail.com,+91-7546915228,Male,Chennai,Tamil Nadu,2025-09-01,10,77163.13,0.0,77163.13,7716.31,2025-09-05,2025-12-28,High Value
+27,Baghyawati Karnik,baghyawati.karnik27@outlook.com,+91-6541417711,Female,Kolkata,West Bengal,2023-01-26,5,76384.61,0.0,76384.61,15276.92,2023-12-01,2025-11-09,High Value
+520,Rachit Kapur,rachit.kapur520@rediffmail.com,+91-6977357994,Male,Hyderabad,Telangana,2024-02-26,6,75818.4,0.0,75818.4,12636.4,2024-02-28,2025-12-14,High Value
+248,Deepa Bhattacharyya,deepa.bhattacharyya248@icloud.com,+91-7303832812,Female,Hyderabad,Telangana,2023-06-26,5,75745.86,0.0,75745.86,15149.17,2023-07-02,2025-09-20,High Value
+876,Wakeeta Rattan,wakeeta.rattan876@outlook.com,+91-6287789943,Female,Mumbai,Maharashtra,2025-10-12,7,75683.89,0.0,75683.89,10811.98,2025-10-29,2025-12-23,High Value
+466,Udarsh Naidu,udarsh.naidu466@rediffmail.com,+91-7511289794,Male,Delhi,Delhi,2024-11-09,6,76175.88,585.1,75590.78,12598.46,2024-11-16,2025-04-24,High Value
+462,Elijah Kunda,elijah.kunda462@gmail.com,+91-6184147554,Male,Bengaluru,Karnataka,2024-09-18,1,75582.46,0.0,75582.46,75582.46,2025-03-24,2025-03-24,High Value
+551,Warjas Kulkarni,warjas.kulkarni551@outlook.com,+91-9654982592,Male,Delhi,Delhi,2024-07-18,6,75475.47,0.0,75475.47,12579.25,2024-07-20,2025-10-22,High Value
+37,Chandani Batta,chandani.batta37@icloud.com,+91-7379995032,Female,Chennai,Tamil Nadu,2022-09-13,6,77124.98,1918.94,75206.04,12534.34,2023-05-27,2024-11-23,High Value
+886,Shivani Sheth,shivani.sheth886@outlook.com,+91-7835989586,Female,Hyderabad,Telangana,2025-07-05,8,80760.39,5578.46,75181.93,9397.74,2025-09-04,2025-12-23,High Value
+516,Indrajit Seshadri,indrajit.seshadri516@outlook.com,+91-9856524312,Male,Pune,Maharashtra,2024-12-19,6,131993.95,56952.13,75041.82,12506.97,2025-01-21,2025-12-25,High Value
+211,Shivansh Suri,shivansh.suri211@icloud.com,+91-6167438668,Male,Kolkata,West Bengal,2022-07-27,7,74605.56,0.0,74605.56,10657.94,2023-08-06,2025-12-09,High Value
+765,Warjas Khosla,warjas.khosla765@gmail.com,+91-7697161367,Male,Pune,Maharashtra,2025-02-06,8,74523.16,0.0,74523.16,9315.4,2025-02-18,2025-12-25,High Value
+364,Tara Dada,tara.dada364@outlook.com,+91-9620344871,Female,Bengaluru,Karnataka,2022-08-09,6,74049.34,0.0,74049.34,12341.56,2023-06-29,2025-10-27,High Value
+894,Theodore Sethi,theodore.sethi894@icloud.com,+91-9603673335,Male,Ahmedabad,Gujarat,2025-03-02,7,76182.91,2486.96,73695.95,10527.99,2025-03-29,2025-12-25,High Value
+952,Bishakha Chander,bishakha.chander952@yahoo.co.in,+91-7286271681,Female,Kolkata,West Bengal,2025-10-31,10,73395.28,0.0,73395.28,7339.53,2025-11-09,2025-12-31,High Value
+197,Bakhshi Baria,bakhshi.baria197@yahoo.co.in,+91-8266371119,Male,Bengaluru,Karnataka,2022-07-10,8,74528.77,1214.81,73313.96,9164.25,2023-01-21,2025-12-17,High Value
+240,Neelima Karan,neelima.karan240@icloud.com,+91-9639633807,Female,Bengaluru,Karnataka,2023-04-25,9,72976.93,0.0,72976.93,8108.55,2024-03-17,2025-04-14,High Value
+169,Umang Lad,umang.lad169@gmail.com,+91-8253815116,Male,Chennai,Tamil Nadu,2023-03-17,8,72365.8,0.0,72365.8,9045.73,2024-05-25,2025-06-30,High Value
+700,Kabir Grewal,kabir.grewal700@rediffmail.com,+91-9142683817,Male,Visakhapatnam,Andhra Pradesh,2024-03-10,1,72312.94,0.0,72312.94,72312.94,2025-05-02,2025-05-02,High Value
+768,Ekalinga Rama,ekalinga.rama768@gmail.com,+91-6222753236,Male,Delhi,Delhi,2025-10-31,8,71878.09,0.0,71878.09,8984.76,2025-11-11,2025-12-26,High Value
+54,Edhitha Dave,edhitha.dave54@outlook.com,+91-7568574364,Female,Mumbai,Maharashtra,2024-11-05,11,73319.95,1679.3,71640.65,6512.79,2024-12-21,2025-12-06,High Value
+186,Samaksh Gandhi,samaksh.gandhi186@gmail.com,+91-7644748834,Male,Bengaluru,Karnataka,2022-07-08,7,71565.98,0.0,71565.98,10223.71,2023-02-18,2025-05-01,High Value
+9,Fariq Sami,fariq.sami9@outlook.com,+91-9754049436,Male,Bengaluru,Karnataka,2023-04-22,4,71472.77,0.0,71472.77,17868.19,2023-08-28,2025-12-01,High Value
+85,Widisha Dubey,widisha.dubey85@rediffmail.com,+91-8567600762,Female,Pune,Maharashtra,2022-08-30,7,70258.77,0.0,70258.77,10036.97,2023-02-24,2025-12-08,High Value
+510,Irya Devi,irya.devi510@gmail.com,+91-9248599901,Female,Mumbai,Maharashtra,2023-12-22,8,75345.5,5214.78,70130.72,8766.34,2024-04-20,2025-09-09,High Value
+412,Chanakya Pradhan,chanakya.pradhan412@icloud.com,+91-8261669421,Male,Visakhapatnam,Andhra Pradesh,2023-07-07,6,69494.63,0.0,69494.63,11582.44,2024-04-24,2025-10-29,High Value
+450,Turvi Mann,turvi.mann450@gmail.com,+91-7737835435,Female,Chennai,Tamil Nadu,2024-11-06,5,69046.74,0.0,69046.74,13809.35,2024-12-08,2025-12-03,High Value
+481,Theodore Sarna,theodore.sarna481@icloud.com,+91-7420486085,Male,Delhi,Delhi,2023-10-19,5,68933.16,0.0,68933.16,13786.63,2024-01-09,2025-10-10,High Value
+381,Ishita Kalita,ishita.kalita381@yahoo.co.in,+91-6590182620,Female,Vijayawada,Andhra Pradesh,2023-07-01,6,78778.25,9910.32,68917.93,11486.32,2023-08-22,2025-09-07,High Value
+96,Kevin Randhawa,kevin.randhawa96@icloud.com,+91-8394539550,Male,Vijayawada,Andhra Pradesh,2022-06-24,9,112512.35,44067.71,68444.64,7604.96,2023-03-12,2024-12-01,High Value
+666,Raghav Murthy,raghav.murthy666@gmail.com,+91-9996782035,Male,Bengaluru,Karnataka,2023-11-10,7,68304.98,0.0,68304.98,9757.85,2023-12-03,2025-12-29,High Value
+872,Zaid Dewan,zaid.dewan872@outlook.com,+91-9405641007,Male,Mumbai,Maharashtra,2025-06-26,5,68279.67,0.0,68279.67,13655.93,2025-08-05,2025-12-24,High Value
+672,Wishi Nadig,wishi.nadig672@icloud.com,+91-8699602642,Female,Pune,Maharashtra,2024-08-29,9,73132.67,4860.26,68272.41,7585.82,2024-12-27,2025-10-16,High Value
+263,Vasana Bobal,vasana.bobal263@gmail.com,+91-8656931857,Female,Delhi,Delhi,2022-09-15,7,68181.75,0.0,68181.75,9740.25,2023-04-13,2025-09-03,High Value
+302,Panini Tripathi,panini.tripathi302@icloud.com,+91-6150341410,Female,Visakhapatnam,Andhra Pradesh,2022-11-24,6,74697.79,6517.42,68180.37,11363.4,2024-01-16,2025-08-09,High Value
+583,Chameli Nagarajan,chameli.nagarajan583@rediffmail.com,+91-9361639001,Female,Hyderabad,Telangana,2025-05-25,8,68086.17,0.0,68086.17,8510.77,2025-06-11,2025-12-18,High Value
+237,Hiral Handa,hiral.handa237@yahoo.co.in,+91-8924399252,Female,Mumbai,Maharashtra,2022-08-06,7,69233.75,1182.36,68051.39,9721.63,2023-04-10,2025-10-27,High Value
+351,Ekaja Zacharia,ekaja.zacharia351@yahoo.co.in,+91-7126373949,Female,Hyderabad,Telangana,2023-02-03,5,67511.12,0.0,67511.12,13502.22,2024-01-02,2025-06-12,High Value
+718,Rachit Sagar,rachit.sagar718@rediffmail.com,+91-7930729364,Male,Mumbai,Maharashtra,2024-04-18,7,71120.89,4082.68,67038.21,9576.89,2024-09-15,2025-04-29,High Value
+2,Krisha Kapoor,krisha.kapoor2@gmail.com,+91-6134126396,Female,Hyderabad,Telangana,2022-06-16,1,66682.97,0.0,66682.97,66682.97,2025-08-01,2025-08-01,High Value
+724,Zayyan Jain,zayyan.jain724@yahoo.co.in,+91-8255270986,Male,Pune,Maharashtra,2025-04-02,5,66602.33,0.0,66602.33,13320.47,2025-08-04,2025-12-09,High Value
+885,Janya Sehgal,janya.sehgal885@yahoo.co.in,+91-9742916320,Female,Delhi,Delhi,2025-03-27,4,96410.75,30080.76,66329.99,16582.5,2025-04-05,2025-04-18,High Value
+110,Ladli Behl,ladli.behl110@rediffmail.com,+91-6398668350,Female,Vijayawada,Andhra Pradesh,2022-09-01,6,66040.28,0.0,66040.28,11006.71,2023-10-01,2025-11-16,High Value
+443,Widisha Sani,widisha.sani443@icloud.com,+91-9295508799,Prefer not to say,Visakhapatnam,Andhra Pradesh,2024-05-21,8,87235.53,21834.71,65400.82,8175.1,2024-05-24,2025-12-17,High Value
+187,Devansh Walla,devansh.walla187@outlook.com,+91-9792205349,Male,Chennai,Tamil Nadu,2022-07-17,7,65360.1,0.0,65360.1,9337.16,2023-01-05,2025-11-30,High Value
+161,Aarnav Chhabra,aarnav.chhabra161@icloud.com,+91-8561784080,Male,Ahmedabad,Gujarat,2023-01-18,7,65225.05,0.0,65225.05,9317.86,2023-05-30,2025-10-26,High Value
+757,Matthew Dhar,matthew.dhar757@gmail.com,+91-7758486006,Male,Delhi,Delhi,2025-06-23,6,81201.84,16057.3,65144.54,10857.42,2025-07-12,2025-11-29,High Value
+908,Lekha Suri,lekha.suri908@rediffmail.com,+91-7610914579,Female,Visakhapatnam,Andhra Pradesh,2025-11-05,6,64958.73,0.0,64958.73,10826.46,2025-11-10,2025-12-20,High Value
+642,Pallavi Pau,pallavi.pau642@rediffmail.com,+91-7109806050,Female,Pune,Maharashtra,2024-09-13,5,64751.11,0.0,64751.11,12950.22,2024-10-12,2025-03-21,High Value
+105,Netra Chawla,netra.chawla105@yahoo.co.in,+91-6223240112,Female,Bengaluru,Karnataka,2023-03-06,1,64493.66,0.0,64493.66,64493.66,2023-05-14,2023-05-14,High Value
+135,Darika Saraf,darika.saraf135@gmail.com,+91-8509486794,Female,Mumbai,Maharashtra,2023-03-20,6,64457.99,0.0,64457.99,10743.0,2023-06-17,2025-10-22,High Value
+223,Leela Oak,leela.oak223@outlook.com,+91-9185973340,Female,Chennai,Tamil Nadu,2022-11-15,7,66040.5,1994.0,64046.5,9149.5,2023-02-17,2025-12-11,High Value
+136,Naksh Sarin,naksh.sarin136@rediffmail.com,+91-7108695125,Male,Kolkata,West Bengal,2023-03-17,1,63955.01,0.0,63955.01,63955.01,2025-07-14,2025-07-14,High Value
+238,Warhi Malhotra,warhi.malhotra238@icloud.com,+91-8426551245,Female,Bengaluru,Karnataka,2022-08-24,6,64431.19,491.75,63939.44,10656.57,2023-09-10,2025-11-24,High Value
+962,Victor Babu,victor.babu962@outlook.com,+91-9105756315,Male,Delhi,Delhi,2025-05-10,6,63908.54,0.0,63908.54,10651.42,2025-05-25,2025-12-18,High Value
+469,Max Maharaj,max.maharaj469@rediffmail.com,+91-9344767409,Male,Bengaluru,Karnataka,2023-11-15,5,67083.66,3203.57,63880.09,12776.02,2024-01-19,2025-10-28,High Value
+98,Balhaar Andra,balhaar.andra98@gmail.com,+91-7612957813,Male,Kolkata,West Bengal,2022-07-29,5,63867.66,0.0,63867.66,12773.53,2023-07-08,2025-12-01,High Value
+556,Pallavi Grover,pallavi.grover556@rediffmail.com,+91-6584392493,Female,Mumbai,Maharashtra,2024-08-18,6,64339.22,721.43,63617.79,10602.97,2025-01-12,2025-12-12,High Value
+490,Chaman Mukherjee,chaman.mukherjee490@rediffmail.com,+91-7543570539,Female,Ahmedabad,Gujarat,2023-08-25,6,63720.84,536.13,63184.71,10530.79,2023-12-06,2025-02-09,High Value
+925,Sanaya Tiwari,sanaya.tiwari925@gmail.com,+91-8408545686,Female,Hyderabad,Telangana,2025-05-16,5,63119.11,0.0,63119.11,12623.82,2025-05-20,2025-11-16,High Value
+817,Yahvi Saraf,yahvi.saraf817@rediffmail.com,+91-8895697985,Female,Bengaluru,Karnataka,2025-10-24,7,62769.47,0.0,62769.47,8967.07,2025-11-01,2025-12-17,High Value
+687,Wazir Sood,wazir.sood687@gmail.com,+91-6381919481,Male,Mumbai,Maharashtra,2024-05-03,7,62211.11,0.0,62211.11,8887.3,2025-01-12,2025-12-14,High Value
+205,Raghav Ranganathan,raghav.ranganathan205@yahoo.co.in,+91-7582452834,Male,Hyderabad,Telangana,2023-02-18,6,61573.1,0.0,61573.1,10262.18,2023-11-05,2025-11-12,High Value
+560,Hemangini Memon,hemangini.memon560@icloud.com,+91-7780801356,Female,Bengaluru,Karnataka,2023-11-25,6,61274.25,0.0,61274.25,10212.38,2023-12-11,2025-12-06,High Value
+365,Aradhana Barad,aradhana.barad365@rediffmail.com,+91-6546279777,Female,Kolkata,West Bengal,2023-05-30,10,62315.1,1067.21,61247.89,6124.79,2023-11-05,2025-04-30,High Value
+920,Oscar Ganesan,oscar.ganesan920@rediffmail.com,+91-7160611912,Prefer not to say,Bengaluru,Karnataka,2025-05-06,2,61137.91,0.0,61137.91,30568.96,2025-12-04,2025-12-18,High Value
+317,Libni Nigam,libni.nigam317@yahoo.co.in,+91-9859317542,Female,Hyderabad,Telangana,2022-08-17,7,61960.01,876.26,61083.75,8726.25,2023-09-28,2025-10-25,High Value
+615,Wyatt Shetty,wyatt.shetty615@yahoo.co.in,+91-8998007554,Male,Hyderabad,Telangana,2024-06-29,5,95711.29,34758.17,60953.12,12190.62,2024-11-03,2025-04-30,High Value
+418,Warda Kapur,warda.kapur418@yahoo.co.in,+91-9266870811,Female,Bengaluru,Karnataka,2023-10-17,5,60941.36,0.0,60941.36,12188.27,2024-03-01,2025-09-10,High Value
+62,Januja Amble,januja.amble62@yahoo.co.in,+91-7341206079,Female,Hyderabad,Telangana,2022-09-10,7,60732.02,0.0,60732.02,8676.0,2023-01-23,2025-11-29,High Value
+58,Rachit Sarma,rachit.sarma58@rediffmail.com,+91-6827264603,Male,Ahmedabad,Gujarat,2023-06-19,3,60646.6,0.0,60646.6,20215.53,2024-08-27,2025-11-04,High Value
+177,Tanvi Narayanan,tanvi.narayanan177@outlook.com,+91-9526351920,Female,Hyderabad,Telangana,2023-06-15,8,60592.89,0.0,60592.89,7574.11,2023-12-12,2025-08-27,High Value
+736,Azad Mangat,azad.mangat736@outlook.com,+91-8759588843,Prefer not to say,Delhi,Delhi,2025-10-16,7,62645.45,2156.1,60489.35,8641.34,2025-10-30,2025-12-16,High Value
+648,Nihal Nagar,nihal.nagar648@yahoo.co.in,+91-6880725278,Male,Bengaluru,Karnataka,2023-07-09,6,60061.36,0.0,60061.36,10010.23,2024-01-23,2025-11-08,High Value
+783,Vidhi Chaudhari,vidhi.chaudhari783@outlook.com,+91-6655070355,Female,Delhi,Delhi,2025-02-10,5,59655.79,0.0,59655.79,11931.16,2025-06-11,2025-12-13,High Value
+635,Saksham Pau,saksham.pau635@gmail.com,+91-9927783767,Male,Delhi,Delhi,2024-08-10,3,58874.01,0.0,58874.01,19624.67,2024-08-17,2024-12-02,High Value
+382,Omya Divan,omya.divan382@outlook.com,+91-8394226159,Female,Chennai,Tamil Nadu,2023-10-04,4,58623.36,0.0,58623.36,14655.84,2024-05-24,2025-01-15,High Value
+391,Azad Soni,azad.soni391@icloud.com,+91-7936412291,Male,Kolkata,West Bengal,2023-07-28,3,58126.23,0.0,58126.23,19375.41,2023-08-21,2025-04-25,High Value
+156,Ethan Bakshi,ethan.bakshi156@outlook.com,+91-9585337126,Male,Bengaluru,Karnataka,2023-02-13,4,57517.46,0.0,57517.46,14379.37,2023-02-21,2024-08-08,High Value
+303,Aadhya Mandal,aadhya.mandal303@rediffmail.com,+91-6260221190,Female,Mumbai,Maharashtra,2022-11-01,8,57412.05,0.0,57412.05,7176.51,2023-01-15,2025-11-20,High Value
+795,Ayushman Viswanathan,ayushman.viswanathan795@rediffmail.com,+91-6828526750,Male,Vijayawada,Andhra Pradesh,2025-06-11,5,57308.27,0.0,57308.27,11461.65,2025-07-19,2025-12-17,High Value
+619,Chatresh Nagar,chatresh.nagar619@rediffmail.com,+91-8590910502,Male,Chennai,Tamil Nadu,2023-11-01,5,57264.55,0.0,57264.55,11452.91,2024-06-03,2025-10-19,High Value
+196,Pushti Kapur,pushti.kapur196@rediffmail.com,+91-7119574893,Female,Bengaluru,Karnataka,2024-03-11,8,59166.81,2096.63,57070.18,7133.77,2024-03-27,2025-12-09,High Value
+679,Isha Yohannan,isha.yohannan679@yahoo.co.in,+91-9140519046,Female,Mumbai,Maharashtra,2024-10-14,2,56915.41,0.0,56915.41,28457.71,2024-11-04,2025-02-18,High Value
+859,Rudra Natarajan,rudra.natarajan859@icloud.com,+91-6591781368,Male,Delhi,Delhi,2025-06-05,5,56778.96,0.0,56778.96,11355.79,2025-08-31,2025-12-19,High Value
+957,Sneha Kamdar,sneha.kamdar957@yahoo.co.in,+91-7409196813,Female,Mumbai,Maharashtra,2025-09-11,4,56664.7,0.0,56664.7,14166.18,2025-10-04,2025-11-16,High Value
+552,Girish Mangal,girish.mangal552@yahoo.co.in,+91-7651790232,Male,Visakhapatnam,Andhra Pradesh,2023-09-23,4,56554.15,0.0,56554.15,14138.54,2023-11-23,2025-06-08,High Value
+547,Azad Shankar,azad.shankar547@outlook.com,+91-8297427943,Male,Hyderabad,Telangana,2024-12-15,5,56647.71,403.98,56243.73,11248.75,2025-03-08,2025-12-17,High Value
+801,Warhi Sura,warhi.sura801@gmail.com,+91-9749276419,Female,Mumbai,Maharashtra,2025-03-08,1,55869.07,0.0,55869.07,55869.07,2025-11-16,2025-11-16,High Value
+65,Yasti Khanna,yasti.khanna65@rediffmail.com,+91-8288856883,Female,Delhi,Delhi,2023-05-23,7,55688.37,0.0,55688.37,7955.48,2024-02-05,2025-11-20,High Value
+461,Ethan Keer,ethan.keer461@icloud.com,+91-8229151674,Male,Bengaluru,Karnataka,2024-10-02,4,55297.43,0.0,55297.43,13824.36,2025-02-28,2025-12-13,High Value
+884,Yashodhara Venkataraman,yashodhara.venkataraman884@gmail.com,+91-7413171942,Female,Chennai,Tamil Nadu,2025-09-29,7,66648.09,11777.11,54870.98,7838.71,2025-09-30,2025-12-28,High Value
+455,Nandini Viswanathan,nandini.viswanathan455@rediffmail.com,+91-9431091936,Other,Delhi,Delhi,2024-08-11,6,54410.9,0.0,54410.9,9068.48,2024-10-23,2025-11-19,High Value
+808,Kavya Handa,kavya.handa808@gmail.com,+91-6259831058,Female,Hyderabad,Telangana,2025-11-24,6,54304.58,0.0,54304.58,9050.76,2025-11-30,2025-12-28,High Value
+802,Aarini Wali,aarini.wali802@yahoo.co.in,+91-9846952406,Female,Bengaluru,Karnataka,2025-04-05,4,54229.58,0.0,54229.58,13557.4,2025-04-12,2025-11-13,High Value
+255,Tanish Mody,tanish.mody255@icloud.com,+91-6636954564,Male,Hyderabad,Telangana,2022-06-21,6,83222.82,29008.66,54214.16,9035.69,2023-03-30,2025-11-04,High Value
+107,Faras Magar,faras.magar107@gmail.com,+91-6839462365,Male,Chennai,Tamil Nadu,2022-11-03,6,58550.61,5830.94,52719.67,8786.61,2023-02-18,2025-04-20,High Value
+68,Warjas Ray,warjas.ray68@outlook.com,+91-8784683755,Male,Pune,Maharashtra,2022-10-20,8,52507.14,0.0,52507.14,6563.39,2023-04-03,2025-11-17,High Value
+229,Girik Menon,girik.menon229@gmail.com,+91-8635844374,Other,Mumbai,Maharashtra,2023-02-21,6,52217.01,0.0,52217.01,8702.84,2023-08-30,2025-10-10,High Value
+471,Balhaar Mukherjee,balhaar.mukherjee471@rediffmail.com,+91-7981560713,Male,Delhi,Delhi,2023-08-27,8,52677.16,620.63,52056.53,6507.07,2023-09-03,2024-11-14,High Value
+376,Lakshit Gupta,lakshit.gupta376@gmail.com,+91-6653635749,Male,Bengaluru,Karnataka,2023-06-19,7,51884.03,0.0,51884.03,7412.0,2023-08-11,2025-03-04,High Value
+16,Nandini Pathak,nandini.pathak16@icloud.com,+91-7925276600,Female,Mumbai,Maharashtra,2023-04-25,9,51445.19,0.0,51445.19,5716.13,2023-10-03,2025-01-27,High Value
+265,Deepa Kar,deepa.kar265@outlook.com,+91-6306442077,Female,Bengaluru,Karnataka,2024-01-08,5,51179.95,0.0,51179.95,10235.99,2024-06-02,2025-10-26,High Value
+600,Gayathri Edwin,gayathri.edwin600@gmail.com,+91-8517796891,Female,Kolkata,West Bengal,2023-07-06,3,51156.26,0.0,51156.26,17052.09,2024-02-16,2025-07-08,High Value
+928,Fiyaz Butala,fiyaz.butala928@icloud.com,+91-7314831026,Male,Mumbai,Maharashtra,2025-08-01,6,51073.63,0.0,51073.63,8512.27,2025-08-06,2025-12-19,High Value
+895,Bhavna Mital,bhavna.mital895@gmail.com,+91-9746169210,Female,Delhi,Delhi,2025-04-16,8,52960.52,1900.99,51059.53,6382.44,2025-08-13,2025-12-26,High Value
+394,Janya Bassi,janya.bassi394@gmail.com,+91-7439809925,Female,Mumbai,Maharashtra,2024-10-31,2,50996.32,0.0,50996.32,25498.16,2025-07-23,2025-11-12,High Value
+225,Ikshita Chada,ikshita.chada225@rediffmail.com,+91-7786624943,Female,Hyderabad,Telangana,2022-06-30,6,54505.41,4376.49,50128.92,8354.82,2023-01-09,2025-10-21,High Value
+473,Raksha Mangat,raksha.mangat473@yahoo.co.in,+91-9367888133,Female,Mumbai,Maharashtra,2023-08-03,7,54385.67,4693.15,49692.52,7098.93,2023-10-08,2025-03-03,Medium Value
+239,Lohit Chaudhry,lohit.chaudhry239@icloud.com,+91-7184675178,Male,Bengaluru,Karnataka,2022-10-07,9,49638.41,0.0,49638.41,5515.38,2023-04-19,2025-11-10,Medium Value
+28,Diya Rattan,diya.rattan28@gmail.com,+91-9532311310,Prefer not to say,Mumbai,Maharashtra,2023-06-08,4,52333.31,2769.46,49563.85,12390.96,2024-03-03,2025-10-11,Medium Value
+559,Balveer Sani,balveer.sani559@gmail.com,+91-6267851051,Male,Bengaluru,Karnataka,2024-12-28,7,49814.16,818.93,48995.23,6999.32,2025-01-27,2025-11-30,Medium Value
+259,Harini Borde,harini.borde259@gmail.com,+91-6385111130,Female,Pune,Maharashtra,2023-05-02,7,48991.9,0.0,48991.9,6998.84,2023-06-19,2025-04-27,Medium Value
+604,Nidra Walla,nidra.walla604@yahoo.co.in,+91-8823728171,Female,Mumbai,Maharashtra,2023-08-06,6,55014.94,6454.31,48560.63,8093.44,2023-11-03,2025-12-18,Medium Value
+141,Bhavya Narayanan,bhavya.narayanan141@yahoo.co.in,+91-7985503942,Female,Vijayawada,Andhra Pradesh,2023-02-02,7,50532.88,2660.65,47872.23,6838.89,2023-03-08,2025-10-14,Medium Value
+861,Oliver Sani,oliver.sani861@outlook.com,+91-6278630985,Male,Visakhapatnam,Andhra Pradesh,2025-11-13,1,47679.77,0.0,47679.77,47679.77,2025-12-02,2025-12-02,Medium Value
+677,Hiral Sathe,hiral.sathe677@icloud.com,+91-9655778818,Prefer not to say,Vijayawada,Andhra Pradesh,2024-09-06,4,49314.52,1976.75,47337.77,11834.44,2024-10-25,2025-08-09,Medium Value
+415,Siddharth Behl,siddharth.behl415@yahoo.co.in,+91-6852528635,Male,Mumbai,Maharashtra,2024-07-16,6,47430.41,491.75,46938.66,7823.11,2024-08-18,2025-01-04,Medium Value
+785,Naksh Sachdev,naksh.sachdev785@icloud.com,+91-6716290544,Male,Mumbai,Maharashtra,2025-06-19,4,46826.93,0.0,46826.93,11706.73,2025-09-07,2025-12-05,Medium Value
+535,Turvi Grover,turvi.grover535@yahoo.co.in,+91-8641051458,Female,Pune,Maharashtra,2025-02-28,1,46693.8,0.0,46693.8,46693.8,2025-11-21,2025-11-21,Medium Value
+807,Chanakya Viswanathan,chanakya.viswanathan807@rediffmail.com,+91-7210903699,Male,Hyderabad,Telangana,2025-01-18,5,48141.51,1448.46,46693.05,9338.61,2025-04-12,2025-07-09,Medium Value
+70,Upasna Pandya,upasna.pandya70@yahoo.co.in,+91-8348315126,Female,Chennai,Tamil Nadu,2022-12-14,5,44901.68,0.0,44901.68,8980.34,2023-08-20,2025-04-01,Medium Value
+122,Finn Goel,finn.goel122@icloud.com,+91-6470574014,Male,Delhi,Delhi,2022-11-18,5,44863.89,0.0,44863.89,8972.78,2023-12-15,2025-08-24,Medium Value
+500,Dominic Puri,dominic.puri500@outlook.com,+91-9502859804,Male,Pune,Maharashtra,2024-03-18,3,44453.24,0.0,44453.24,14817.75,2024-03-31,2025-09-08,Medium Value
+209,Tanish Prabhakar,tanish.prabhakar209@rediffmail.com,+91-6760725160,Male,Ahmedabad,Gujarat,2022-06-03,4,44248.7,0.0,44248.7,11062.18,2023-07-18,2025-05-02,Medium Value
+779,Oeshi Mandal,oeshi.mandal779@rediffmail.com,+91-6947105447,Female,Visakhapatnam,Andhra Pradesh,2025-11-06,3,43662.49,0.0,43662.49,14554.16,2025-11-11,2025-12-19,Medium Value
+990,Nidhi Jha,nidhi.jha990@gmail.com,+91-6225282335,Female,Bengaluru,Karnataka,2025-01-07,4,43427.36,0.0,43427.36,10856.84,2025-02-22,2025-10-25,Medium Value
+504,Tristan Mane,tristan.mane504@gmail.com,+91-6313295228,Male,Pune,Maharashtra,2024-01-21,6,45361.15,2407.31,42953.84,7158.97,2024-04-14,2025-12-19,Medium Value
+422,Hemangini Mahajan,hemangini.mahajan422@icloud.com,+91-8201710492,Female,Hyderabad,Telangana,2024-10-16,1,42871.04,0.0,42871.04,42871.04,2025-09-27,2025-09-27,Medium Value
+349,Chandani Merchant,chandani.merchant349@gmail.com,+91-6908186980,Female,Vijayawada,Andhra Pradesh,2022-11-17,6,44793.68,2116.66,42677.02,7112.84,2023-06-19,2025-04-26,Medium Value
+806,Tanveer Gola,tanveer.gola806@rediffmail.com,+91-9254482024,Male,Pune,Maharashtra,2025-10-04,1,42189.0,0.0,42189.0,42189.0,2025-11-08,2025-11-08,Medium Value
+221,Yachana Nair,yachana.nair221@rediffmail.com,+91-6464037804,Female,Delhi,Delhi,2022-09-04,2,41947.38,0.0,41947.38,20973.69,2023-04-01,2024-03-10,Medium Value
+863,Harish Srinivas,harish.srinivas863@outlook.com,+91-8320283891,Male,Chennai,Tamil Nadu,2025-10-15,4,42292.26,458.8,41833.46,10458.37,2025-10-25,2025-11-30,Medium Value
+132,Ryan Yadav,ryan.yadav132@yahoo.co.in,+91-6726160204,Male,Bengaluru,Karnataka,2022-08-13,6,40531.9,0.0,40531.9,6755.32,2024-01-06,2025-12-07,Medium Value
+820,Wazir Madan,wazir.madan820@gmail.com,+91-9633803762,Male,Pune,Maharashtra,2025-11-01,1,40414.98,0.0,40414.98,40414.98,2025-11-14,2025-11-14,Medium Value
+641,Chanakya Ramesh,chanakya.ramesh641@yahoo.co.in,+91-7407908620,Male,Delhi,Delhi,2024-10-23,5,41598.15,1622.8,39975.35,7995.07,2025-02-11,2025-10-10,Medium Value
+338,Matthew Issac,matthew.issac338@gmail.com,+91-8566730092,Male,Mumbai,Maharashtra,2022-10-20,3,39008.08,0.0,39008.08,13002.69,2023-11-04,2024-11-30,Medium Value
+235,Jack Dara,jack.dara235@gmail.com,+91-9432098383,Male,Vijayawada,Andhra Pradesh,2022-12-21,3,37407.5,0.0,37407.5,12469.17,2024-04-02,2025-10-19,Medium Value
+114,Unni Andra,unni.andra114@gmail.com,+91-6543721204,Female,Bengaluru,Karnataka,2022-06-28,7,37355.3,0.0,37355.3,5336.47,2023-06-17,2025-07-08,Medium Value
+966,Mahika Chander,mahika.chander966@outlook.com,+91-7655095194,Female,Mumbai,Maharashtra,2025-06-10,5,37237.41,0.0,37237.41,7447.48,2025-07-12,2025-11-12,Medium Value
+721,Chaitaly Vora,chaitaly.vora721@yahoo.co.in,+91-6196829676,Female,Mumbai,Maharashtra,2025-05-09,4,36812.72,0.0,36812.72,9203.18,2025-09-08,2025-12-13,Medium Value
+147,Matthew Ravi,matthew.ravi147@yahoo.co.in,+91-8517305280,Male,Mumbai,Maharashtra,2023-01-19,7,37271.02,525.0,36746.02,5249.43,2023-02-20,2025-12-26,Medium Value
+74,Gopal Gupta,gopal.gupta74@rediffmail.com,+91-8601856351,Male,Vijayawada,Andhra Pradesh,2022-08-05,4,43057.62,6492.28,36565.34,9141.34,2024-03-17,2025-05-21,Medium Value
+137,Yashodhara D’Alia,yashodhara.dalia137@rediffmail.com,+91-7932945529,Female,Chennai,Tamil Nadu,2022-09-26,5,36305.13,0.0,36305.13,7261.03,2023-08-24,2025-02-14,Medium Value
+281,Damini Dyal,damini.dyal281@outlook.com,+91-7725412469,Female,Delhi,Delhi,2023-06-06,5,36165.39,0.0,36165.39,7233.08,2023-12-04,2025-12-18,Medium Value
+655,Warjas Lanka,warjas.lanka655@yahoo.co.in,+91-9353366389,Male,Mumbai,Maharashtra,2024-11-12,4,37619.22,1524.87,36094.35,9023.59,2025-03-09,2025-11-01,Medium Value
+440,Harsh Mitra,harsh.mitra440@outlook.com,+91-7246513857,Male,Pune,Maharashtra,2023-12-09,4,35702.22,0.0,35702.22,8925.56,2023-12-23,2025-11-22,Medium Value
+458,Brinda Uppal,brinda.uppal458@gmail.com,+91-9817411121,Female,Kolkata,West Bengal,2024-06-17,4,35112.35,0.0,35112.35,8778.09,2025-02-13,2025-12-21,Medium Value
+544,Anthony Pandey,anthony.pandey544@yahoo.co.in,+91-9505013519,Male,Mumbai,Maharashtra,2023-08-11,6,35101.83,0.0,35101.83,5850.31,2024-01-27,2025-11-27,Medium Value
+751,Bahadurjit Sekhon,bahadurjit.sekhon751@icloud.com,+91-8320317979,Prefer not to say,Mumbai,Maharashtra,2025-01-19,5,36703.74,1900.99,34802.75,6960.55,2025-06-05,2025-11-17,Medium Value
+92,Darpan Koshy,darpan.koshy92@icloud.com,+91-7556881239,Male,Delhi,Delhi,2023-06-17,1,33698.64,0.0,33698.64,33698.64,2025-10-07,2025-10-07,Medium Value
+835,Sachi Chada,sachi.chada835@gmail.com,+91-6728238027,Female,Hyderabad,Telangana,2025-09-06,6,35371.66,1788.59,33583.07,5597.18,2025-09-22,2025-11-04,Medium Value
+374,Chavvi Pillai,chavvi.pillai374@yahoo.co.in,+91-8368088898,Female,Pune,Maharashtra,2022-08-14,7,35690.07,2186.45,33503.62,4786.23,2023-07-16,2025-12-06,Medium Value
+59,Upkaar Dara,upkaar.dara59@gmail.com,+91-7408071259,Male,Mumbai,Maharashtra,2022-09-16,1,32725.02,0.0,32725.02,32725.02,2024-04-21,2024-04-21,Medium Value
+151,Timothy Kala,timothy.kala151@yahoo.co.in,+91-9154308262,Male,Bengaluru,Karnataka,2022-11-18,1,32422.08,0.0,32422.08,32422.08,2023-11-05,2023-11-05,Medium Value
+71,Samesh Sibal,samesh.sibal71@outlook.com,+91-6546434187,Male,Bengaluru,Karnataka,2022-07-02,4,32151.51,0.0,32151.51,8037.88,2023-11-26,2025-11-07,Medium Value
+988,Manya Chad,manya.chad988@rediffmail.com,+91-6769811308,Female,Mumbai,Maharashtra,2025-05-16,3,31271.14,0.0,31271.14,10423.71,2025-07-12,2025-11-12,Medium Value
+909,Naksh Rama,naksh.rama909@rediffmail.com,+91-9231200576,Male,Delhi,Delhi,2025-05-09,5,31237.72,0.0,31237.72,6247.54,2025-05-23,2025-11-16,Medium Value
+456,Rudra Mukherjee,rudra.mukherjee456@icloud.com,+91-6298514700,Male,Ahmedabad,Gujarat,2024-07-14,4,28092.84,0.0,28092.84,7023.21,2024-09-22,2025-04-28,Medium Value
+529,Arunima Khare,arunima.khare529@rediffmail.com,+91-6807012492,Female,Hyderabad,Telangana,2024-11-28,5,27911.1,0.0,27911.1,5582.22,2024-12-08,2025-11-17,Medium Value
+843,Girik Sankar,girik.sankar843@icloud.com,+91-6614611532,Male,Mumbai,Maharashtra,2025-02-20,2,27818.78,0.0,27818.78,13909.39,2025-09-24,2025-11-07,Medium Value
+233,Oni Pandey,oni.pandey233@yahoo.co.in,+91-7646272321,Female,Hyderabad,Telangana,2022-09-23,3,27039.51,0.0,27039.51,9013.17,2023-05-20,2025-09-20,Medium Value
+42,Kiaan Oak,kiaan.oak42@gmail.com,+91-9897163846,Male,Hyderabad,Telangana,2023-03-11,1,27003.2,0.0,27003.2,27003.2,2023-09-29,2023-09-29,Medium Value
+428,Vasana Om,vasana.om428@rediffmail.com,+91-6691297450,Female,Hyderabad,Telangana,2024-11-02,4,26481.04,0.0,26481.04,6620.26,2024-12-17,2025-07-04,Medium Value
+331,Rayaan Khosla,rayaan.khosla331@outlook.com,+91-6563693201,Male,Chennai,Tamil Nadu,2022-09-04,4,25833.24,0.0,25833.24,6458.31,2023-03-18,2025-04-16,Medium Value
+984,Vaishnavi Kalla,vaishnavi.kalla984@icloud.com,+91-6417270985,Female,Hyderabad,Telangana,2025-10-19,3,25737.09,0.0,25737.09,8579.03,2025-11-02,2025-12-29,Medium Value
+417,Zehaan Kala,zehaan.kala417@outlook.com,+91-6852398388,Male,Bengaluru,Karnataka,2024-05-30,1,36089.9,10714.29,25375.61,25375.61,2025-11-28,2025-11-28,Medium Value
+960,Dhruv Sundaram,dhruv.sundaram960@yahoo.co.in,+91-7844128379,Male,Chennai,Tamil Nadu,2025-07-23,1,25206.75,0.0,25206.75,25206.75,2025-10-25,2025-10-25,Medium Value
+111,Siddharth Malhotra,siddharth.malhotra111@gmail.com,+91-6473620340,Male,Mumbai,Maharashtra,2022-12-27,1,24831.73,0.0,24831.73,24831.73,2023-11-22,2023-11-22,Medium Value
+546,Wakeeta Gopal,wakeeta.gopal546@icloud.com,+91-9930712117,Female,Delhi,Delhi,2024-05-04,5,24803.85,0.0,24803.85,4960.77,2024-07-06,2025-10-06,Medium Value
+913,Chaman Desai,chaman.desai913@icloud.com,+91-9920301073,Female,Vijayawada,Andhra Pradesh,2025-01-17,1,24740.6,0.0,24740.6,24740.6,2025-05-27,2025-05-27,Medium Value
+577,Agastya Grewal,agastya.grewal577@rediffmail.com,+91-9142847338,Male,Hyderabad,Telangana,2024-05-27,6,26537.84,2433.9,24103.94,4017.32,2024-10-30,2025-11-26,Medium Value
+13,Pooja Lalla,pooja.lalla13@outlook.com,+91-6726563708,Female,Mumbai,Maharashtra,2022-12-22,1,23821.23,0.0,23821.23,23821.23,2023-07-13,2023-07-13,Medium Value
+526,Lavanya Kale,lavanya.kale526@gmail.com,+91-9276260482,Female,Hyderabad,Telangana,2024-11-16,5,23289.61,0.0,23289.61,4657.92,2025-01-21,2025-12-06,Medium Value
+3,Charan Chahal,charan.chahal3@yahoo.co.in,+91-6336696312,Male,Delhi,Delhi,2023-01-16,1,23096.56,0.0,23096.56,23096.56,2024-01-26,2024-01-26,Medium Value
+366,Xiti D’Alia,xiti.dalia366@yahoo.co.in,+91-7135106082,Female,Bengaluru,Karnataka,2022-10-19,1,23038.84,0.0,23038.84,23038.84,2025-05-04,2025-05-04,Medium Value
+335,Gaurangi Borah,gaurangi.borah335@gmail.com,+91-9196227496,Female,Delhi,Delhi,2022-11-29,8,33139.06,10196.65,22942.41,2867.8,2023-07-20,2025-10-13,Medium Value
+567,Samaksh Patla,samaksh.patla567@outlook.com,+91-8707256840,Male,Kolkata,West Bengal,2024-07-08,1,22837.58,0.0,22837.58,22837.58,2024-12-26,2024-12-26,Medium Value
+652,Abhiram Pillay,abhiram.pillay652@rediffmail.com,+91-8892012381,Male,Bengaluru,Karnataka,2023-08-04,5,22769.55,0.0,22769.55,4553.91,2023-09-14,2025-10-02,Medium Value
+139,Urmi Agarwal,urmi.agarwal139@gmail.com,+91-7886365312,Female,Hyderabad,Telangana,2022-08-07,1,21865.32,0.0,21865.32,21865.32,2025-09-09,2025-09-09,Medium Value
+673,Owen Mahal,owen.mahal673@rediffmail.com,+91-6211779101,Male,Pune,Maharashtra,2023-12-18,1,36501.1,15075.65,21425.45,21425.45,2024-05-16,2024-05-16,Medium Value
+441,Laksh Kumer,laksh.kumer441@outlook.com,+91-8859331874,Other,Bengaluru,Karnataka,2024-06-30,1,20783.22,0.0,20783.22,20783.22,2025-09-30,2025-09-30,Medium Value
+847,Abeer Manne,abeer.manne847@gmail.com,+91-9513260967,Male,Delhi,Delhi,2025-06-20,1,20760.61,0.0,20760.61,20760.61,2025-11-30,2025-11-30,Medium Value
+34,Lekha Sangha,lekha.sangha34@outlook.com,+91-9153839920,Female,Delhi,Delhi,2023-03-27,1,20681.45,0.0,20681.45,20681.45,2024-06-05,2024-06-05,Medium Value
+645,Anjali Devan,anjali.devan645@icloud.com,+91-7405669440,Female,Kolkata,West Bengal,2024-12-26,1,20373.33,0.0,20373.33,20373.33,2025-01-09,2025-01-09,Medium Value
+100,Jalsa Toor,jalsa.toor100@rediffmail.com,+91-8932894596,Female,Mumbai,Maharashtra,2023-02-23,3,56509.31,36578.39,19930.92,6643.64,2023-11-24,2025-04-25,Medium Value
+40,Vinaya Wadhwa,vinaya.wadhwa40@yahoo.co.in,+91-7406002884,Female,Mumbai,Maharashtra,2022-08-20,4,19315.01,0.0,19315.01,4828.75,2023-10-03,2025-08-27,Medium Value
+399,Chaitaly Nagy,chaitaly.nagy399@gmail.com,+91-7850197517,Female,Pune,Maharashtra,2024-09-20,1,19271.12,0.0,19271.12,19271.12,2024-11-04,2024-11-04,Medium Value
+49,Aadi Naik,aadi.naik49@yahoo.co.in,+91-7940081098,Male,Kolkata,West Bengal,2022-12-28,5,19217.1,0.0,19217.1,3843.42,2023-04-06,2024-07-22,Medium Value
+427,Janaki Puri,janaki.puri427@outlook.com,+91-7578901124,Female,Hyderabad,Telangana,2023-11-30,3,19189.38,0.0,19189.38,6396.46,2024-05-18,2025-05-24,Medium Value
+6,Yashawini Bala,yashawini.bala6@rediffmail.com,+91-9692749116,Female,Kolkata,West Bengal,2022-10-29,3,19170.1,0.0,19170.1,6390.03,2023-12-13,2024-07-07,Medium Value
+94,Yutika Mutti,yutika.mutti94@yahoo.co.in,+91-8332341238,Female,Delhi,Delhi,2023-06-14,6,17996.04,0.0,17996.04,2999.34,2023-12-26,2025-12-09,Medium Value
+531,Zaid Wason,zaid.wason531@icloud.com,+91-8884362665,Male,Hyderabad,Telangana,2023-11-09,3,17135.08,168.35,16966.73,5655.58,2025-07-05,2025-11-20,Medium Value
+362,Nihal Kant,nihal.kant362@icloud.com,+91-8717193289,Male,Mumbai,Maharashtra,2024-01-08,1,16579.14,0.0,16579.14,16579.14,2025-09-23,2025-09-23,Medium Value
+964,Aadi Sangha,aadi.sangha964@rediffmail.com,+91-8196258788,Male,Pune,Maharashtra,2025-06-12,1,16202.31,0.0,16202.31,16202.31,2025-08-17,2025-08-17,Medium Value
+321,Bakhshi Keer,bakhshi.keer321@outlook.com,+91-7953556386,Male,Hyderabad,Telangana,2023-03-05,1,16184.68,0.0,16184.68,16184.68,2025-12-18,2025-12-18,Medium Value
+523,Anjali Mangat,anjali.mangat523@icloud.com,+91-8802867083,Female,Visakhapatnam,Andhra Pradesh,2024-10-10,1,16145.01,0.0,16145.01,16145.01,2025-11-29,2025-11-29,Medium Value
+397,Sai Sandhu,sai.sandhu397@rediffmail.com,+91-9787771674,Male,Delhi,Delhi,2024-12-31,1,15958.73,0.0,15958.73,15958.73,2025-04-08,2025-04-08,Medium Value
+553,Arunima Narula,arunima.narula553@gmail.com,+91-8819766863,Female,Kolkata,West Bengal,2024-02-04,1,15805.63,0.0,15805.63,15805.63,2025-07-24,2025-07-24,Medium Value
+181,Aarush Pandey,aarush.pandey181@outlook.com,+91-8457629711,Male,Hyderabad,Telangana,2022-08-26,1,15516.25,0.0,15516.25,15516.25,2024-11-03,2024-11-03,Medium Value
+597,Gavin Dayal,gavin.dayal597@icloud.com,+91-6291898710,Male,Delhi,Delhi,2024-07-14,1,15113.93,0.0,15113.93,15113.93,2025-10-08,2025-10-08,Medium Value
+330,Harita Brar,harita.brar330@icloud.com,+91-6930598266,Female,Hyderabad,Telangana,2022-11-15,3,14610.04,0.0,14610.04,4870.01,2024-01-08,2024-10-01,Low Value
+776,Jagvi Gupta,jagvi.gupta776@rediffmail.com,+91-6509702344,Female,Delhi,Delhi,2025-08-11,5,14600.64,0.0,14600.64,2920.13,2025-08-31,2025-11-15,Low Value
+732,Rudra Kumar,rudra.kumar732@outlook.com,+91-6980752567,Male,Pune,Maharashtra,2025-02-04,1,14491.49,0.0,14491.49,14491.49,2025-10-23,2025-10-23,Low Value
+5,Chakradhar Kamdar,chakradhar.kamdar5@gmail.com,+91-7469319644,Male,Bengaluru,Karnataka,2023-04-06,1,14155.06,0.0,14155.06,14155.06,2025-07-30,2025-07-30,Low Value
+84,Vasana Mangal,vasana.mangal84@gmail.com,+91-7113585139,Female,Kolkata,West Bengal,2023-01-02,1,13917.05,0.0,13917.05,13917.05,2025-03-31,2025-03-31,Low Value
+790,Jason Tata,jason.tata790@yahoo.co.in,+91-6294142387,Male,Kolkata,West Bengal,2025-09-28,1,13662.69,0.0,13662.69,13662.69,2025-11-27,2025-11-27,Low Value
+618,Dhruv Prabhakar,dhruv.prabhakar618@icloud.com,+91-8158141154,Male,Pune,Maharashtra,2024-12-20,1,13559.1,0.0,13559.1,13559.1,2025-07-16,2025-07-16,Low Value
+512,Charan Varty,charan.varty512@rediffmail.com,+91-6958885115,Male,Chennai,Tamil Nadu,2024-09-04,1,13552.02,0.0,13552.02,13552.02,2025-12-25,2025-12-25,Low Value
+411,Chaman Chander,chaman.chander411@icloud.com,+91-8598137488,Female,Delhi,Delhi,2024-07-12,1,13359.02,0.0,13359.02,13359.02,2025-01-04,2025-01-04,Low Value
+855,Brinda Patel,brinda.patel855@gmail.com,+91-9276916378,Female,Hyderabad,Telangana,2025-05-22,4,13153.17,0.0,13153.17,3288.29,2025-08-12,2025-11-14,Low Value
+614,Gaurangi Sarraf,gaurangi.sarraf614@yahoo.co.in,+91-8635796460,Female,Bengaluru,Karnataka,2024-01-21,1,12832.48,0.0,12832.48,12832.48,2024-11-13,2024-11-13,Low Value
+245,Lucky Singh,lucky.singh245@icloud.com,+91-8435632899,Male,Bengaluru,Karnataka,2023-06-03,1,12793.42,0.0,12793.42,12793.42,2024-07-31,2024-07-31,Low Value
+791,Pahal Kurian,pahal.kurian791@yahoo.co.in,+91-6908271285,Female,Pune,Maharashtra,2025-07-31,1,12550.72,0.0,12550.72,12550.72,2025-10-26,2025-10-26,Low Value
+56,Siddharth Kakar,siddharth.kakar56@rediffmail.com,+91-9813219781,Male,Chennai,Tamil Nadu,2022-11-17,1,12549.04,0.0,12549.04,12549.04,2025-05-05,2025-05-05,Low Value
+267,Bimala Bhasin,bimala.bhasin267@outlook.com,+91-9715766024,Female,Delhi,Delhi,2023-05-13,3,12390.38,0.0,12390.38,4130.13,2024-11-19,2025-12-07,Low Value
+384,Eiravati Zachariah,eiravati.zachariah384@gmail.com,+91-9329159242,Female,Hyderabad,Telangana,2024-10-31,1,12339.94,0.0,12339.94,12339.94,2025-09-03,2025-09-03,Low Value
+243,Avi Master,avi.master243@icloud.com,+91-7789242701,Male,Delhi,Delhi,2022-11-02,1,12146.33,0.0,12146.33,12146.33,2024-09-11,2024-09-11,Low Value
+780,Viraj Walla,viraj.walla780@icloud.com,+91-6513084285,Male,Bengaluru,Karnataka,2025-07-01,1,11702.74,0.0,11702.74,11702.74,2025-09-25,2025-09-25,Low Value
+355,Faqid Dhaliwal,faqid.dhaliwal355@yahoo.co.in,+91-8692609167,Prefer not to say,Mumbai,Maharashtra,2022-08-21,1,11690.35,0.0,11690.35,11690.35,2025-05-19,2025-05-19,Low Value
+778,Harsh Ranganathan,harsh.ranganathan778@gmail.com,+91-9254614401,Male,Chennai,Tamil Nadu,2025-09-07,1,11441.07,0.0,11441.07,11441.07,2025-11-19,2025-11-19,Low Value
+80,Fiyaz Ray,fiyaz.ray80@yahoo.co.in,+91-6851044796,Male,Pune,Maharashtra,2022-10-10,1,13953.38,2554.93,11398.45,11398.45,2025-03-25,2025-03-25,Low Value
+848,Rishi Chad,rishi.chad848@icloud.com,+91-8945777677,Male,Chennai,Tamil Nadu,2025-02-11,1,10727.4,0.0,10727.4,10727.4,2025-07-29,2025-07-29,Low Value
+758,Indrajit Sachdev,indrajit.sachdev758@gmail.com,+91-9511886978,Male,Hyderabad,Telangana,2025-01-28,1,10630.29,0.0,10630.29,10630.29,2025-11-26,2025-11-26,Low Value
+603,Guneet Maharaj,guneet.maharaj603@gmail.com,+91-8805324063,Male,Bengaluru,Karnataka,2024-12-12,1,10307.75,0.0,10307.75,10307.75,2025-06-29,2025-06-29,Low Value
+788,Faraj Hayre,faraj.hayre788@outlook.com,+91-7242312411,Male,Bengaluru,Karnataka,2025-11-12,1,10265.21,0.0,10265.21,10265.21,2025-12-07,2025-12-07,Low Value
+120,Jeet Chauhan,jeet.chauhan120@yahoo.co.in,+91-9396618390,Male,Mumbai,Maharashtra,2022-12-30,1,9366.23,0.0,9366.23,9366.23,2024-03-18,2024-03-18,Low Value
+727,Ishanvi Suresh,ishanvi.suresh727@rediffmail.com,+91-8332866519,Female,Chennai,Tamil Nadu,2025-10-29,1,9305.37,0.0,9305.37,9305.37,2025-11-25,2025-11-25,Low Value
+479,Pavani Chad,pavani.chad479@outlook.com,+91-7555059083,Female,Kolkata,West Bengal,2024-07-20,2,9277.86,0.0,9277.86,4638.93,2024-09-10,2025-10-08,Low Value
+203,Deepa Gade,deepa.gade203@icloud.com,+91-6274008639,Female,Kolkata,West Bengal,2022-09-11,1,9268.85,0.0,9268.85,9268.85,2023-04-18,2023-04-18,Low Value
+19,Kamala Chaudhuri,kamala.chaudhuri19@icloud.com,+91-7624636385,Female,Hyderabad,Telangana,2022-06-10,1,9234.84,0.0,9234.84,9234.84,2023-08-26,2023-08-26,Low Value
+47,Zehaan Issac,zehaan.issac47@gmail.com,+91-7325567963,Male,Bengaluru,Karnataka,2023-05-16,2,33568.87,24423.6,9145.27,4572.64,2024-11-03,2025-04-11,Low Value
+320,Yagnesh Banik,yagnesh.banik320@yahoo.co.in,+91-9203416251,Male,Hyderabad,Telangana,2023-02-24,1,9117.45,0.0,9117.45,9117.45,2025-01-16,2025-01-16,Low Value
+929,Amruta Kannan,amruta.kannan929@icloud.com,+91-8119975163,Female,Chennai,Tamil Nadu,2025-11-18,1,9054.12,0.0,9054.12,9054.12,2025-11-23,2025-11-23,Low Value
+170,Manya Verma,manya.verma170@gmail.com,+91-9901131404,Female,Bengaluru,Karnataka,2023-02-27,1,8824.14,0.0,8824.14,8824.14,2025-06-30,2025-06-30,Low Value
+32,Veer Dhar,veer.dhar32@rediffmail.com,+91-7941889393,Male,Bengaluru,Karnataka,2023-01-19,1,8519.6,0.0,8519.6,8519.6,2024-10-30,2024-10-30,Low Value
+133,Akshay D’Alia,akshay.dalia133@gmail.com,+91-6408842146,Male,Delhi,Delhi,2023-05-13,2,8417.6,0.0,8417.6,4208.8,2023-12-08,2025-11-29,Low Value
+602,Meghana Brar,meghana.brar602@rediffmail.com,+91-7864080940,Female,Visakhapatnam,Andhra Pradesh,2023-08-28,1,8345.59,0.0,8345.59,8345.59,2024-03-24,2024-03-24,Low Value
+719,Vrishti Yogi,vrishti.yogi719@icloud.com,+91-8597764108,Female,Hyderabad,Telangana,2025-02-21,1,8057.56,0.0,8057.56,8057.56,2025-12-17,2025-12-17,Low Value
+45,Zashil Gokhale,zashil.gokhale45@rediffmail.com,+91-6702269164,Male,Hyderabad,Telangana,2022-06-05,1,7922.56,0.0,7922.56,7922.56,2024-09-06,2024-09-06,Low Value
+29,Bachittar Kakar,bachittar.kakar29@icloud.com,+91-6250519597,Male,Bengaluru,Karnataka,2023-01-03,1,7834.9,0.0,7834.9,7834.9,2024-09-03,2024-09-03,Low Value
+373,Vamakshi Keer,vamakshi.keer373@icloud.com,+91-9245587477,Female,Pune,Maharashtra,2023-06-20,1,7820.16,0.0,7820.16,7820.16,2023-11-22,2023-11-22,Low Value
+44,Utkarsh Aggarwal,utkarsh.aggarwal44@rediffmail.com,+91-7147337803,Male,Mumbai,Maharashtra,2022-06-02,1,7786.92,0.0,7786.92,7786.92,2024-10-25,2024-10-25,Low Value
+710,Advay Lal,advay.lal710@icloud.com,+91-7750262890,Prefer not to say,Chennai,Tamil Nadu,2024-10-30,1,7351.26,0.0,7351.26,7351.26,2025-11-07,2025-11-07,Low Value
+109,Kevin Tiwari,kevin.tiwari109@icloud.com,+91-9921155204,Male,Kolkata,West Bengal,2023-05-11,1,7284.01,0.0,7284.01,7284.01,2024-03-17,2024-03-17,Low Value
+996,Dominic Ram,dominic.ram996@yahoo.co.in,+91-8416572815,Male,Kolkata,West Bengal,2025-10-19,1,7279.24,0.0,7279.24,7279.24,2025-12-07,2025-12-07,Low Value
+251,Max Chada,max.chada251@gmail.com,+91-9562705171,Male,Ahmedabad,Gujarat,2022-08-08,1,6948.67,0.0,6948.67,6948.67,2024-12-12,2024-12-12,Low Value
+550,Nilima Varma,nilima.varma550@icloud.com,+91-8142817871,Female,Mumbai,Maharashtra,2024-05-24,1,6494.51,0.0,6494.51,6494.51,2025-05-21,2025-05-21,Low Value
+172,Balvan Mangal,balvan.mangal172@icloud.com,+91-9823668399,Male,Bengaluru,Karnataka,2022-07-12,1,6190.72,0.0,6190.72,6190.72,2024-09-10,2024-09-10,Low Value
+146,Ucchal Raghavan,ucchal.raghavan146@outlook.com,+91-6225279834,Female,Hyderabad,Telangana,2022-08-11,1,5895.9,0.0,5895.9,5895.9,2024-12-17,2024-12-17,Low Value
+599,Yochana Dua,yochana.dua599@gmail.com,+91-8645829727,Female,Pune,Maharashtra,2024-08-14,2,5823.69,0.0,5823.69,2911.85,2024-09-23,2025-02-13,Low Value
+973,Upkaar Venkataraman,upkaar.venkataraman973@gmail.com,+91-6501105178,Prefer not to say,Visakhapatnam,Andhra Pradesh,2025-10-30,1,5651.59,0.0,5651.59,5651.59,2025-12-14,2025-12-14,Low Value
+274,Jyoti Bail,jyoti.bail274@yahoo.co.in,+91-9287974375,Female,Ahmedabad,Gujarat,2025-09-12,1,15124.45,9890.86,5233.59,5233.59,2025-10-04,2025-10-04,Low Value
+257,Jagvi Lalla,jagvi.lalla257@yahoo.co.in,+91-6761962359,Female,Delhi,Delhi,2024-11-22,1,7832.37,2644.12,5188.25,5188.25,2025-01-03,2025-01-03,Low Value
+930,Amol Maharaj,amol.maharaj930@rediffmail.com,+91-7784968212,Male,Kolkata,West Bengal,2025-09-30,1,5129.23,0.0,5129.23,5129.23,2025-12-15,2025-12-15,Low Value
+530,Vasudha Bhatnagar,vasudha.bhatnagar530@icloud.com,+91-6728268579,Female,Visakhapatnam,Andhra Pradesh,2024-11-06,1,5106.83,0.0,5106.83,5106.83,2025-03-31,2025-03-31,Low Value
+130,Nitesh Mallick,nitesh.mallick130@outlook.com,+91-9149382425,Male,Pune,Maharashtra,2022-11-14,1,4996.48,0.0,4996.48,4996.48,2024-11-04,2024-11-04,Low Value
+653,Dayamai Saha,dayamai.saha653@yahoo.co.in,+91-6517817593,Female,Visakhapatnam,Andhra Pradesh,2024-05-15,1,4962.04,0.0,4962.04,4962.04,2024-12-27,2024-12-27,Low Value
+803,Samesh Arora,samesh.arora803@rediffmail.com,+91-7926093073,Male,Chennai,Tamil Nadu,2025-08-07,1,4672.23,0.0,4672.23,4672.23,2025-10-08,2025-10-08,Low Value
+408,Unni Munshi,unni.munshi408@outlook.com,+91-9713682070,Female,Hyderabad,Telangana,2025-03-18,1,4621.76,0.0,4621.76,4621.76,2025-10-30,2025-10-30,Low Value
+904,Jalsa Jha,jalsa.jha904@rediffmail.com,+91-7292518998,Female,Vijayawada,Andhra Pradesh,2025-01-07,1,4571.85,0.0,4571.85,4571.85,2025-11-09,2025-11-09,Low Value
+573,Reva Prabhu,reva.prabhu573@outlook.com,+91-8598969054,Female,Delhi,Delhi,2024-11-25,1,4554.0,0.0,4554.0,4554.0,2025-03-30,2025-03-30,Low Value
+354,Pallavi Contractor,pallavi.contractor354@gmail.com,+91-9468377143,Female,Hyderabad,Telangana,2023-04-28,1,4455.3,0.0,4455.3,4455.3,2025-08-26,2025-08-26,Low Value
+275,Krish Baria,krish.baria275@rediffmail.com,+91-6300050585,Male,Vijayawada,Andhra Pradesh,2023-06-19,1,4405.2,0.0,4405.2,4405.2,2023-11-04,2023-11-04,Low Value
+38,Faraj Dutta,faraj.dutta38@outlook.com,+91-6439492674,Male,Visakhapatnam,Andhra Pradesh,2023-06-20,1,3947.72,0.0,3947.72,3947.72,2023-10-15,2023-10-15,Low Value
+809,Jonathan Pandya,jonathan.pandya809@outlook.com,+91-6717015275,Male,Delhi,Delhi,2025-01-02,1,3916.45,0.0,3916.45,3916.45,2025-05-12,2025-05-12,Low Value
+361,Jackson Sinha,jackson.sinha361@gmail.com,+91-8427899285,Male,Bengaluru,Karnataka,2022-07-30,1,3826.0,0.0,3826.0,3826.0,2025-04-19,2025-04-19,Low Value
+934,Qadim Barman,qadim.barman934@yahoo.co.in,+91-9261020740,Male,Hyderabad,Telangana,2025-04-09,1,3665.75,0.0,3665.75,3665.75,2025-11-01,2025-11-01,Low Value
+813,Faris Balay,faris.balay813@yahoo.co.in,+91-7847197907,Other,Ahmedabad,Gujarat,2025-07-19,1,3548.95,0.0,3548.95,3548.95,2025-09-26,2025-09-26,Low Value
+12,Ranveer Chatterjee,ranveer.chatterjee12@rediffmail.com,+91-6790256940,Male,Hyderabad,Telangana,2023-01-21,1,3127.9,0.0,3127.9,3127.9,2024-08-23,2024-08-23,Low Value
+832,Laban Seshadri,laban.seshadri832@gmail.com,+91-8269700183,Male,Delhi,Delhi,2025-01-15,1,3060.53,0.0,3060.53,3060.53,2025-12-06,2025-12-06,Low Value
+395,Matthew Shanker,matthew.shanker395@yahoo.co.in,+91-6927175323,Male,Hyderabad,Telangana,2023-10-30,1,2963.94,0.0,2963.94,2963.94,2025-11-29,2025-11-29,Low Value
+598,Yashasvi Bhakta,yashasvi.bhakta598@rediffmail.com,+91-8807899575,Female,Pune,Maharashtra,2023-10-30,1,2870.29,0.0,2870.29,2870.29,2025-10-30,2025-10-30,Low Value
+613,Vasana Bora,vasana.bora613@outlook.com,+91-9695445137,Female,Delhi,Delhi,2023-12-30,1,2762.72,0.0,2762.72,2762.72,2024-11-05,2024-11-05,Low Value
+867,Meera Ramaswamy,meera.ramaswamy867@rediffmail.com,+91-7839965938,Female,Pune,Maharashtra,2025-02-27,1,2649.61,0.0,2649.61,2649.61,2025-10-03,2025-10-03,Low Value
+993,Reyansh Chowdhury,reyansh.chowdhury993@yahoo.co.in,+91-9324658446,Male,Chennai,Tamil Nadu,2025-09-04,1,2571.75,0.0,2571.75,2571.75,2025-10-25,2025-10-25,Low Value
+227,Jai Soni,jai.soni227@outlook.com,+91-7511086777,Male,Chennai,Tamil Nadu,2023-11-26,1,10256.12,8191.48,2064.64,2064.64,2025-03-06,2025-03-06,Low Value
+185,Ayush Ramachandran,ayush.ramachandran185@outlook.com,+91-8572191734,Other,Mumbai,Maharashtra,2022-07-05,1,2032.45,0.0,2032.45,2032.45,2023-01-29,2023-01-29,Low Value
+609,Libni Kade,libni.kade609@outlook.com,+91-7845382835,Female,Vijayawada,Andhra Pradesh,2024-09-26,1,4198.62,2181.56,2017.06,2017.06,2025-10-23,2025-10-23,Low Value
+730,Vedant Bhardwaj,vedant.bhardwaj730@icloud.com,+91-7455527819,Male,Hyderabad,Telangana,2025-02-14,1,4360.29,2379.36,1980.93,1980.93,2025-05-08,2025-05-08,Low Value
+344,Jyoti Pandey,jyoti.pandey344@icloud.com,+91-8831983367,Female,Delhi,Delhi,2023-06-29,1,14026.72,12062.39,1964.33,1964.33,2024-10-06,2024-10-06,Low Value
+81,Vasana Kala,vasana.kala81@gmail.com,+91-8433975497,Other,Delhi,Delhi,2022-07-26,1,1877.08,0.0,1877.08,1877.08,2024-11-16,2024-11-16,Low Value
+286,Aadi Shere,aadi.shere286@outlook.com,+91-9705771555,Male,Hyderabad,Telangana,2022-07-28,1,1614.54,0.0,1614.54,1614.54,2025-12-09,2025-12-09,Low Value
+4,Udyati Balay,udyati.balay4@yahoo.co.in,+91-6465341213,Female,Hyderabad,Telangana,2022-10-21,1,1581.74,0.0,1581.74,1581.74,2023-03-23,2023-03-23,Low Value
+341,Manbir Merchant,manbir.merchant341@icloud.com,+91-8422589929,Male,Chennai,Tamil Nadu,2022-11-12,1,1423.65,0.0,1423.65,1423.65,2023-03-25,2023-03-25,Low Value
+671,Neha Mani,neha.mani671@icloud.com,+91-9208689641,Female,Delhi,Delhi,2024-02-22,1,1364.28,0.0,1364.28,1364.28,2024-11-13,2024-11-13,Low Value
+933,Dakshesh Loyal,dakshesh.loyal933@rediffmail.com,+91-7984452639,Male,Chennai,Tamil Nadu,2025-05-27,1,1137.78,0.0,1137.78,1137.78,2025-10-15,2025-10-15,Low Value
+474,Chakradev Tripathi,chakradev.tripathi474@outlook.com,+91-6642375317,Male,Chennai,Tamil Nadu,2024-08-10,1,1135.54,0.0,1135.54,1135.54,2025-04-21,2025-04-21,Low Value
+230,Tanmayi Kohli,tanmayi.kohli230@rediffmail.com,+91-8756998124,Female,Chennai,Tamil Nadu,2022-10-25,1,528.29,0.0,528.29,528.29,2025-11-18,2025-11-18,Low Value
+15,Ranbir Brar,ranbir.brar15@rediffmail.com,+91-6668132202,Male,Vijayawada,Andhra Pradesh,2022-10-07,0,0.0,0.0,0.0,0.0,,,No Orders
+55,Wazir Gandhi,wazir.gandhi55@rediffmail.com,+91-9658260221,Male,Chennai,Tamil Nadu,2023-03-03,0,0.0,0.0,0.0,0.0,,,No Orders
+60,Isaiah Bhatt,isaiah.bhatt60@rediffmail.com,+91-6825449223,Male,Delhi,Delhi,2022-09-18,0,0.0,0.0,0.0,0.0,,,No Orders
+66,Watika Kala,watika.kala66@gmail.com,+91-6243171768,Female,Chennai,Tamil Nadu,2023-01-24,0,0.0,0.0,0.0,0.0,,,No Orders
+88,Aryan Sood,aryan.sood88@gmail.com,+91-6448981305,Male,Delhi,Delhi,2022-09-02,0,0.0,0.0,0.0,0.0,,,No Orders
+121,Tanvi Dubey,tanvi.dubey121@outlook.com,+91-7999232921,Female,Delhi,Delhi,2023-03-28,0,0.0,0.0,0.0,0.0,,,No Orders
+126,Anjali Singhal,anjali.singhal126@rediffmail.com,+91-8180346223,Female,Pune,Maharashtra,2023-01-27,0,0.0,0.0,0.0,0.0,,,No Orders
+164,Jeet Dara,jeet.dara164@yahoo.co.in,+91-9729712082,Male,Delhi,Delhi,2023-03-15,0,0.0,0.0,0.0,0.0,,,No Orders
+190,Gavin Bedi,gavin.bedi190@yahoo.co.in,+91-6571825556,Male,Delhi,Delhi,2023-02-24,0,0.0,0.0,0.0,0.0,,,No Orders
+193,Sachi Mall,sachi.mall193@icloud.com,+91-8457944766,Female,Delhi,Delhi,2022-07-12,0,0.0,0.0,0.0,0.0,,,No Orders
+195,Adya Zacharia,adya.zacharia195@outlook.com,+91-8819532005,Female,Kolkata,West Bengal,2023-05-26,0,0.0,0.0,0.0,0.0,,,No Orders
+210,Yashica Om,yashica.om210@icloud.com,+91-6219385981,Female,Bengaluru,Karnataka,2022-10-26,0,0.0,0.0,0.0,0.0,,,No Orders
+213,Victor Dua,victor.dua213@rediffmail.com,+91-8813363254,Male,Hyderabad,Telangana,2023-05-09,0,0.0,0.0,0.0,0.0,,,No Orders
+258,Chaitaly Dugar,chaitaly.dugar258@icloud.com,+91-7609912042,Female,Mumbai,Maharashtra,2022-06-09,0,0.0,0.0,0.0,0.0,,,No Orders
+260,Aarav Rege,aarav.rege260@gmail.com,+91-6283085932,Male,Chennai,Tamil Nadu,2023-02-24,0,0.0,0.0,0.0,0.0,,,No Orders
+288,Pratyush Tara,pratyush.tara288@icloud.com,+91-6197647841,Male,Mumbai,Maharashtra,2023-03-22,0,0.0,0.0,0.0,0.0,,,No Orders
+295,Deepa Shenoy,deepa.shenoy295@icloud.com,+91-6984076542,Female,Bengaluru,Karnataka,2022-09-26,0,0.0,0.0,0.0,0.0,,,No Orders
+304,Yash Dixit,yash.dixit304@yahoo.co.in,+91-7859754807,Male,Kolkata,West Bengal,2022-08-13,0,0.0,0.0,0.0,0.0,,,No Orders
+306,Saanvi Shah,saanvi.shah306@outlook.com,+91-9675134276,Female,Kolkata,West Bengal,2023-06-06,0,0.0,0.0,0.0,0.0,,,No Orders
+309,Anthony Nadkarni,anthony.nadkarni309@gmail.com,+91-6360482447,Male,Chennai,Tamil Nadu,2023-05-23,0,0.0,0.0,0.0,0.0,,,No Orders
+310,Rayaan Raju,rayaan.raju310@outlook.com,+91-7508732434,Male,Delhi,Delhi,2025-02-11,0,0.0,0.0,0.0,0.0,,,No Orders
+345,Girish Krishna,girish.krishna345@outlook.com,+91-9979357576,Male,Chennai,Tamil Nadu,2024-10-22,0,0.0,0.0,0.0,0.0,,,No Orders
+352,Zashil Mahajan,zashil.mahajan352@yahoo.co.in,+91-7434889710,Male,Mumbai,Maharashtra,2022-11-23,1,373.73,373.73,0.0,0.0,2023-05-18,2023-05-18,Low Value
+353,Kabir Subramaniam,kabir.subramaniam353@gmail.com,+91-6875235090,Male,Mumbai,Maharashtra,2023-05-23,0,0.0,0.0,0.0,0.0,,,No Orders
+359,Karan Raj,karan.raj359@rediffmail.com,+91-7740992546,Male,Chennai,Tamil Nadu,2023-06-20,0,0.0,0.0,0.0,0.0,,,No Orders
+368,Sara Setty,sara.setty368@gmail.com,+91-6686642360,Female,Vijayawada,Andhra Pradesh,2022-09-20,0,0.0,0.0,0.0,0.0,,,No Orders
+377,Utkarsh Chand,utkarsh.chand377@rediffmail.com,+91-7724870012,Male,Kolkata,West Bengal,2025-01-19,0,0.0,0.0,0.0,0.0,,,No Orders
+386,Agastya Deep,agastya.deep386@gmail.com,+91-8511318205,Male,Pune,Maharashtra,2023-09-30,0,0.0,0.0,0.0,0.0,,,No Orders
+398,Yatan Sawhney,yatan.sawhney398@icloud.com,+91-8967647911,Male,Delhi,Delhi,2023-12-07,0,0.0,0.0,0.0,0.0,,,No Orders
+416,Nachiket Pandey,nachiket.pandey416@yahoo.co.in,+91-6180348617,Male,Mumbai,Maharashtra,2023-09-02,0,0.0,0.0,0.0,0.0,,,No Orders
+423,Omkaar Panchal,omkaar.panchal423@yahoo.co.in,+91-8312743722,Male,Mumbai,Maharashtra,2024-08-14,0,0.0,0.0,0.0,0.0,,,No Orders
+447,Ansh Sarin,ansh.sarin447@rediffmail.com,+91-7686288768,Male,Hyderabad,Telangana,2024-07-19,0,0.0,0.0,0.0,0.0,,,No Orders
+475,Vihaan Barman,vihaan.barman475@rediffmail.com,+91-6290679038,Male,Delhi,Delhi,2024-10-28,0,0.0,0.0,0.0,0.0,,,No Orders
+491,Raghav Narasimhan,raghav.narasimhan491@icloud.com,+91-6253785761,Male,Kolkata,West Bengal,2024-05-19,0,0.0,0.0,0.0,0.0,,,No Orders
+494,Mohammed Gole,mohammed.gole494@rediffmail.com,+91-6105013454,Male,Delhi,Delhi,2023-08-08,0,0.0,0.0,0.0,0.0,,,No Orders
+524,Ekiya Singh,ekiya.singh524@rediffmail.com,+91-7701457391,Female,Pune,Maharashtra,2024-10-27,0,0.0,0.0,0.0,0.0,,,No Orders
+533,Mugdha Sanghvi,mugdha.sanghvi533@yahoo.co.in,+91-6746955700,Female,Bengaluru,Karnataka,2024-12-06,0,0.0,0.0,0.0,0.0,,,No Orders
+536,Brijesh Viswanathan,brijesh.viswanathan536@icloud.com,+91-6823963430,Male,Bengaluru,Karnataka,2024-12-28,0,0.0,0.0,0.0,0.0,,,No Orders
+582,Varsha Gera,varsha.gera582@rediffmail.com,+91-7873368624,Female,Delhi,Delhi,2023-10-25,0,0.0,0.0,0.0,0.0,,,No Orders
+594,Bina Dass,bina.dass594@icloud.com,+91-9658090039,Female,Mumbai,Maharashtra,2023-07-08,0,0.0,0.0,0.0,0.0,,,No Orders
+596,Yauvani Padmanabhan,yauvani.padmanabhan596@icloud.com,+91-7757001875,Female,Vijayawada,Andhra Pradesh,2024-04-08,0,0.0,0.0,0.0,0.0,,,No Orders
+647,Falan Varma,falan.varma647@outlook.com,+91-9263369074,Male,Vijayawada,Andhra Pradesh,2023-08-20,0,0.0,0.0,0.0,0.0,,,No Orders
+669,Wyatt Handa,wyatt.handa669@gmail.com,+91-6960088617,Male,Mumbai,Maharashtra,2023-09-01,1,2092.95,2092.95,0.0,0.0,2023-10-07,2023-10-07,Low Value
+680,Madhavi Devan,madhavi.devan680@yahoo.co.in,+91-8375139723,Female,Hyderabad,Telangana,2024-05-03,0,0.0,0.0,0.0,0.0,,,No Orders
+681,Jagdish Kibe,jagdish.kibe681@gmail.com,+91-7951374399,Male,Bengaluru,Karnataka,2024-11-06,0,0.0,0.0,0.0,0.0,,,No Orders
+684,Samuel Narayanan,samuel.narayanan684@rediffmail.com,+91-9427258676,Male,Hyderabad,Telangana,2024-12-18,0,0.0,0.0,0.0,0.0,,,No Orders
+686,Farhan Ray,farhan.ray686@yahoo.co.in,+91-6411152157,Male,Mumbai,Maharashtra,2024-12-05,0,0.0,0.0,0.0,0.0,,,No Orders
+708,Kamya Sekhon,kamya.sekhon708@rediffmail.com,+91-6425717549,Female,Pune,Maharashtra,2024-09-26,0,0.0,0.0,0.0,0.0,,,No Orders
+713,Fariq Ravi,fariq.ravi713@gmail.com,+91-7543502646,Male,Pune,Maharashtra,2024-02-13,0,0.0,0.0,0.0,0.0,,,No Orders
+714,Nachiket Dalal,nachiket.dalal714@rediffmail.com,+91-6838586956,Male,Kolkata,West Bengal,2024-05-28,0,0.0,0.0,0.0,0.0,,,No Orders
+740,Banjeet Zacharia,banjeet.zacharia740@icloud.com,+91-7923594990,Male,Hyderabad,Telangana,2025-01-04,0,0.0,0.0,0.0,0.0,,,No Orders
+749,Ubika Babu,ubika.babu749@gmail.com,+91-6643307666,Female,Pune,Maharashtra,2025-01-13,0,0.0,0.0,0.0,0.0,,,No Orders
+762,Rayaan Vohra,rayaan.vohra762@yahoo.co.in,+91-8762436526,Male,Ahmedabad,Gujarat,2025-05-13,0,0.0,0.0,0.0,0.0,,,No Orders
+777,Wriddhish Kibe,wriddhish.kibe777@icloud.com,+91-6486856173,Male,Hyderabad,Telangana,2025-08-02,0,0.0,0.0,0.0,0.0,,,No Orders
+789,Jyoti Raghavan,jyoti.raghavan789@icloud.com,+91-8735408331,Female,Chennai,Tamil Nadu,2025-03-19,0,0.0,0.0,0.0,0.0,,,No Orders
+816,Aayush Garg,aayush.garg816@gmail.com,+91-7945870756,Male,Mumbai,Maharashtra,2025-01-22,0,0.0,0.0,0.0,0.0,,,No Orders
+822,Amol Gola,amol.gola822@yahoo.co.in,+91-9736820440,Male,Mumbai,Maharashtra,2025-03-30,0,0.0,0.0,0.0,0.0,,,No Orders
+831,Rushil Narain,rushil.narain831@yahoo.co.in,+91-6369919135,Male,Chennai,Tamil Nadu,2025-06-21,0,0.0,0.0,0.0,0.0,,,No Orders
+844,Yashvi Reddy,yashvi.reddy844@rediffmail.com,+91-8242498426,Female,Bengaluru,Karnataka,2025-07-03,0,0.0,0.0,0.0,0.0,,,No Orders
+852,Xiti Dhingra,xiti.dhingra852@outlook.com,+91-9168042141,Female,Mumbai,Maharashtra,2025-07-10,0,0.0,0.0,0.0,0.0,,,No Orders
+854,Oviya Mistry,oviya.mistry854@gmail.com,+91-8591638597,Other,Hyderabad,Telangana,2025-02-14,0,0.0,0.0,0.0,0.0,,,No Orders
+864,Gaurang Rao,gaurang.rao864@rediffmail.com,+91-8672994767,Male,Hyderabad,Telangana,2025-06-04,0,0.0,0.0,0.0,0.0,,,No Orders
+868,Deepa Iyengar,deepa.iyengar868@gmail.com,+91-7126624066,Female,Chennai,Tamil Nadu,2025-07-25,0,0.0,0.0,0.0,0.0,,,No Orders
+891,Nimrat Oza,nimrat.oza891@outlook.com,+91-8862243827,Female,Hyderabad,Telangana,2025-06-05,0,0.0,0.0,0.0,0.0,,,No Orders
+897,Darika Gala,darika.gala897@icloud.com,+91-8642142157,Female,Hyderabad,Telangana,2025-10-19,0,0.0,0.0,0.0,0.0,,,No Orders
+898,Gagan Dutta,gagan.dutta898@yahoo.co.in,+91-8402641424,Male,Ahmedabad,Gujarat,2025-03-29,0,0.0,0.0,0.0,0.0,,,No Orders
+911,Patrick Shankar,patrick.shankar911@outlook.com,+91-9916227875,Male,Chennai,Tamil Nadu,2025-02-09,0,0.0,0.0,0.0,0.0,,,No Orders
+918,Rehaan Sampath,rehaan.sampath918@outlook.com,+91-7165953495,Male,Delhi,Delhi,2025-01-15,0,0.0,0.0,0.0,0.0,,,No Orders
+944,Ojasvi Master,ojasvi.master944@gmail.com,+91-8371638319,Female,Mumbai,Maharashtra,2025-10-10,0,0.0,0.0,0.0,0.0,,,No Orders
+953,Liam Pillay,liam.pillay953@outlook.com,+91-8522511155,Male,Visakhapatnam,Andhra Pradesh,2025-07-13,0,0.0,0.0,0.0,0.0,,,No Orders
+955,Aarav Chander,aarav.chander955@icloud.com,+91-6744666787,Male,Hyderabad,Telangana,2025-05-14,0,0.0,0.0,0.0,0.0,,,No Orders
+965,Dominic Mittal,dominic.mittal965@gmail.com,+91-8636023317,Male,Pune,Maharashtra,2025-05-24,0,0.0,0.0,0.0,0.0,,,No Orders
+997,Shivansh Pau,shivansh.pau997@rediffmail.com,+91-6632257271,Male,Delhi,Delhi,2025-10-24,0,0.0,0.0,0.0,0.0,,,No Orders
+998,Gabriel Sinha,gabriel.sinha998@rediffmail.com,+91-6349006937,Male,Delhi,Delhi,2025-02-01,0,0.0,0.0,0.0,0.0,,,No Orders
